@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T17:43:42+00:00",
+  "generated_at": "2026-11-28T22:25:12+00:00",
   "stats": {
-    "mention_count": 3796,
+    "mention_count": 3797,
     "story_count": 2733,
-    "analyzed_count": 2154,
+    "analyzed_count": 2155,
     "off_topic_mentions": 148,
     "off_topic_stories": 91
   },
@@ -5328,13 +5328,13 @@
       "id": 2766,
       "headline": "BioMar Group A/S (BIOMAR.CO) company profile and facts - Yahoo Finance - Yahoo Finance Singapore",
       "story_summary": "This is a Yahoo Finance company profile page for BioMar Group A/S listing basic corporate information and facts. The article serves an informational rather than investigative or news-driven purpose.",
-      "first_seen": "2026-07-09T19:35:59+00:00",
+      "first_seen": "2026-07-08T09:24:42+00:00",
       "last_seen": "2026-07-09T19:35:59+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -131451,6 +131451,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTnB0NG9NUFViZ0IzcFpuMzdObDkwZ0lUS3J4RjBHS3JYUWdFRWU4VExfRXlieG4wcTJTa2RXQkxlSEFVakVQR2NobmZEbHptMmNhTTUxb3JSZFhsWldXZEdqZVg5LVFVSVlZQV8wS0QwLUUyTUN5UXJnTDdBOG1YUXJhUFJlVWpDTnNlRURtSzNSdWtlVzZldmhsNGtCNzBPSGpYaDh6UEFqSFB5N21zaTV0VDZEOW41X1hLUXFMSE9XQkV3bEhNWVZfNi10OXBFeG5tWTlUT0IxelhaNElsbA?oc=5\" target=\"_blank\">Soluciones nutricionales de Skretting Chile aportan a la salud branquial y cutánea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 807696,
+      "story_id": 2766,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Fa1JPdVF6OExPRnRfMGhZaTFGeFE4SXFIX09LYV9uUE1famp3YTBDaTZQbVplVTZNS3VsQXZUamtyQklrR1lRdnkzeld4dk4xVlFpbHJiMWU?oc=5",
+      "title": "BioMar Group A/S (BIOMAR.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-07-08T09:24:42+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock listing and financial information page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo! Finance Canada hosts a stock information page for BioMar Group A/S (ticker: BIOMAR.CO), displaying price, news, quotes, and historical data. The page serves as a financial reference tool for investors tracking the company's publicly traded shares on the Copenhagen Stock Exchange subsidiary listing structure."
     }
   ],
   "share_of_voice": {
@@ -135044,7 +135068,7 @@
       },
       {
         "week": "2026-W28",
-        "BioMar": 89,
+        "BioMar": 90,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -135172,7 +135196,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2154
+        "count": 2155
       },
       {
         "company": "Cargill",
