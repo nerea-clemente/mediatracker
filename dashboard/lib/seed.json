@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T18:00:29+00:00",
+  "generated_at": "2026-11-29T22:32:22+00:00",
   "stats": {
-    "mention_count": 3809,
-    "story_count": 2738,
-    "analyzed_count": 2164,
+    "mention_count": 3816,
+    "story_count": 2739,
+    "analyzed_count": 2170,
     "off_topic_mentions": 150,
     "off_topic_stories": 91
   },
@@ -435,6 +435,34 @@
   ],
   "stories": [
     {
+      "id": 2910,
+      "headline": "Aktieselskabet Schouw & Co. (5RF.MU) Seasonal returns chart - Yahoo Finance UK",
+      "story_summary": "Yahoo Finance UK publishes a seasonal returns chart for Schouw & Co. stock (ticker 5RF.MU). The article is a data presentation tool rather than editorial content about the company itself.",
+      "first_seen": "2026-11-27T07:01:46+00:00",
+      "last_seen": "2026-11-29T06:39:18+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2907,
+      "headline": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
+      "story_summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information.",
+      "first_seen": "2026-11-27T15:16:08+00:00",
+      "last_seen": "2026-11-29T00:32:56+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 4,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2873,
       "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
       "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
@@ -445,20 +473,6 @@
         "financial"
       ],
       "pickup_count": 22,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2907,
-      "headline": "Calificaciones de analistas financieros, estimaciones y pronósticos de BioMar Group A/S (BIOMAC.XC) - Yahoo Finanzas",
-      "story_summary": "The article is a financial data page on Yahoo Finance presenting analyst ratings, earnings estimates, and stock price forecasts for BioMar Group A/S. No specific claims, quotes, or narrative content are provided in the available text.",
-      "first_seen": "2026-11-28T08:29:44+00:00",
-      "last_seen": "2026-11-28T08:29:44+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -920,7 +934,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 4,
+      "pickup_count": 5,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -25354,7 +25368,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -131833,6 +131847,178 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnRwRHV1LTVoN2JPZXllVGl5QkdWUHZjVVM4OGFnV01LYzRVelRjZTkyV3RjQUdBRFFLR252dkZfRDQ0MURPUjk5eDVHUjFKel9KQjhmdUNZaXBzZnBIVGNCbGpGa1VGQ2JwNFhqMWZmeXFKWmlJSnVyMDBTSXBGRHp5WUJvYWhscDBHck0yZw?oc=5\" target=\"_blank\">The Female Vision: Women in Feed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">agnavigator.com</font>"
+    },
+    {
+      "id": 811093,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXX1lDTllDNk5wdFliNlJRRVhCNWI1QUdNMHp0akJJSjJsLW5GYjUzNExvNFdKU2V0TjV6ZDVkYURaUlNFaHZxdFREbng4bDc3enBObjVSVEZ1V29XVWVOUFdFU0g1cnVWcTBTYg?oc=5",
+      "title": "Medidas de valoración y estadísticas financieras de BioMar Group A/S (BIOMAC.XC) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-29T00:32:56+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Financial valuation metrics and statistics for BioMar Group",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "The article presents financial valuation measures and statistics for BioMar Group A/S, the aquaculture feed producer traded under ticker BIOMAC.XC. It is a factual financial data report without editorial commentary or judgment calls about the company's performance or strategy."
+    },
+    {
+      "id": 811097,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14ZDh0UmJaQ2liYkZxOWlMQTJKazV3MVY2QkM3SEpEdkdjUVE2M0ZyY2hzaEdaNGJWMWR5SkJOelFxaDV4MVJuWTRCR2stcGdnenBFXzRTUDlTaGtNdTRLQTBGUVVXODlOaGllRS1BUzZqUQ?oc=5",
+      "title": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
+      "source_name": "Yahoo Finanzas",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-27T15:16:08+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Financial metrics and valuation statistics for BioMar Group",
+      "key_claims": [
+        "BioMar Group A/S trades under ticker BIOMAC.XC"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information."
+    },
+    {
+      "id": 811106,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53aFVNTGE0YWNpU2wxN0Z3OWg5NUxSQmNQTl81MUZjbGZJRFhQQkxDRnRYb0JDRFBkZzVVOFJrcVNDV2F0VXFaRThvOFBXY1BIOW91SldUZEhpNXpPbHRPOGY2YW5CaHVu?oc=5",
+      "title": "Precio de acciones, noticias, cotización e historial de BioMar Group A/S (BIOMAC.XC) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-28T13:09:03+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock price and trading information aggregator page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance index page providing stock price data, news links, and trading history for BioMar Group A/S (BIOMAC.XC). The page serves as a financial information hub for investors tracking the company's publicly traded shares. No specific news events or company developments are reported in this aggregator page itself, only links to external content are presented."
+    },
+    {
+      "id": 811203,
+      "story_id": 2829,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2pNN3o3d2U3NDhNdjd6a00tSVJoYWViNU5jUjRyemZkZkJNWExCcjhhdHZIbnIwOG1DcGprXzJfQUc3RV9LWDNYdWVrbzJqeEpfWUQ4V0pQWEwwRk5OY0h0SXFGYlEzenJtdFZGS0ZqQXNESGo5aXNrbnZTeGtBZEJfVnlzRFV0YzFmTjZQR2g2bHAxRmk2azA2cTFveFlJU3c3ci1VRjI5YzQwdk5mOXdMUlhCbjBLTEt5eEpB0gHDAUFVX3lxTE1aVzJZeXlqeVlIelZkeEF5Rkk2STM4U1Utc1cwRDdhblEzUnZ4anpYSlFId3hUQnBjNmF5THdUM0hrR0pWcjM2ZnVWQjRlZ29GalU2WnZicmRYNjBpUU4zTDE1TkVqYm82X0thVVVSN1l1b2lKZUo2MDU0eXNHS21YZGNQc0J2U01fSzZMZjBENDdBa1FpbFJLZ09SMElwbU5MeUhUQXFzN3lzWWw5VVBRZmt1TUFscWFHSV84a3M4ZjJwTQ?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 45 2026 - The Manila Times",
+      "source_name": "The Manila Times",
+      "language": "en",
+      "country": "PH",
+      "outlet_kind": "press",
+      "published_at": "2026-11-09T14:17:37+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "secondary",
+      "angle": "Schouw & Co announces share buy-back programme for week 45",
+      "key_claims": [
+        "Schouw & Co conducted a share buy-back programme during week 45 of 2026"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co announced a share buy-back programme for week 45 of 2026. The article reports on the company's capital allocation activity during this period."
+    },
+    {
+      "id": 811208,
+      "story_id": 2910,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uY3RTdG5BYU00UjRVa1lMNXVmRXlMM2g3amF1S1dCYTFWREpJeWdMTjBtUmpsaEpObjZxeXQ4M1NBN2l2ejFmUjd2OFBfTUxjRjBSbWNpbjM0OUdXcW81X1A4QWo?oc=5",
+      "title": "Aktieselskabet Schouw & Co. (5RF.MU) Seasonal returns chart - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-27T07:01:46+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial data visualization tool for Schouw stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK publishes a seasonal returns chart for Schouw & Co. stock (ticker 5RF.MU). The article is a data presentation tool rather than editorial content about the company itself."
+    },
+    {
+      "id": 811210,
+      "story_id": 2910,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xbF9FcFRTTUtSWEoxSktFM2ZjQlRzbmtMSW9qcFpFbzFrSFY2ZlhtSVdIeGgyMF9BcmVxTUQ1eFo4OGViYWtYbE50QlJzeHV6NHFMM2xJS0ctUlpCS1l3dU91OE40djhXTHhj?oc=5",
+      "title": "Aktieselskabet Schouw & Co. (5RF.MU) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-29T06:39:18+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial analyst coverage and stock recommendations for Schouw & Co.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK publishes analyst insights, price targets, and investment recommendations for Schouw & Co. (5RF.MU), the Aarhus-based industrial conglomerate. The article aggregates financial analyst data without substantive narrative content about the company's operations or performance claims specific to BioMar or its subsidiaries."
+    },
+    {
+      "id": 811678,
+      "story_id": 524,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON25pNDBubHdGMjBxYXQ5UmZUd0lJSTNvcW9fUk0xTUptZmR5RC1tU19CNWhLTGoyaDZESFVoZTc3dFlqLXhZN1JqMkMwXzY2azZ6VmhPWE40bHkxZkFMQWJ1SWtCVTE4OTVMYl9URVBhTEhZX1NFUVZkRFhXRG9CaUQ1MzJyUjRTQXA3TFl1TWc4czVyTlVpWDBsc2hXZHV0aUNNcjRwQzhSN3YtekdvbC1sTmlBdWJINUQ1ZDVRanc0V0lTazJwd1ZNanA5VnkwRHc?oc=5",
+      "title": "Skretting chile presenta nueva dieta de alto Rendimiento para Salmón Coho - Diario de Valdivia",
+      "source_name": "Diario de Valdivia",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2022-08-01T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxON25pNDBubHdGMjBxYXQ5UmZUd0lJSTNvcW9fUk0xTUptZmR5RC1tU19CNWhLTGoyaDZESFVoZTc3dFlqLXhZN1JqMkMwXzY2azZ6VmhPWE40bHkxZkFMQWJ1SWtCVTE4OTVMYl9URVBhTEhZX1NFUVZkRFhXRG9CaUQ1MzJyUjRTQXA3TFl1TWc4czVyTlVpWDBsc2hXZHV0aUNNcjRwQzhSN3YtekdvbC1sTmlBdWJINUQ1ZDVRanc0V0lTazJwd1ZNanA5VnkwRHc?oc=5\" target=\"_blank\">Skretting chile presenta nueva dieta de alto Rendimiento para Salmón Coho</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Valdivia</font>"
     }
   ],
   "share_of_voice": {
@@ -134246,7 +134432,7 @@
         "week": "2022-W31",
         "BioMar": 0,
         "Cargill": 0,
-        "Skretting": 7
+        "Skretting": 8
       },
       {
         "week": "2022-W32",
@@ -135534,7 +135720,7 @@
       },
       {
         "week": "2026-W46",
-        "BioMar": 22,
+        "BioMar": 23,
         "Cargill": 0,
         "Skretting": 11
       },
@@ -135546,7 +135732,7 @@
       },
       {
         "week": "2026-W48",
-        "BioMar": 47,
+        "BioMar": 52,
         "Cargill": 0,
         "Skretting": 5
       }
@@ -135554,7 +135740,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2164
+        "count": 2170
       },
       {
         "company": "Cargill",
@@ -135562,7 +135748,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1325
+        "count": 1326
       }
     ]
   }
