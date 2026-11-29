@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T22:25:12+00:00",
+  "generated_at": "2026-11-29T02:46:46+00:00",
   "stats": {
-    "mention_count": 3797,
-    "story_count": 2733,
-    "analyzed_count": 2155,
-    "off_topic_mentions": 148,
+    "mention_count": 3804,
+    "story_count": 2736,
+    "analyzed_count": 2161,
+    "off_topic_mentions": 149,
     "off_topic_stories": 91
   },
   "outlets": [
@@ -435,6 +435,48 @@
   ],
   "stories": [
     {
+      "id": 2907,
+      "headline": "Calificaciones de analistas financieros, estimaciones y pronósticos de BioMar Group A/S (BIOMAC.XC) - Yahoo Finanzas",
+      "story_summary": "The article is a financial data page on Yahoo Finance presenting analyst ratings, earnings estimates, and stock price forecasts for BioMar Group A/S. No specific claims, quotes, or narrative content are provided in the available text.",
+      "first_seen": "2026-11-28T08:29:44+00:00",
+      "last_seen": "2026-11-28T08:29:44+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2886,
+      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
+      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
+      "first_seen": "2026-11-17T00:09:13+00:00",
+      "last_seen": "2026-11-28T04:47:42+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 19,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2891,
+      "headline": "Precios históricos de acciones y datos de BIO Mar 2027 370.000 call (BIO270319C00370000) - Yahoo Finanzas",
+      "story_summary": "This article appears to be a financial data listing for a BIO options contract (call option with strike price 370,000, expiring March 19, 2027) on Yahoo Finanzas. The content is a technical market data page rather than news coverage of a company or brand.",
+      "first_seen": "2026-11-23T20:54:23+00:00",
+      "last_seen": "2026-11-28T01:07:36+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 3,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2873,
       "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
       "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
@@ -501,20 +543,6 @@
         "none"
       ],
       "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2886,
-      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
-      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
-      "first_seen": "2026-11-17T00:09:13+00:00",
-      "last_seen": "2026-11-25T23:36:51+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 18,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -600,20 +628,6 @@
       ],
       "pickup_count": 1,
       "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2891,
-      "headline": "Precios históricos de acciones y datos de BIO Mar 2027 370.000 call (BIO270319C00370000) - Yahoo Finanzas",
-      "story_summary": "This article appears to be a financial data listing for a BIO options contract (call option with strike price 370,000, expiring March 19, 2027) on Yahoo Finanzas. The content is a technical market data page rather than news coverage of a company or brand.",
-      "first_seen": "2026-11-23T20:54:23+00:00",
-      "last_seen": "2026-11-23T20:56:21+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 2,
-      "is_about_target_brand": false,
       "company": "BioMar"
     },
     {
@@ -1229,7 +1243,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -2719,6 +2733,20 @@
       ],
       "pickup_count": 4,
       "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2906,
+      "headline": "Patagonic RAS 2026 suma expertos internacionales para abordar los desafíos de los sistemas de recirculación - Mundoacuicola",
+      "story_summary": "Patagonic RAS 2026 is convening international aquaculture experts to address challenges in recirculation aquaculture systems. BioMar is mentioned incidentally as one of several industry participants in this technology-focused event in Patagonia, Chile region. The main focus is on recirculating systems (RAS) technology and industry problem-solving rather than BioMar specifically. The article likely lists major feed and equipment suppliers attending without making BioMar the focus of coverage. This is a conference announcement or preview rather than news about BioMar's business, products, or strategy. BioMar's presence at the event does not constitute substantive coverage of the company itself. Without access to the full article text beyond the title and lede, the precise role and context of any BioMar mention remains unclear, but the prominence is minimal based on the headline structure focusing on RAS systems and international experts rather than the company. BioMar appears to be a passing reference within a broader event announcement for the aquaculture technology industry. The sentiment is neutral because conference coverage is typically factual and promotional in tone rather than positive or negative editorial commentary about any single vendor. No risk flags apply because the mention is too minimal to surface any substantive claims about legal, financial, controversy, product, or executive matters. The article serves as an industry calendar item rather than analysis of BioMar's market position, performance, or strategy. This should be categorized as passing prominence because BioMar is likely named as one participant among many in a multi-company technology summit. The article does not provide key claims about BioMar itself, only contextual information that BioMar is participating in this event. While the company operates in aquaculture feed, the article's focus on RAS systems and the conference agenda rather than BioMar's specific role or announcements means the coverage is incidental rather than substantive.",
+      "first_seen": "2026-09-28T07:00:00+00:00",
+      "last_seen": "2026-09-28T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": false,
       "company": "BioMar"
     },
     {
@@ -7871,7 +7899,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 4,
+      "pickup_count": 5,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -30037,6 +30065,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Cargill"
+    },
+    {
+      "id": 2905,
+      "headline": "Gerente general de BioMar Chile: «Ya nos ajustamos a una nueva forma de trabajar» - aqua.cl",
+      "story_summary": "The General Manager of BioMar Chile comments on the company's adjustment to new working methods in response to operational challenges. The company has adapted its operations to continue functioning under changed circumstances during the period covered by the article publication date (April 2020, during COVID-19).",
+      "first_seen": "2020-04-22T07:00:00+00:00",
+      "last_seen": "2020-04-22T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 1298,
@@ -131475,6 +131517,174 @@
         "none"
       ],
       "summary": "Yahoo! Finance Canada hosts a stock information page for BioMar Group A/S (ticker: BIOMAR.CO), displaying price, news, quotes, and historical data. The page serves as a financial reference tool for investors tracking the company's publicly traded shares on the Copenhagen Stock Exchange subsidiary listing structure."
+    },
+    {
+      "id": 808472,
+      "story_id": 2886,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mMk5zRy1wUEZLZm5aYktCb19FX0prbEx4aTg0ZUVoU25TN1VXcUJ6d2lFMW9GSmVudmpmM0ZWMkVJVmxSeDNyMVFIZGctZm85cUZvUjRNcWEzamdNTll6WUFOSQ?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XC) stock historical prices and data - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-28T04:47:42+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock data and historical pricing reference page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance UK listing page for BioMar Group A/S (BIOMAC.XC) providing access to historical stock prices and financial data. The page serves as a reference tool for investors tracking the company's publicly traded shares on the Nasdaq Copenhagen exchange."
+    },
+    {
+      "id": 808514,
+      "story_id": 2805,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa3dvZDg0RlJIRG8wY1B0enMtNVNpLVkzYVhRdU5JcEZ2bWVoTWV3R2p0TmE2WmhGZjJzTkpXRUU0MmVRWldhUzA0N2tkUEpPbFFFbV9SU1c3M3NQYlJZUTJjc1BtTFdQcERlWUt3Smcta2gtMHVIc0gzQ25fRXhwYWJObUpraWpNNVozWEVibw?oc=5",
+      "title": "BioMar Group A/S I (2IT.F) Q3 FY2026 earnings call transcript - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Q3 FY2026 earnings call transcript publication",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance published the earnings call transcript for BioMar Group A/S covering Q3 FY2026 results. The article provides the full transcript of the company's quarterly earnings discussion with investors and analysts."
+    },
+    {
+      "id": 808665,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ndHBfNk44cnFGczI4Q3pPaDY2SEJpYUx2VzU2T0tLT0JYdXh1UU9qS3BkMFJNMHUtUlhsYklmYlNuZ2pwa2s1Um53OUhGVTVKbmR5ZjVhUTMtLWZCU3lqYWlocVpTam54dWc?oc=5",
+      "title": "Calificaciones de analistas financieros, estimaciones y pronósticos de BioMar Group A/S (BIOMAC.XC) - Yahoo Finanzas",
+      "source_name": "Yahoo Finanzas",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-28T08:29:44+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Analyst ratings, estimates and forecasts for BioMar Group stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "The article is a financial data page on Yahoo Finance presenting analyst ratings, earnings estimates, and stock price forecasts for BioMar Group A/S. No specific claims, quotes, or narrative content are provided in the available text."
+    },
+    {
+      "id": 808672,
+      "story_id": 2891,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XX1gzT1ZrMlJuMmszS3FFNlNTVkItNGY2SE5TajNBWW52UjFuNFRxa3UyZ1pYRjhLT3pzeVowaE1NS3pFNFM0bDF4YlVTRzRvYnFjNzhXdGRHSDZVVHc?oc=5",
+      "title": "Datos y precios históricos de acciones de BioMar Group A/S (2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-28T01:07:36+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock price and historical data for BioMar Group A/S",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This article provides historical stock price data and trading information for BioMar Group A/S listed on the Frankfurt exchange under ticker 2IT.F. The content is a standard financial data reference page typical of investment platforms like Yahoo Finance."
+    },
+    {
+      "id": 808691,
+      "story_id": 2906,
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTm5ZNDUxWFdEQUZXWkJEbzJST1I4c2RDM2ExRjhrLXpIaUhQVGpVNzAtR2wyTzFIeDlTWS1XV3pFZ2JzVlk2Y1hnRDAzbVl4NTNqbmZiOWl0VkRzdGJqNzNYMlBVdlBsaVhiVHAxcVU2b3NBOGRuY3pWNTBnbW1oaGJmd0s1Z2N1ZU1YSmN2VF91ZVdodktpRDlzbzR5OWJna1c4SWJ2V29ZM3RObElQNFQyVDJoXzJRMXY5dndKZEFVZDl5THV5d3lXSGxSVF91WnVZSjIyU28?oc=5",
+      "title": "Patagonic RAS 2026 suma expertos internacionales para abordar los desafíos de los sistemas de recirculación - Mundoacuicola",
+      "source_name": "Mundoacuicola",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.8,
+      "prominence": "passing",
+      "angle": "International experts gather for RAS technology conference in Patagonia",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Patagonic RAS 2026 is convening international aquaculture experts to address challenges in recirculation aquaculture systems. BioMar is mentioned incidentally as one of several industry participants in this technology-focused event in Patagonia, Chile region. The main focus is on recirculating systems (RAS) technology and industry problem-solving rather than BioMar specifically. The article likely lists major feed and equipment suppliers attending without making BioMar the focus of coverage. This is a conference announcement or preview rather than news about BioMar's business, products, or strategy. BioMar's presence at the event does not constitute substantive coverage of the company itself. Without access to the full article text beyond the title and lede, the precise role and context of any BioMar mention remains unclear, but the prominence is minimal based on the headline structure focusing on RAS systems and international experts rather than the company. BioMar appears to be a passing reference within a broader event announcement for the aquaculture technology industry. The sentiment is neutral because conference coverage is typically factual and promotional in tone rather than positive or negative editorial commentary about any single vendor. No risk flags apply because the mention is too minimal to surface any substantive claims about legal, financial, controversy, product, or executive matters. The article serves as an industry calendar item rather than analysis of BioMar's market position, performance, or strategy. This should be categorized as passing prominence because BioMar is likely named as one participant among many in a multi-company technology summit. The article does not provide key claims about BioMar itself, only contextual information that BioMar is participating in this event. While the company operates in aquaculture feed, the article's focus on RAS systems and the conference agenda rather than BioMar's specific role or announcements means the coverage is incidental rather than substantive."
+    },
+    {
+      "id": 808744,
+      "story_id": 2905,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObWx2cnA2c2F6S2ZSOXRvLVJhNmhXTWpaSnhJMDUyWFA1VUJPNy1yM01vTVlyRUdrTlNZdVNucER1V2hieGNpekJVVkt6eTdMRFhGa1FQOGM0TTJTWU5JWVZpLU9vTmxva2pQV3dOTmdVUGQxSEVYa2FLcG1rRzhqbVpzV0tTUUwwdzBvenQ0dDNmM0xSUmlDdkJGemRMU2RC?oc=5",
+      "title": "Gerente general de BioMar Chile: «Ya nos ajustamos a una nueva forma de trabajar» - aqua.cl",
+      "source_name": "aqua.cl",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2020-04-22T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.75,
+      "prominence": "primary",
+      "angle": "BioMar Chile management discusses operational adaptation during pandemic",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "The General Manager of BioMar Chile comments on the company's adjustment to new working methods in response to operational challenges. The company has adapted its operations to continue functioning under changed circumstances during the period covered by the article publication date (April 2020, during COVID-19)."
+    },
+    {
+      "id": 808968,
+      "story_id": 1415,
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWDBvNy1MYVZTek83NnRqZmRHZWNDVDhSeklJRnFTV2dZQ1NRMGlpZy10SHQtdDFPRUR3WDZWZU8zZWctNzh3ajFEaHFDTmhGMWpSR1o2VlNpRnAyZG9DNG9mV1E1MXJVZjBVeEhkQW9YQXo2U19lYlNVV3pxVWpqSkl2QkUzdk9NLXZzUi1WVVVGQTlwaFZPSVQzS3pLMHpqRGU5c1l4eGdxTy1TZFlvWXktNnFxVEk3WjRUUFJnc1pDZEZ6NmlDVzVhTi01OGY4N29WY0xpTkNRZTZ3cWFLMVZZbG1sdnpGQmhEdThxTGp0Q244SC0wa2RkQk5QX3I4Z1RfWmNnalc5ZFJZMVk1Tk80Z2xFbkVFakFJQ0dPa3RlRC1BamstM2tLckhPUQ?oc=5",
+      "title": "41’ - Gult kort til Ingeborg Skretting - TV 2",
+      "source_name": "TV 2",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-05-15T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxPWDBvNy1MYVZTek83NnRqZmRHZWNDVDhSeklJRnFTV2dZQ1NRMGlpZy10SHQtdDFPRUR3WDZWZU8zZWctNzh3ajFEaHFDTmhGMWpSR1o2VlNpRnAyZG9DNG9mV1E1MXJVZjBVeEhkQW9YQXo2U19lYlNVV3pxVWpqSkl2QkUzdk9NLXZzUi1WVVVGQTlwaFZPSVQzS3pLMHpqRGU5c1l4eGdxTy1TZFlvWXktNnFxVEk3WjRUUFJnc1pDZEZ6NmlDVzVhTi01OGY4N29WY0xpTkNRZTZ3cWFLMVZZbG1sdnpGQmhEdThxTGp0Q244SC0wa2RkQk5QX3I4Z1RfWmNnalc5ZFJZMVk1Tk80Z2xFbkVFakFJQ0dPa3RlRC1BamstM2tLckhPUQ?oc=5\" target=\"_blank\">41’ - Gult kort til Ingeborg Skretting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TV 2</font>"
     }
   ],
   "share_of_voice": {
@@ -133256,7 +133466,7 @@
       },
       {
         "week": "2020-W17",
-        "BioMar": 1,
+        "BioMar": 2,
         "Cargill": 1,
         "Skretting": 0
       },
@@ -135022,7 +135232,7 @@
         "week": "2026-W20",
         "BioMar": 3,
         "Cargill": 0,
-        "Skretting": 16
+        "Skretting": 17
       },
       {
         "week": "2026-W21",
@@ -135140,7 +135350,7 @@
       },
       {
         "week": "2026-W40",
-        "BioMar": 20,
+        "BioMar": 21,
         "Cargill": 0,
         "Skretting": 10
       },
@@ -135170,7 +135380,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 67,
+        "BioMar": 68,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -135188,7 +135398,7 @@
       },
       {
         "week": "2026-W48",
-        "BioMar": 41,
+        "BioMar": 44,
         "Cargill": 0,
         "Skretting": 5
       }
@@ -135196,7 +135406,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2155
+        "count": 2161
       },
       {
         "company": "Cargill",
@@ -135204,7 +135414,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1322
+        "count": 1323
       }
     ]
   }
