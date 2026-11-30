@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T22:32:22+00:00",
+  "generated_at": "2026-11-30T03:06:02+00:00",
   "stats": {
-    "mention_count": 3816,
+    "mention_count": 3820,
     "story_count": 2739,
-    "analyzed_count": 2170,
-    "off_topic_mentions": 150,
+    "analyzed_count": 2174,
+    "off_topic_mentions": 152,
     "off_topic_stories": 91
   },
   "outlets": [
@@ -435,25 +435,25 @@
   ],
   "stories": [
     {
-      "id": 2910,
-      "headline": "Aktieselskabet Schouw & Co. (5RF.MU) Seasonal returns chart - Yahoo Finance UK",
-      "story_summary": "Yahoo Finance UK publishes a seasonal returns chart for Schouw & Co. stock (ticker 5RF.MU). The article is a data presentation tool rather than editorial content about the company itself.",
-      "first_seen": "2026-11-27T07:01:46+00:00",
-      "last_seen": "2026-11-29T06:39:18+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 2,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
       "id": 2907,
       "headline": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
       "story_summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information.",
       "first_seen": "2026-11-27T15:16:08+00:00",
-      "last_seen": "2026-11-29T00:32:56+00:00",
+      "last_seen": "2026-11-29T16:53:57+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 6,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2910,
+      "headline": "Aktieselskabet Schouw & Co. (5RF.MU) Perspectivas de analistas, precios objetivo y recomendaciones - Yahoo",
+      "story_summary": "Yahoo Finance covers analyst views, price targets, and investment recommendations for Aktieselskabet Schouw & Co. (ticker 5RF.MU), the Danish industrial conglomerate. The article presents financial analyst consensus and valuation guidance for the publicly traded company and its subsidiaries including BioMar Group, the aquaculture feed producer. This is a standard financial analysis and recommendation coverage piece typical of investment research platforms. The article does not appear to contain controversial, problematic, or operationally significant information beyond routine analyst perspectives on the company's market position and valuation prospects, though the specific recommendations and price targets are not detailed in the available excerpt provided to us for analysis. Schouw & Co. is the parent company of BioMar Group, headquartered in Aarhus, Denmark, making this coverage directly relevant to tracking media sentiment and financial narrative around the broader corporate group. This type of analyst coverage is routine for publicly listed industrial conglomerates and does not signal any extraordinary market event or material change in investment positioning beyond normal financial journalism activity. The article is a standard financial data and analyst consensus piece from a major financial news outlet focused on equity valuation and investment research. The article is a summary aggregation of analyst perspectives rather than original reportage, which is typical for Yahoo Finance financial data pages covering publicly traded companies.",
+      "first_seen": "2026-11-27T07:01:46+00:00",
+      "last_seen": "2026-11-29T06:40:30+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
@@ -132019,6 +132019,102 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxON25pNDBubHdGMjBxYXQ5UmZUd0lJSTNvcW9fUk0xTUptZmR5RC1tU19CNWhLTGoyaDZESFVoZTc3dFlqLXhZN1JqMkMwXzY2azZ6VmhPWE40bHkxZkFMQWJ1SWtCVTE4OTVMYl9URVBhTEhZX1NFUVZkRFhXRG9CaUQ1MzJyUjRTQXA3TFl1TWc4czVyTlVpWDBsc2hXZHV0aUNNcjRwQzhSN3YtekdvbC1sTmlBdWJINUQ1ZDVRanc0V0lTazJwd1ZNanA5VnkwRHc?oc=5\" target=\"_blank\">Skretting chile presenta nueva dieta de alto Rendimiento para Salmón Coho</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Valdivia</font>"
+    },
+    {
+      "id": 811997,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKRDV1RXBzX3RhMjhMWEh4VERTSmtnYWpmMkZNbk5Cc2RLN29yRVAwcDdVRFpSVUVrcFdTN0VTQ1k4OHp1aE02cXRZTWt0N1VieWpQM2sza0NDaW5lUWVCQkQ5Qkh3eVB4SEFDQQ?oc=5",
+      "title": "Gráfico de acciones interactivo de BIO Mar 2027 300.000 call(BIO270319C00300000) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-29T16:53:57+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial derivative trading chart for BIO ticker options",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance page displaying an interactive stock options chart for a ticker symbol 'BIO' with a March 2027 call option at a 300,000 strike price. The article is a financial data tool rather than news coverage about an actual company or event."
+    },
+    {
+      "id": 812013,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wTlVXenZyQWYtVmljT2xKdWlHaGtONDlkamFWRWRYeTBpQkNoVS1QV2tiSEVoZ1BmWTgwekdSSEJMZGN1aXBUWlJiYkkzTW1rcFJJYk9wZGliQm1VYU84dVAzX0M?oc=5",
+      "title": "Precio de acciones, noticias, cotización e historial de BIO Mar 2027 300.000 call (BIO270319C00300000) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-28T12:37:07+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock options pricing data for ticker symbol BIO",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance page displaying price, news, quotes, and historical data for a stock options contract (BIO270319C00300000). The page title references 'BIO Mar' which is a ticker symbol or financial instrument identifier, not the BioMar Group aquaculture feed company based in Aarhus, Denmark."
+    },
+    {
+      "id": 812124,
+      "story_id": 2910,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80WGtsdnlkcHdoVjZseGVNejUzSzlBbHVoMTJuMWt1Tld0QWRqbnZfX2hvU2kzZF9aald0SDdoLS1vckt5bkppd3dfWHQyMDdQRUdBeXEyRmJnMHZRVzJBVkhTVUJTN3g2T3c?oc=5",
+      "title": "Aktieselskabet Schouw & Co. (5RF.MU) Gráfico de rendimientos estacionales - Yahoo Finanzas",
+      "source_name": "Yahoo Finanzas",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-27T07:01:46+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Seasonal performance chart for Schouw & Co. stock.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Yahoo Finanzas publishes a seasonal performance chart for Schouw & Co. (ticker 5RF.MU) stock. The article provides technical analysis visualization without narrative commentary."
+    },
+    {
+      "id": 812127,
+      "story_id": 2910,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2MWN6YVdjZE16NElvT29id21FRk9TOS03YnNhU1YzY0lZZV93OURpWlNEeUdfSk41THQxQmhjMFBaejh4YkZLMTBRbEloM0Z6X013LVVxTnB5aU45VzdZcEpWdjFwOWJCYnFv?oc=5",
+      "title": "Aktieselskabet Schouw & Co. (5RF.MU) Perspectivas de analistas, precios objetivo y recomendaciones - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-29T06:40:30+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Analyst perspectives, price targets, and recommendations for Schouw & Co.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance covers analyst views, price targets, and investment recommendations for Aktieselskabet Schouw & Co. (ticker 5RF.MU), the Danish industrial conglomerate. The article presents financial analyst consensus and valuation guidance for the publicly traded company and its subsidiaries including BioMar Group, the aquaculture feed producer. This is a standard financial analysis and recommendation coverage piece typical of investment research platforms. The article does not appear to contain controversial, problematic, or operationally significant information beyond routine analyst perspectives on the company's market position and valuation prospects, though the specific recommendations and price targets are not detailed in the available excerpt provided to us for analysis. Schouw & Co. is the parent company of BioMar Group, headquartered in Aarhus, Denmark, making this coverage directly relevant to tracking media sentiment and financial narrative around the broader corporate group. This type of analyst coverage is routine for publicly listed industrial conglomerates and does not signal any extraordinary market event or material change in investment positioning beyond normal financial journalism activity. The article is a standard financial data and analyst consensus piece from a major financial news outlet focused on equity valuation and investment research. The article is a summary aggregation of analyst perspectives rather than original reportage, which is typical for Yahoo Finance financial data pages covering publicly traded companies."
     }
   ],
   "share_of_voice": {
@@ -135732,7 +135828,7 @@
       },
       {
         "week": "2026-W48",
-        "BioMar": 52,
+        "BioMar": 56,
         "Cargill": 0,
         "Skretting": 5
       }
@@ -135740,7 +135836,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2170
+        "count": 2174
       },
       {
         "company": "Cargill",
