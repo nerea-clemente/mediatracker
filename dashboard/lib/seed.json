@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T03:06:02+00:00",
+  "generated_at": "2026-11-30T17:17:50+00:00",
   "stats": {
-    "mention_count": 3820,
-    "story_count": 2739,
-    "analyzed_count": 2174,
+    "mention_count": 3826,
+    "story_count": 2743,
+    "analyzed_count": 2177,
     "off_topic_mentions": 152,
     "off_topic_stories": 91
   },
@@ -435,6 +435,20 @@
   ],
   "stories": [
     {
+      "id": 2914,
+      "headline": "Schouw & Co. share buy-back programme, week 48 2026 - The Manila Times",
+      "story_summary": "Schouw & Co. announced details of its share buy-back programme for week 48 of 2026. The article reports on the company's capital allocation activity during this period without commentary or editorial framing.",
+      "first_seen": "2026-11-30T13:03:27+00:00",
+      "last_seen": "2026-11-30T13:03:27+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2907,
       "headline": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
       "story_summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information.",
@@ -501,6 +515,20 @@
         "none"
       ],
       "pickup_count": 3,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2913,
+      "headline": "Gráfico de rentabilidades estacionales de Aktieselskabet Schouw & Co. (5RF.MU) - Yahoo",
+      "story_summary": "Yahoo Finance publishes a seasonal return chart for Schouw & Co (ticker 5RF.MU), a Danish industrial conglomerate. The article is a technical stock-analysis tool with no commentary or news peg related to the company's operations or performance narratives.",
+      "first_seen": "2026-11-27T07:01:46+00:00",
+      "last_seen": "2026-11-27T07:01:46+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -4900,7 +4928,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -11091,6 +11119,20 @@
       "company": "Skretting"
     },
     {
+      "id": 2912,
+      "headline": "Utrolig om dødelighet i oppdrett - Dagens Næringsliv",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9Qc0VEMTJvc2xxWDM4NFRzWHJqaEk0MG1LSGZEcVAyUWdrdTdJQXVEZHRiWjFHX2duc01zRHRnNjZPeWp4NlZva0RROHdRZnNjcUFaX3RsVFh4UmZKZml5Z21sYWtKdEU5V1pTejVvSXMxRXE4c0k2UG1n?oc=5\" target=\"_blank\">Utrolig om dødelighet i oppdrett</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dagens Næringsliv</font>",
+      "first_seen": "2026-02-09T08:00:00+00:00",
+      "last_seen": "2026-02-09T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
       "id": 296,
       "headline": "BioMar takes full ownership of BioMar Ecuador, plans capacity expansion - Aquafeed.com",
       "story_summary": "BioMar has achieved full ownership of its Ecuador subsidiary and plans to expand production capacity. The move represents the company's continued investment in its Latin American operations and market growth strategy for aquaculture feed products in the region.Aquafeed.com has reported on BioMar's acquisition of full ownership in its Ecuador subsidiary alongside announced capacity expansion plans. The report highlights the company's strategic commitment to strengthening its presence and production capabilities in the Latin American market segment of the aquaculture feed industry, while the specific details and scale of the expansion remain unreported in the summary provided.",
@@ -16584,7 +16626,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -30915,6 +30957,20 @@
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNbV9hX2taX2VoS1BLM1ZJeWVQSE84Z2xfTGNicWd3ek5TelQ1TjVFMWYwQWU1ZktrTzNCdFBtVWpnV1hLMEFxUWw0Y2tSRUFGVjJJNzlBekp3TDRFbE90dUhtUS14QUprQ0dPUnVQeG5ZdEI5NmdUdEs4bG8ydV9LbFFWdkR2eVpma2ZFMnVuRXhDQ3FBVXBFVFZrRkFBcUxXT2h0OVZ0MHF0Njdpa3dtWWZEUm96eWcwNUVsdnhZUHpkWHVyWW1GcVZB?oc=5\" target=\"_blank\">Plantean desafíos en sustentabilidad e innovación en la salmonicultura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">salmonexpert.cl</font>",
       "first_seen": "2019-11-06T08:00:00+00:00",
       "last_seen": "2019-11-06T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
+      "id": 2911,
+      "headline": "Skretting crea gerencia de Ingredientes Novedosos - Salmonexpert",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjEzd2xUVFRTeHFqSlY5TEoxN012QnpyWGJDWnVHeHUwcUhFSmhSQVFOV1pFS1JyQVpXbUF6a0p3YUN2R0NkeWpxR1FJQjdOTThMWXdhVGVtYmJfWFpaWWxoVTVJdUpsMGltT0FGOVV5MkEyOHZiVDZOYVMtMFJKWmFxXzZpNUFkMDlfSklaZXI1eWQ4dld1RWJHdlBXaVRzUlZ4Rm41S0EtdVRCWFpFYkNkeVhzQV9WTVY5OHFMRnM?oc=5\" target=\"_blank\">Skretting crea gerencia de Ingredientes Novedosos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>",
+      "first_seen": "2019-11-05T08:00:00+00:00",
+      "last_seen": "2019-11-05T08:00:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
@@ -132115,6 +132171,150 @@
         "none"
       ],
       "summary": "Yahoo Finance covers analyst views, price targets, and investment recommendations for Aktieselskabet Schouw & Co. (ticker 5RF.MU), the Danish industrial conglomerate. The article presents financial analyst consensus and valuation guidance for the publicly traded company and its subsidiaries including BioMar Group, the aquaculture feed producer. This is a standard financial analysis and recommendation coverage piece typical of investment research platforms. The article does not appear to contain controversial, problematic, or operationally significant information beyond routine analyst perspectives on the company's market position and valuation prospects, though the specific recommendations and price targets are not detailed in the available excerpt provided to us for analysis. Schouw & Co. is the parent company of BioMar Group, headquartered in Aarhus, Denmark, making this coverage directly relevant to tracking media sentiment and financial narrative around the broader corporate group. This type of analyst coverage is routine for publicly listed industrial conglomerates and does not signal any extraordinary market event or material change in investment positioning beyond normal financial journalism activity. The article is a standard financial data and analyst consensus piece from a major financial news outlet focused on equity valuation and investment research. The article is a summary aggregation of analyst perspectives rather than original reportage, which is typical for Yahoo Finance financial data pages covering publicly traded companies."
+    },
+    {
+      "id": 812790,
+      "story_id": 2914,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHlqS3ZfUGo3aUpTN0dGcDhrMzJodlJ5YV9RbXBCQUFjWlRlZ0VUMFR5Vy13YVNKSXVaeDBiVGNHMnBfaU1RSURBWG5TdzNXYTRzNUJ2VXFrcUJwS1RER0dxdUM5c19pa3FTXzlMeTF3Z0NCaTJrNEVzMHVCMGZkTEpQODV5SE5oOGJsV3B2QmY4NmFmUDhpd3ZxUnN5RDQ0WktmRFRyV2RoYmxvam5DdEtnVWVESlRLbTI1Qmhn0gHDAUFVX3lxTE1tcm9LTk45eDUyQkxRMHZDQ3pXVC1DRExkSVpIZ0ltcWJFLV9hVVVTNnY3aGxRS1lwQkx4TklYVUlTQlFZZlFlLU92ZVo0Qnpza00weGR3WHplbVYwTzl4MzFQNWdOOS1tczNjUTQtMzZFeklXNDBnWkNmRXRxVzlaOWVtRFBvdDE4SERxYTc1QmZBX3FfOXlpTGs2RnNHZFhxejh0NXhta2QyTkpsdVdyMFdjOVA5VTZSNDJ1a2pXd3k2Zw?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 48 2026 - The Manila Times",
+      "source_name": "The Manila Times",
+      "language": "en",
+      "country": "PH",
+      "outlet_kind": "press",
+      "published_at": "2026-11-30T13:03:27+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. share buy-back programme update for week 48 2026",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Schouw & Co. announced details of its share buy-back programme for week 48 of 2026. The article reports on the company's capital allocation activity during this period without commentary or editorial framing."
+    },
+    {
+      "id": 812801,
+      "story_id": 2106,
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nUWdzMTUtc2ZDelJSTm1ZQ2lhTm1zYlBDaVdld2p4czktUW44NDR2cUxqTHFfMXYxREwtU1Vuc1p5M1NMbkJudGhKNTFadkU4MG5zWQ?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 31 2026 - Taiwan News",
+      "source_name": "Taiwan News",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-08-03T07:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. executes share repurchase program in week 31 2026",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Schouw & Co. announced a share buy-back programme for week 31 of 2026. The article reports on the company's capital allocation activity during this period without additional commentary or context provided in the available summary material."
+    },
+    {
+      "id": 812835,
+      "story_id": 2913,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ic1lGUGdQNmJVQ1p6OEpEQ1ozTzMwZHlRNHI1VHh4RkhqS0tCbEFua29JSDktZFR4NUVRNFAyWkt1S0V6UGQ4SnZaZ2hOR1BTS3V0QkhONzZQVUxtcVBrajhCZVo?oc=5",
+      "title": "Gráfico de rentabilidades estacionales de Aktieselskabet Schouw & Co. (5RF.MU) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-27T07:01:46+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Seasonal profitability chart for Schouw & Co stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance publishes a seasonal return chart for Schouw & Co (ticker 5RF.MU), a Danish industrial conglomerate. The article is a technical stock-analysis tool with no commentary or news peg related to the company's operations or performance narratives."
+    },
+    {
+      "id": 812948,
+      "story_id": 659,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVE1dFY3a2FuWFg5a1ZtQXNhZnFNLXN2cFdoV1BFOVNqUm4tUWFEamZyS3NacGFpYms5UnNiTVBDTEY1V1A0ODMyTk5KSTFtSVNfOVFBQVpOTjFtOVZjWG51czFCTE9ENzJJS001WEtJWmtxbUdIMENzV1JVWHB4RmsxWXRGLWVoV0wzWjdrSkxKSTZjV3Z3LUdKYTEwSlRoTWdTeU82NFVPRDZB?oc=5",
+      "title": "Skretting appoints new sustainability and communications director - IntraFish",
+      "source_name": "IntraFish",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2025-05-28T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVE1dFY3a2FuWFg5a1ZtQXNhZnFNLXN2cFdoV1BFOVNqUm4tUWFEamZyS3NacGFpYms5UnNiTVBDTEY1V1A0ODMyTk5KSTFtSVNfOVFBQVpOTjFtOVZjWG51czFCTE9ENzJJS001WEtJWmtxbUdIMENzV1JVWHB4RmsxWXRGLWVoV0wzWjdrSkxKSTZjV3Z3LUdKYTEwSlRoTWdTeU82NFVPRDZB?oc=5\" target=\"_blank\">Skretting appoints new sustainability and communications director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>"
+    },
+    {
+      "id": 813018,
+      "story_id": 2912,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Qc0VEMTJvc2xxWDM4NFRzWHJqaEk0MG1LSGZEcVAyUWdrdTdJQXVEZHRiWjFHX2duc01zRHRnNjZPeWp4NlZva0RROHdRZnNjcUFaX3RsVFh4UmZKZml5Z21sYWtKdEU5V1pTejVvSXMxRXE4c0k2UG1n?oc=5",
+      "title": "Utrolig om dødelighet i oppdrett - Dagens Næringsliv",
+      "source_name": "Dagens Næringsliv",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-02-09T08:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9Qc0VEMTJvc2xxWDM4NFRzWHJqaEk0MG1LSGZEcVAyUWdrdTdJQXVEZHRiWjFHX2duc01zRHRnNjZPeWp4NlZva0RROHdRZnNjcUFaX3RsVFh4UmZKZml5Z21sYWtKdEU5V1pTejVvSXMxRXE4c0k2UG1n?oc=5\" target=\"_blank\">Utrolig om dødelighet i oppdrett</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dagens Næringsliv</font>"
+    },
+    {
+      "id": 813231,
+      "story_id": 2911,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjEzd2xUVFRTeHFqSlY5TEoxN012QnpyWGJDWnVHeHUwcUhFSmhSQVFOV1pFS1JyQVpXbUF6a0p3YUN2R0NkeWpxR1FJQjdOTThMWXdhVGVtYmJfWFpaWWxoVTVJdUpsMGltT0FGOVV5MkEyOHZiVDZOYVMtMFJKWmFxXzZpNUFkMDlfSklaZXI1eWQ4dld1RWJHdlBXaVRzUlZ4Rm41S0EtdVRCWFpFYkNkeVhzQV9WTVY5OHFMRnM?oc=5",
+      "title": "Skretting crea gerencia de Ingredientes Novedosos - Salmonexpert",
+      "source_name": "Salmonexpert",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2019-11-05T08:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjEzd2xUVFRTeHFqSlY5TEoxN012QnpyWGJDWnVHeHUwcUhFSmhSQVFOV1pFS1JyQVpXbUF6a0p3YUN2R0NkeWpxR1FJQjdOTThMWXdhVGVtYmJfWFpaWWxoVTVJdUpsMGltT0FGOVV5MkEyOHZiVDZOYVMtMFJKWmFxXzZpNUFkMDlfSklaZXI1eWQ4dld1RWJHdlBXaVRzUlZ4Rm41S0EtdVRCWFpFYkNkeVhzQV9WTVY5OHFMRnM?oc=5\" target=\"_blank\">Skretting crea gerencia de Ingredientes Novedosos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>"
     }
   ],
   "share_of_voice": {
@@ -133778,7 +133978,7 @@
         "week": "2019-W45",
         "BioMar": 4,
         "Cargill": 0,
-        "Skretting": 1
+        "Skretting": 2
       },
       {
         "week": "2019-W47",
@@ -135362,7 +135562,7 @@
         "week": "2025-W22",
         "BioMar": 9,
         "Cargill": 0,
-        "Skretting": 5
+        "Skretting": 6
       },
       {
         "week": "2025-W23",
@@ -135584,7 +135784,7 @@
         "week": "2026-W07",
         "BioMar": 17,
         "Cargill": 8,
-        "Skretting": 4
+        "Skretting": 5
       },
       {
         "week": "2026-W08",
@@ -135732,7 +135932,7 @@
       },
       {
         "week": "2026-W32",
-        "BioMar": 13,
+        "BioMar": 14,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -135828,15 +136028,21 @@
       },
       {
         "week": "2026-W48",
-        "BioMar": 56,
+        "BioMar": 57,
         "Cargill": 0,
         "Skretting": 5
+      },
+      {
+        "week": "2026-W49",
+        "BioMar": 1,
+        "Cargill": 0,
+        "Skretting": 0
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2174
+        "count": 2177
       },
       {
         "company": "Cargill",
@@ -135844,7 +136050,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1326
+        "count": 1329
       }
     ]
   }
