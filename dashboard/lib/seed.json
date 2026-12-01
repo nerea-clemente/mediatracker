@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T22:44:55+00:00",
+  "generated_at": "2026-12-01T06:32:02+00:00",
   "stats": {
-    "mention_count": 3826,
+    "mention_count": 3827,
     "story_count": 2743,
-    "analyzed_count": 2177,
+    "analyzed_count": 2178,
     "off_topic_mentions": 152,
     "off_topic_stories": 91
   },
@@ -472,7 +472,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 4,
+      "pickup_count": 5,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -132315,6 +132315,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjEzd2xUVFRTeHFqSlY5TEoxN012QnpyWGJDWnVHeHUwcUhFSmhSQVFOV1pFS1JyQVpXbUF6a0p3YUN2R0NkeWpxR1FJQjdOTThMWXdhVGVtYmJfWFpaWWxoVTVJdUpsMGltT0FGOVV5MkEyOHZiVDZOYVMtMFJKWmFxXzZpNUFkMDlfSklaZXI1eWQ4dld1RWJHdlBXaVRzUlZ4Rm41S0EtdVRCWFpFYkNkeVhzQV9WTVY5OHFMRnM?oc=5\" target=\"_blank\">Skretting crea gerencia de Ingredientes Novedosos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>"
+    },
+    {
+      "id": 814483,
+      "story_id": 2910,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yVEl5OGNBYjVQVmZQVUduRGs3WTZqSDY0Z3Npd0lQOXd0S3FlVGJzV3RIWXM4TjhNVkhKRU1NZFV4aTJpNkpldVBncGc2UGdjUEY1NlprdEEyc08tZFFUeGp1ZmU?oc=5",
+      "title": "Aktieselskabet Schouw & Co. (5RF.MU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-27T07:01:46+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock seasonal returns data visualization for Schouw & Co.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This article is a Yahoo Finance chart showing seasonal return patterns for Schouw & Co. shares. It is a data-driven financial tool rather than news coverage or analysis."
     }
   ],
   "share_of_voice": {
@@ -136028,7 +136052,7 @@
       },
       {
         "week": "2026-W48",
-        "BioMar": 57,
+        "BioMar": 58,
         "Cargill": 0,
         "Skretting": 5
       },
@@ -136042,7 +136066,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2177
+        "count": 2178
       },
       {
         "company": "Cargill",
