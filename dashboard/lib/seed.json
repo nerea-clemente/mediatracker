@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T06:32:02+00:00",
+  "generated_at": "2026-12-01T10:21:26+00:00",
   "stats": {
-    "mention_count": 3827,
+    "mention_count": 3831,
     "story_count": 2743,
-    "analyzed_count": 2178,
-    "off_topic_mentions": 152,
+    "analyzed_count": 2181,
+    "off_topic_mentions": 154,
     "off_topic_stories": 91
   },
   "outlets": [
@@ -453,12 +453,12 @@
       "headline": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
       "story_summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information.",
       "first_seen": "2026-11-27T15:16:08+00:00",
-      "last_seen": "2026-11-29T16:53:57+00:00",
+      "last_seen": "2026-11-29T21:39:58+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 6,
+      "pickup_count": 8,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -1271,7 +1271,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 6,
+      "pickup_count": 7,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -3620,14 +3620,14 @@
     {
       "id": 2335,
       "headline": "Oferta por la empresa Biomar de León - Digital de León",
-      "story_summary": "A Spanish news outlet reports on an offer or acquisition involving a company called Biomar located in León. The article title suggests a business transaction but without access to full content, the specific nature and details remain unclear from the headline alone. The article does not appear to concern BioMar Group, the Danish aquaculture feed producer, but rather a local Spanish company that shares the name Biomar. This is consistent with the pattern of Spanish companies with similar names (e.g., Biomar S.A., the hydrocarbon/VAT-related entity).",
-      "first_seen": "2026-09-02T07:55:00+00:00",
+      "story_summary": "The article appears to reference a business offer or transaction involving a company named Biomar based in León, Spain. Without access to the full article text, it is unclear whether this refers to the target BioMar aquaculture feed producer or a different Spanish company sharing the name Biomar de León, which suggests a local León-based entity unrelated to the Danish aquaculture business headquartered in Aarhus, Denmark.",
+      "first_seen": "2026-09-02T07:00:00+00:00",
       "last_seen": "2026-09-02T07:55:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": false,
       "company": "BioMar"
     },
@@ -132339,6 +132339,102 @@
         "none"
       ],
       "summary": "This article is a Yahoo Finance chart showing seasonal return patterns for Schouw & Co. shares. It is a data-driven financial tool rather than news coverage or analysis."
+    },
+    {
+      "id": 815390,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwS0tFb1lhbDI3Q2g2N1lwQ1pNQTQtdDJ0U05jT05OUnAyc0tYQVo1NXdrZXhOV3pJd3llUjZEcWhoQVJ1bjBrUGlqSFBqdWVEbjM1LWxKQ0RxU1hCNU9IZHlKMURDdzh4ZDRMcW50VjAtdw?oc=5",
+      "title": "Gráfico interactivo de acciones de BIO Mar 2027 300.000 call (BIO270319C00300000) - Yahoo Finanzas",
+      "source_name": "Yahoo Finanzas",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-29T21:39:58+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial derivative options chart for ticker symbol BIO",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance page displaying an interactive stock chart for a call option on a ticker symbol abbreviated as BIO Mar. The article is not about BioMar Group, the aquaculture feed producer, but rather appears to be a generic financial derivatives tracking page on Yahoo Finance's Spanish-language site."
+    },
+    {
+      "id": 815392,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1STWNUUm1SRmo5T2U2R0xSaWszbmdtbmwwS196NUxWWUd3cVJPTERpeG5lczZPNWZSUVIyMjhERUVwREd5dk4yNFVEdGhhMW9HdjVuY3hBUFlxd21aWVNxLVgwd2JaQkhKVER2cHpLZThuZEFV?oc=5",
+      "title": "Precios históricos de acciones y datos de BIO Mar 2027 300.000 call (BIO270319C00300000) - Yahoo Finanzas",
+      "source_name": "Yahoo Finanzas",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-29T21:02:19+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial data and historical stock prices for options contract",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This article is a financial data page displaying historical stock prices and option contract information for a ticker symbol BIO with a March 2027 300,000 call option. The content is a standard financial reference tool rather than news coverage about the company itself."
+    },
+    {
+      "id": 815416,
+      "story_id": 2775,
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVk1Cb1h0WWpfYVNlNTdkaE1xYUtkLWhsQmVhQWxpcXp2QUZZY29nMk05R1FYR2t1TzVTNGpJSGdHbXV0STlheE9JeTQ0U2pUVzVyUXVkYi1reFMwcmhjcDdCQnh5dC00YXVHbmlFelQxOXoxLVdmellzUlpCQklXV1NHeEZWZVJhemZsaS0yWlI2dkZCNHppZmduOVpsdDZHa0NKREJ1ZTRiR0laNzYtcmk2SFRacms0YTVIYkk2aDgwNEJldWZ2cVk2WTJKT0NBMWJ4WlJfcnN3NEYtXzFjQ0Q2WTdIX3FYV3haUHJlRkktS2M1NkhaalhQX3FmQlFBX25HNTMwQWJodw?oc=5",
+      "title": "BIOMAR: Record Q3 earnings lifted FY revenue and EBIT guidance despite softer volume expectations - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNVk1Cb1h0WWpfYVNlNTdkaE1xYUtkLWhsQmVhQWxpcXp2QUZZY29nMk05R1FYR2t1TzVTNGpJSGdHbXV0STlheE9JeTQ0U2pUVzVyUXVkYi1reFMwcmhjcDdCQnh5dC00YXVHbmlFelQxOXoxLVdmellzUlpCQklXV1NHeEZWZVJhemZsaS0yWlI2dkZCNHppZmduOVpsdDZHa0NKREJ1ZTRiR0laNzYtcmk2SFRacms0YTVIYkk2aDgwNEJldWZ2cVk2WTJKT0NBMWJ4WlJfcnN3NEYtXzFjQ0Q2WTdIX3FYV3haUHJlRkktS2M1NkhaalhQX3FmQlFBX25HNTMwQWJodw?oc=5\" target=\"_blank\">BIOMAR: Record Q3 earnings lifted FY revenue and EBIT guidance despite softer volume expectations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 815464,
+      "story_id": 2335,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVdvSjBoU0kyc1pQdkZqSFFKS1dQbHNmMFUxUFlwSmVJNXFaaE1lcXV1bXZ5TWVXNXNfY1JFTWdqaHpTT3FGMlMzTmgzQnNKbVJrcTVISS1Rc1haOEJlZ2lqVzZNWW1NWUFCRzdaR3Q2VGlvcmQxYnRrMnRBUnpPSUtZRDNYR1dsQXZDN0hraHlaV1ItZXVGZlpsVHnSAaIBQVVfeXFMTk8wNy10VHZEcmJublNwaExlY2pEUjBOZ1hybjZ5VjdseWxfcnYxanVQMlhNTVJwRmM1RE1RNGdzUE92SUF3VTNpX29tUUFCNi1hS1VqdU1SSF9US0NhYVhVUkl5US1mV2k1QWtZYm5zUmZPVVBTQUYwZWxBejRKd1lLMUVzeFdhN3YzQVEtLVJ1VjRKeXdFN3hQeHptcl9qbERB?oc=5",
+      "title": "Oferta por la empresa Biomar de León - Digital de León",
+      "source_name": "Digital de León",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-09-02T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "passing",
+      "angle": "Local business offer or acquisition rumor involving Biomar de León",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "The article appears to reference a business offer or transaction involving a company named Biomar based in León, Spain. Without access to the full article text, it is unclear whether this refers to the target BioMar aquaculture feed producer or a different Spanish company sharing the name Biomar de León, which suggests a local León-based entity unrelated to the Danish aquaculture business headquartered in Aarhus, Denmark."
     }
   ],
   "share_of_voice": {
@@ -135980,7 +136076,7 @@
       },
       {
         "week": "2026-W36",
-        "BioMar": 38,
+        "BioMar": 39,
         "Cargill": 0,
         "Skretting": 5
       },
@@ -136034,7 +136130,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 68,
+        "BioMar": 69,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -136052,7 +136148,7 @@
       },
       {
         "week": "2026-W48",
-        "BioMar": 58,
+        "BioMar": 60,
         "Cargill": 0,
         "Skretting": 5
       },
@@ -136066,7 +136162,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2178
+        "count": 2182
       },
       {
         "company": "Cargill",
