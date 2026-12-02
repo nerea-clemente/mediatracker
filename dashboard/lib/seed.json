@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T00:09:13+00:00",
+  "generated_at": "2026-12-02T07:04:46+00:00",
   "stats": {
-    "mention_count": 3834,
+    "mention_count": 3835,
     "story_count": 2745,
-    "analyzed_count": 2184,
+    "analyzed_count": 2185,
     "off_topic_mentions": 154,
     "off_topic_stories": 91
   },
@@ -435,6 +435,20 @@
   ],
   "stories": [
     {
+      "id": 2891,
+      "headline": "Precios históricos de acciones y datos de BIO Mar 2027 370.000 call (BIO270319C00370000) - Yahoo Finanzas",
+      "story_summary": "This article appears to be a financial data listing for a BIO options contract (call option with strike price 370,000, expiring March 19, 2027) on Yahoo Finanzas. The content is a technical market data page rather than news coverage of a company or brand.",
+      "first_seen": "2026-11-23T20:54:23+00:00",
+      "last_seen": "2026-12-01T13:13:33+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 4,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2873,
       "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
       "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
@@ -501,20 +515,6 @@
         "financial"
       ],
       "pickup_count": 19,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2891,
-      "headline": "Precios históricos de acciones y datos de BIO Mar 2027 370.000 call (BIO270319C00370000) - Yahoo Finanzas",
-      "story_summary": "This article appears to be a financial data listing for a BIO options contract (call option with strike price 370,000, expiring March 19, 2027) on Yahoo Finanzas. The content is a technical market data page rather than news coverage of a company or brand.",
-      "first_seen": "2026-11-23T20:54:23+00:00",
-      "last_seen": "2026-11-28T01:07:36+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -132542,6 +132542,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSzJDaG9vUGlSX3lWWHFQTENJbXhFaFhuV2dCQjh0ZWRFcnh0RzFMYUQ1bUNobnVtbU9uWUxlR21uM3V4YU1hbERZY1FKcDNnT1ZnYklxRnpCVnQ4RmRjZmo0X1VwYms1UktMX3E0MTluTElB?oc=5\" target=\"_blank\">Hans Skretting er 85 år</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">fvn.no</font>"
+    },
+    {
+      "id": 817033,
+      "story_id": 2891,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9obGZTVE1WWGhrelBYWXFqSlE4QUppM29JTnp4WUhQektoSFhreURlN1BRSGdBMDlZNThCNlF5N2ozOEhUeDFYUGFteW9rUWdzd2s2X28xQ0xQajNocWNTNnpQaw?oc=5",
+      "title": "Accionistas principales de acciones de BioMar Group A/S (BIOMAC.XC) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-01T13:13:33+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial disclosure of major shareholders in BioMar Group stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance publishes a standard financial disclosure article listing the principal shareholders of BioMar Group A/S (BIOMAC.XC). The article is a routine stockholder information resource with no news events or developments described."
     }
   ],
   "share_of_voice": {
@@ -136267,7 +136291,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 2,
+        "BioMar": 3,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -136275,7 +136299,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2184
+        "count": 2185
       },
       {
         "company": "Cargill",
