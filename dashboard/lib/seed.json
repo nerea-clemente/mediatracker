@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T10:21:26+00:00",
+  "generated_at": "2026-12-02T00:09:13+00:00",
   "stats": {
-    "mention_count": 3831,
-    "story_count": 2743,
-    "analyzed_count": 2181,
+    "mention_count": 3834,
+    "story_count": 2745,
+    "analyzed_count": 2184,
     "off_topic_mentions": 154,
     "off_topic_stories": 91
   },
@@ -435,6 +435,20 @@
   ],
   "stories": [
     {
+      "id": 2873,
+      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
+      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
+      "first_seen": "2026-11-18T15:54:57+00:00",
+      "last_seen": "2026-11-30T16:40:20+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 23,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2914,
       "headline": "Schouw & Co. share buy-back programme, week 48 2026 - The Manila Times",
       "story_summary": "Schouw & Co. announced details of its share buy-back programme for week 48 of 2026. The article reports on the company's capital allocation activity during this period without commentary or editorial framing.",
@@ -473,20 +487,6 @@
         "financial"
       ],
       "pickup_count": 5,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2873,
-      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
-      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
-      "first_seen": "2026-11-18T15:54:57+00:00",
-      "last_seen": "2026-11-29T00:32:55+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 22,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -30826,6 +30826,20 @@
       "company": "Skretting"
     },
     {
+      "id": 2916,
+      "headline": "BioMar realizará seminario con foco en probióticos - Salmonexpert",
+      "story_summary": "BioMar announced plans to hold a seminar with a focus on probiotics. The event represents the company's engagement with the aquaculture industry on feed additive topics.",
+      "first_seen": "2019-12-02T08:00:00+00:00",
+      "last_seen": "2019-12-02T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 1784,
       "headline": "Skretting wins global contract to supply Atlantic Sapphire's land-based salmon farms - SalmonBusiness",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxONk1mc3p3cG9fSWNWb2xPZTVkS08zUFBKQnltNGg1cVlLQmxtMjhXdG9BTmx6cFkweTRBLVBpU0g2YzNDVkpuTXdBQlhQbVhNVXpXekNHZGNsZHJHSjd5UmVkQTBLS25wQ2VwUzJLUks2a0NXdWZjMi04OUpOMTZ0bWJrMUptN3o2SWttbnFEWGVZUnhhUWZQTjZqd1BIY0dpbVBXa1lqeWI2bnRPbFN3Sl94MmJid9IBtgFBVV95cUxONk1mc3p3cG9fSWNWb2xPZTVkS08zUFBKQnltNGg1cVlLQmxtMjhXdG9BTmx6cFkweTRBLVBpU0g2YzNDVkpuTXdBQlhQbVhNVXpXekNHZGNsZHJHSjd5UmVkQTBLS25wQ2VwUzJLUks2a0NXdWZjMi04OUpOMTZ0bWJrMUptN3o2SWttbnFEWGVZUnhhUWZQTjZqd1BIY0dpbVBXa1lqeWI2bnRPbFN3Sl94MmJidw?oc=5\" target=\"_blank\">Skretting wins global contract to supply Atlantic Sapphire's land-based salmon farms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SalmonBusiness</font>",
@@ -37678,6 +37692,20 @@
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tVWVRVFZVUXJYYXNWdUROdWdwUC1wYldqWjJYNkYzR0Ryc2VJZ1hYTGRPRzA2em9FRzE2ZHhzUmQxQ3hrbEtKVE81bmRNeTFEdFRj?oc=5\" target=\"_blank\">Skretting satser på LNG</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iLaks</font>",
       "first_seen": "2014-05-15T07:00:00+00:00",
       "last_seen": "2014-05-15T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
+      "id": 2915,
+      "headline": "Hans Skretting er 85 år - fvn.no",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSzJDaG9vUGlSX3lWWHFQTENJbXhFaFhuV2dCQjh0ZWRFcnh0RzFMYUQ1bUNobnVtbU9uWUxlR21uM3V4YU1hbERZY1FKcDNnT1ZnYklxRnpCVnQ4RmRjZmo0X1VwYms1UktMX3E0MTluTElB?oc=5\" target=\"_blank\">Hans Skretting er 85 år</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">fvn.no</font>",
+      "first_seen": "2014-05-09T07:00:00+00:00",
+      "last_seen": "2014-05-09T07:00:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
@@ -132401,16 +132429,21 @@
       "matched_keyword": "BioMar",
       "company": "BioMar",
       "is_about_target_brand": true,
-      "sentiment": "neutral",
-      "sentiment_confidence": 0.0,
-      "prominence": "passing",
-      "angle": "",
-      "key_claims": [],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Record Q3 earnings drive full-year guidance upgrade despite volume headwinds",
+      "key_claims": [
+        "BioMar achieved record Q3 earnings",
+        "Full-year revenue guidance was raised",
+        "Full-year EBIT guidance was raised",
+        "Volume expectations are softer than previously anticipated"
+      ],
       "people_quoted": [],
       "risk_flags": [
-        "none"
+        "financial"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNVk1Cb1h0WWpfYVNlNTdkaE1xYUtkLWhsQmVhQWxpcXp2QUZZY29nMk05R1FYR2t1TzVTNGpJSGdHbXV0STlheE9JeTQ0U2pUVzVyUXVkYi1reFMwcmhjcDdCQnh5dC00YXVHbmlFelQxOXoxLVdmellzUlpCQklXV1NHeEZWZVJhemZsaS0yWlI2dkZCNHppZmduOVpsdDZHa0NKREJ1ZTRiR0laNzYtcmk2SFRacms0YTVIYkk2aDgwNEJldWZ2cVk2WTJKT0NBMWJ4WlJfcnN3NEYtXzFjQ0Q2WTdIX3FYV3haUHJlRkktS2M1NkhaalhQX3FmQlFBX25HNTMwQWJodw?oc=5\" target=\"_blank\">BIOMAR: Record Q3 earnings lifted FY revenue and EBIT guidance despite softer volume expectations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+      "summary": "BioMar posted record third-quarter earnings results that prompted the company to raise its full-year revenue and EBIT guidance. Despite the positive earnings performance, the company tempered expectations by signaling softer volume growth for the remainder of the year."
     },
     {
       "id": 815464,
@@ -132435,6 +132468,80 @@
         "none"
       ],
       "summary": "The article appears to reference a business offer or transaction involving a company named Biomar based in León, Spain. Without access to the full article text, it is unclear whether this refers to the target BioMar aquaculture feed producer or a different Spanish company sharing the name Biomar de León, which suggests a local León-based entity unrelated to the Danish aquaculture business headquartered in Aarhus, Denmark."
+    },
+    {
+      "id": 816076,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mYlFzc0VXTF95V19CMzFVUVRuZFE4WUdieHZYZlZiOEptQ1U3Y3Y4eFdRX0lRS1RiWDB2VGRDZElHNmJ5dE1ZaE9FSnNzV0JRZks1Q0tZZmo3UTlfUFdwM1NvenJVbmxy?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XC) stock price, news, quote and history - Yahoo Finance Australia",
+      "source_name": "Yahoo Finance Australia",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-30T16:40:20+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock listing page for BioMar Group A/S on Yahoo Finance Australia",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance Australia stock information page for BioMar Group A/S (ticker BIOMAC.XC). The page provides stock price data, news aggregation, quotes, and historical information for the publicly listed aquaculture feed company."
+    },
+    {
+      "id": 816368,
+      "story_id": 2916,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmo5NUZUeDhmM2tadm9WSk9laHNURHJfLUlSczVYYmpCYWktM0xCeFhzendOTTZwYzU3QkxTZ1Jsd1NHMjFIZnpudVBXdFhRclhBQ3luaDY5aHJiMG9pNmQ3VFA0VmNpT1NLX2tzWWhaQ2dwanBrZFl6NnpxcGRqbjVGTTR4TUYwX2haVzlkeFBPc09MV0N6XzhFZ0lULVZid0cxZlVuRVE2R3lXOHUtYmIwa0trS254WlE?oc=5",
+      "title": "BioMar realizará seminario con foco en probióticos - Salmonexpert",
+      "source_name": "Salmonexpert",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2019-12-02T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "secondary",
+      "angle": "BioMar to host seminar on probiotics in aquaculture feeds",
+      "key_claims": [
+        "BioMar is organizing a seminar focused on probiotics"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar announced plans to hold a seminar with a focus on probiotics. The event represents the company's engagement with the aquaculture industry on feed additive topics."
+    },
+    {
+      "id": 816548,
+      "story_id": 2915,
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSzJDaG9vUGlSX3lWWHFQTENJbXhFaFhuV2dCQjh0ZWRFcnh0RzFMYUQ1bUNobnVtbU9uWUxlR21uM3V4YU1hbERZY1FKcDNnT1ZnYklxRnpCVnQ4RmRjZmo0X1VwYms1UktMX3E0MTluTElB?oc=5",
+      "title": "Hans Skretting er 85 år - fvn.no",
+      "source_name": "fvn.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2014-05-09T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSzJDaG9vUGlSX3lWWHFQTENJbXhFaFhuV2dCQjh0ZWRFcnh0RzFMYUQ1bUNobnVtbU9uWUxlR21uM3V4YU1hbERZY1FKcDNnT1ZnYklxRnpCVnQ4RmRjZmo0X1VwYms1UktMX3E0MTluTElB?oc=5\" target=\"_blank\">Hans Skretting er 85 år</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">fvn.no</font>"
     }
   ],
   "share_of_voice": {
@@ -132850,7 +132957,7 @@
         "week": "2014-W19",
         "BioMar": 2,
         "Cargill": 1,
-        "Skretting": 0
+        "Skretting": 1
       },
       {
         "week": "2014-W20",
@@ -134111,6 +134218,12 @@
         "BioMar": 1,
         "Cargill": 0,
         "Skretting": 2
+      },
+      {
+        "week": "2019-W49",
+        "BioMar": 1,
+        "Cargill": 0,
+        "Skretting": 0
       },
       {
         "week": "2019-W51",
@@ -136154,7 +136267,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 1,
+        "BioMar": 2,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -136162,7 +136275,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2182
+        "count": 2184
       },
       {
         "company": "Cargill",
@@ -136170,7 +136283,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1329
+        "count": 1330
       }
     ]
   }
