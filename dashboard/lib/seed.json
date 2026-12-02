@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T13:38:02+00:00",
+  "generated_at": "2026-12-02T17:12:45+00:00",
   "stats": {
-    "mention_count": 3835,
-    "story_count": 2745,
-    "analyzed_count": 2185,
+    "mention_count": 3836,
+    "story_count": 2746,
+    "analyzed_count": 2186,
     "off_topic_mentions": 154,
     "off_topic_stories": 91
   },
@@ -14579,6 +14579,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 2917,
+      "headline": "BioMar partners with Cefetra to reduce emissions at ingredient level - SeafoodSource",
+      "story_summary": "BioMar has announced a partnership with Cefetra aimed at reducing greenhouse gas emissions in aquaculture feed production, targeting sustainability improvements at the ingredient sourcing stage. The collaboration represents BioMar's commitment to lowering the environmental footprint of its feed products.",
+      "first_seen": "2025-09-09T07:00:00+00:00",
+      "last_seen": "2025-09-09T07:00:00+00:00",
+      "primary_sentiment": "positive",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 706,
@@ -132566,6 +132580,33 @@
         "none"
       ],
       "summary": "Yahoo Finance publishes a standard financial disclosure article listing the principal shareholders of BioMar Group A/S (BIOMAC.XC). The article is a routine stockholder information resource with no news events or developments described."
+    },
+    {
+      "id": 818355,
+      "story_id": 2917,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTm5XRW94dHVMSWNueUZISy1lbVBJcDlIdzVod0ttckZ6aXNvNTVYOFZDZGxkR0VCdThYYWtTRlhwN0lobjR6Tk1BOFl3MnBsM3haZF83Tm1UZnNoRWsxdUdqdVNhT2dua1VfZFJJZHNHR2gzc2Q2V0l4NWsyUGVGUGJnZ3lwX0lBOHd1WWFmZDlsQnA5ei1rWGpNYm9vVzJWNjRJUnpwMUdpaXJPZkozbDE2TEJrZUVTUDlpSnE1VGpZQmM1MkZJVzNR?oc=5",
+      "title": "BioMar partners with Cefetra to reduce emissions at ingredient level - SeafoodSource",
+      "source_name": "SeafoodSource",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2025-09-09T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar partners with Cefetra on sustainable feed ingredient sourcing",
+      "key_claims": [
+        "BioMar is partnering with Cefetra to reduce emissions",
+        "The partnership focuses on reducing emissions at the ingredient level in aquaculture feed"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar has announced a partnership with Cefetra aimed at reducing greenhouse gas emissions in aquaculture feed production, targeting sustainability improvements at the ingredient sourcing stage. The collaboration represents BioMar's commitment to lowering the environmental footprint of its feed products."
     }
   ],
   "share_of_voice": {
@@ -135907,7 +135948,7 @@
       },
       {
         "week": "2025-W37",
-        "BioMar": 4,
+        "BioMar": 5,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -136299,7 +136340,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2185
+        "count": 2186
       },
       {
         "company": "Cargill",
