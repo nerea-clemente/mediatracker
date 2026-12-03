@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T17:12:45+00:00",
+  "generated_at": "2026-12-03T05:26:31+00:00",
   "stats": {
-    "mention_count": 3836,
+    "mention_count": 3845,
     "story_count": 2746,
-    "analyzed_count": 2186,
+    "analyzed_count": 2194,
     "off_topic_mentions": 154,
     "off_topic_stories": 91
   },
@@ -436,15 +436,15 @@
   "stories": [
     {
       "id": 2891,
-      "headline": "Precios históricos de acciones y datos de BIO Mar 2027 370.000 call (BIO270319C00370000) - Yahoo Finanzas",
-      "story_summary": "This article appears to be a financial data listing for a BIO options contract (call option with strike price 370,000, expiring March 19, 2027) on Yahoo Finanzas. The content is a technical market data page rather than news coverage of a company or brand.",
+      "headline": "Estado de resultados de BioMar Group A/S (2IT.F) - Yahoo",
+      "story_summary": "Yahoo Finance publishes BioMar Group A/S financial results. The article provides earnings or operational performance data for the aquaculture feed producer.",
       "first_seen": "2026-11-23T20:54:23+00:00",
-      "last_seen": "2026-12-01T13:13:33+00:00",
+      "last_seen": "2026-12-02T18:18:11+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
-        "none"
+        "financial"
       ],
-      "pickup_count": 4,
+      "pickup_count": 9,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -453,12 +453,26 @@
       "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
       "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
       "first_seen": "2026-11-18T15:54:57+00:00",
-      "last_seen": "2026-11-30T16:40:20+00:00",
+      "last_seen": "2026-12-02T07:24:25+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 23,
+      "pickup_count": 24,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2886,
+      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
+      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
+      "first_seen": "2026-11-17T00:09:13+00:00",
+      "last_seen": "2026-12-02T05:31:18+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 20,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -501,20 +515,6 @@
         "financial"
       ],
       "pickup_count": 5,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2886,
-      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
-      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
-      "first_seen": "2026-11-17T00:09:13+00:00",
-      "last_seen": "2026-11-28T04:47:42+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 19,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -4688,7 +4688,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -23364,7 +23364,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -132607,6 +132607,222 @@
         "none"
       ],
       "summary": "BioMar has announced a partnership with Cefetra aimed at reducing greenhouse gas emissions in aquaculture feed production, targeting sustainability improvements at the ingredient sourcing stage. The collaboration represents BioMar's commitment to lowering the environmental footprint of its feed products."
+    },
+    {
+      "id": 819020,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZWllR2ROZkxmWjVFY2FyWkxhSWJCUlNCMkhXTmpvdHhwRmI5QzVsQVB4LWo3MWI1cVdVaUs5cWlRR2c1N3Y2c2VxdWNpS1dRT0lWclhyMTg0N1FwaFZjcGpOUUstZ0tW?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XD) stock price, news, quote and history - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T07:24:25+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock listing and financial data aggregation page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance UK stock information page for BioMar Group A/S (ticker: BIOMAC.XD) providing market data and historical information. The page serves as a reference tool for investors tracking the company's publicly traded shares."
+    },
+    {
+      "id": 819028,
+      "story_id": 2886,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEdENwamFXRHUya1dEYkdxQ0xOQkRuWHpXR2psd2ZySWtObjJDRzNQczBSY00tdWNmRGktYVpkZl8weEpfeDdGTGZxZWZWU1p4S3pSTllCNGFQdmRKa0Y2RzlWaw?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XD) options chain - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T05:31:18+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial data page listing options chain information",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance UK page displaying the options chain data for BioMar Group A/S shares traded under the ticker BIOMAC.XD. The article contains no news, commentary, or substantive information about the company itself, only market data presentation functionality."
+    },
+    {
+      "id": 819069,
+      "story_id": 2901,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeFlvVVg1cjB3MDc4Q2lkaDU0NnNsYXRHVGFJWUJ4SU8yM2NnTzdDYnBsVWZYMnZEcGU2bHZxd0JRRXZrV3QxR3pXWXhsVnB6cjhDdTI2Y3BOYjMwb1JTTi16VGZTYkhmdDM4a1VPUzZrQ2ZIQ3NqekZhV2lOMl9feWVwbDBGTGpCZWNRWGt5NA?oc=5",
+      "title": "BioMar Group A/S I (2IT.F) Q2 FY2026 earnings call transcript - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-08-13T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Q2 FY2026 earnings call transcript publication",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance published a transcript of BioMar Group A/S's Q2 FY2026 earnings call. The article provides access to the company's financial results discussion and management commentary from the second fiscal quarter of 2026."
+    },
+    {
+      "id": 819321,
+      "story_id": 2891,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aeFdWaEpzbTlHRDlORUNfZ3dQRExHSXZvdEFRS3pkbERXMzJpMm50b1R1QU5ZRGpDZFFCNEppX09ibUhkZlRWaVpnZF9sWXRfWDFrTUdEaGItMUNXNlE?oc=5",
+      "title": "Accionistas principales de acciones de BioMar Group A/S (2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T14:21:28+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Listing of principal shareholders in BioMar Group A/S",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "The article presents information about the main shareholders of BioMar Group A/S, the aquaculture feed company. This appears to be a standard shareholder disclosure or corporate governance reference document from Yahoo Finance or a financial data provider."
+    },
+    {
+      "id": 819324,
+      "story_id": 2891,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PMGZoOFZEVkV5anFiaERZeGJmbkhvWEFiTlRabVdjZ251WmdUZWl1TXFVWFpuZ252TGdEZXU1NkxXTDVqZHY1bWE1ZUZPTmthWHVGbEFqWE9NOWhRbkRqUg?oc=5",
+      "title": "Flujo de caja de BioMar Group A/S (2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T18:18:11+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial data publication for BioMar Group shares",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance published cash flow information for BioMar Group A/S trading under ticker 2IT.F. The article appears to be an automated financial data feed rather than editorial coverage with substantive content about the company's operations or performance."
+    },
+    {
+      "id": 819328,
+      "story_id": 2891,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5VkFORnl3TU5ERkVuME5QVzdEQzVYRU1hM3NYakk1WEZQejE2Y2VBSFo0NXNVMnloOFFsOE9wQ21vWEs3MlFmQ0pYLTA0ZzdaLWt2UlB2ak5BelE?oc=5",
+      "title": "Gráfico de acciones interactivo de BioMar Group A/S(2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T17:03:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock price chart for BioMar Group A/S trading tool",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance provides an interactive stock price chart for BioMar Group A/S listed on the Frankfurt exchange under ticker 2IT.F. The article is a standard financial data tool with no news content or commentary."
+    },
+    {
+      "id": 819330,
+      "story_id": 2891,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44em9ldDM0MDV1a3FDWVJ3a2Y3WC1TeUM4OFRuTGI3UVFyZi15TXpnY2tUM1BZVUwwY05BT3pjWlpUWGw2emc1ZDJFRU52NEdkOU9fSWlaMTFpRHFSbTJqWnV3?oc=5",
+      "title": "Estado de resultados de BioMar Group A/S (2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T15:14:10+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Financial results release for BioMar Group A/S",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Yahoo Finance publishes BioMar Group A/S financial results. The article provides earnings or operational performance data for the aquaculture feed producer."
+    },
+    {
+      "id": 819332,
+      "story_id": 2891,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtRHU5LWthYjVyNmFfQ1ZkS0JxTHdaeW8xTFJ3T3NkN211T2lqc1VnU2tFY2dVWFJOalhBVFpFc1FfOUFsRFBYek5pc0NrYURWSjlLY05yc09JOGIyNjhr?oc=5",
+      "title": "Calificaciones, estimaciones y previsiones de analistas de BioMar Group A/S (2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T14:57:17+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Analyst ratings, estimates, and forecasts for BioMar Group A/S stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "The article provides analyst ratings, estimates, and forecasts for BioMar Group A/S trading under ticker 2IT.F. This is a financial data aggregation page rather than news coverage with substantive claims or commentary."
+    },
+    {
+      "id": 819865,
+      "story_id": 2236,
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYWFVZERISUx3dWthSkdESG1HSWVQSE5kX0Q1bTRpYU5UN1lTZVZ3dTlKQzd0RlFEZ09FNUxjYllYZTlHc2ZqZElVcjV3Q19yYWdzckhfc1c3Y3BwOGw0cmNuVVZiY3c5RFQ4blZZQUZ4TWJyTzVWWl9WWmJrZk44ZFJNTHhRanVpRlZTekVxV1g0UHpOUlgtOWlwUXQ0LXBjZHVBUC01YjNvZzhjT3kwVU8zY0hUTzdFTFV2TVJEdnYtT095UmVKRXhzMjZCVDJiN3N3Z3dVZVZfUjFDWHM4OQ?oc=5",
+      "title": "Skretting lanza su Reporte de Sustentabilidad 2022 con alto nivel de transparencia en sus prácticas y operaciones - Mundoacuicola",
+      "source_name": "Mundoacuicola",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2023-06-01T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYWFVZERISUx3dWthSkdESG1HSWVQSE5kX0Q1bTRpYU5UN1lTZVZ3dTlKQzd0RlFEZ09FNUxjYllYZTlHc2ZqZElVcjV3Q19yYWdzckhfc1c3Y3BwOGw0cmNuVVZiY3c5RFQ4blZZQUZ4TWJyTzVWWl9WWmJrZk44ZFJNTHhRanVpRlZTekVxV1g0UHpOUlgtOWlwUXQ0LXBjZHVBUC01YjNvZzhjT3kwVU8zY0hUTzdFTFV2TVJEdnYtT095UmVKRXhzMjZCVDJiN3N3Z3dVZVZfUjFDWHM4OQ?oc=5\" target=\"_blank\">Skretting lanza su Reporte de Sustentabilidad 2022 con alto nivel de transparencia en sus prácticas y operaciones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
     }
   ],
   "share_of_voice": {
@@ -135260,7 +135476,7 @@
         "week": "2023-W22",
         "BioMar": 2,
         "Cargill": 0,
-        "Skretting": 1
+        "Skretting": 2
       },
       {
         "week": "2023-W23",
@@ -136236,7 +136452,7 @@
       },
       {
         "week": "2026-W33",
-        "BioMar": 89,
+        "BioMar": 90,
         "Cargill": 0,
         "Skretting": 4
       },
@@ -136332,7 +136548,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 3,
+        "BioMar": 10,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -136340,7 +136556,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2186
+        "count": 2194
       },
       {
         "company": "Cargill",
@@ -136348,7 +136564,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1330
+        "count": 1331
       }
     ]
   }
