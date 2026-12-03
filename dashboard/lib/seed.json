@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T17:55:34+00:00",
+  "generated_at": "2026-12-03T21:18:33+00:00",
   "stats": {
-    "mention_count": 3854,
+    "mention_count": 3856,
     "story_count": 2749,
-    "analyzed_count": 2202,
+    "analyzed_count": 2204,
     "off_topic_mentions": 155,
     "off_topic_stories": 92
   },
@@ -435,6 +435,20 @@
   ],
   "stories": [
     {
+      "id": 2886,
+      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
+      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
+      "first_seen": "2026-11-17T00:09:13+00:00",
+      "last_seen": "2026-12-03T06:29:49+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 21,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2873,
       "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
       "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
@@ -487,20 +501,6 @@
         "none"
       ],
       "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2886,
-      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
-      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
-      "first_seen": "2026-11-17T00:09:13+00:00",
-      "last_seen": "2026-12-02T05:31:18+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 20,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -1498,7 +1498,7 @@
         "exec_statement",
         "financial"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -133081,6 +133081,58 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkloZ192WTBXX2FXaEctUFB3cENCaWcydmNCNU51ZFM3aVlxYklyX1dVcmhwMTVRMGNNQWtwVU41Mm81RVZyWmZTblQ3Nm95NkR4bFRFRjZOZV9vWVpoRnZLQTliblVReGpSY2NkZVczMXFCb0lORXFhZGNSbF9rVXBSeExnVVY0cU5YZ0kwMnZrNU95QWNXN3NyNkhEa2xEQlpMb0M2T0lmNGgtcEczdE4xNlNubnVxdC1GMU1n?oc=5\" target=\"_blank\">Cargill entregó los resultados de su “Best Site EWOS 2015”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>"
+    },
+    {
+      "id": 821708,
+      "story_id": 2886,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHMFJiQVRxRmZlVFd3RnFVWkJMUlF6TU5sbmpzaXhJSTBCa3RUX2dZRmRhTE1CU3o4cDdOQS1HcEQwanlONHRvS3RwZHUwQnhGZHEydENqWExwT05ObFE?oc=5",
+      "title": "BioMar Group A/S (2IT.F) options chain - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T06:29:49+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial data page for BioMar Group stock options chain",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK publishes a financial data page displaying the options chain for BioMar Group A/S shares traded under ticker 2IT.F. The page is a standard market data tool with no narrative content or editorial commentary."
+    },
+    {
+      "id": 821785,
+      "story_id": 2789,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONGJER3ZPbHdMRlIyZWozZ3QxWk9JX09rb3JQcFl2cWhGWjJrQ0p5SUNEZWdOajBCMWtiQXA2TlVqU3ZPRnJMYUFaMm1ZVm9DcE1qQlZDQ0poMDZXSmVaU2VZMVlKb01taTNCMlUycF9LRGFqVjR2NUdlc25zbDVfdG5mQUVmOGJJT2NJb1owR0l5RGlDYlBrMkZETVpxOTJqWnpIZWpYYkw2UElQd3dTN1NYZ25JNWdUdjJZLXRSNzN0WmFuUzY3bE1TM2gyejQ?oc=5",
+      "title": "Earnings call transcript: BioMar lifts profit outlook after record Q3 2026 - Investing.com India",
+      "source_name": "Investing.com India",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar reports record Q3 results and raises profit guidance",
+      "key_claims": [
+        "BioMar achieved record Q3 2026 results",
+        "Company lifted profit outlook following Q3 performance"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial",
+        "exec_statement"
+      ],
+      "summary": "BioMar reported record Q3 2026 earnings and subsequently raised its profit guidance for the full year. The company's strong operational performance drove the upward revision of financial expectations."
     }
   ],
   "share_of_voice": {
@@ -136782,7 +136834,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 69,
+        "BioMar": 70,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -136806,7 +136858,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 17,
+        "BioMar": 18,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -136814,7 +136866,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2202
+        "count": 2204
       },
       {
         "company": "Cargill",
