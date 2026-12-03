@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T05:26:31+00:00",
+  "generated_at": "2026-12-03T11:48:14+00:00",
   "stats": {
-    "mention_count": 3845,
-    "story_count": 2746,
-    "analyzed_count": 2194,
+    "mention_count": 3847,
+    "story_count": 2747,
+    "analyzed_count": 2196,
     "off_topic_mentions": 154,
     "off_topic_stories": 91
   },
@@ -435,6 +435,20 @@
   ],
   "stories": [
     {
+      "id": 2873,
+      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
+      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
+      "first_seen": "2026-11-18T15:54:57+00:00",
+      "last_seen": "2026-12-03T05:17:34+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 25,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2891,
       "headline": "Estado de resultados de BioMar Group A/S (2IT.F) - Yahoo",
       "story_summary": "Yahoo Finance publishes BioMar Group A/S financial results. The article provides earnings or operational performance data for the aquaculture feed producer.",
@@ -449,16 +463,16 @@
       "company": "BioMar"
     },
     {
-      "id": 2873,
-      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
-      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
-      "first_seen": "2026-11-18T15:54:57+00:00",
-      "last_seen": "2026-12-02T07:24:25+00:00",
+      "id": 2918,
+      "headline": "2IT.F Interactive Stock Chart | BioMar Group A/S I Stock - Yahoo Finance",
+      "story_summary": "Yahoo Finance provides an interactive stock chart for BioMar Group A/S trading under the ticker 2IT.F. The page is a standard financial data tool for viewing and analyzing the company's share price movements and trading activity.",
+      "first_seen": "2026-12-02T14:45:31+00:00",
+      "last_seen": "2026-12-02T14:45:31+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
-        "financial"
+        "none"
       ],
-      "pickup_count": 24,
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -132823,6 +132837,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYWFVZERISUx3dWthSkdESG1HSWVQSE5kX0Q1bTRpYU5UN1lTZVZ3dTlKQzd0RlFEZ09FNUxjYllYZTlHc2ZqZElVcjV3Q19yYWdzckhfc1c3Y3BwOGw0cmNuVVZiY3c5RFQ4blZZQUZ4TWJyTzVWWl9WWmJrZk44ZFJNTHhRanVpRlZTekVxV1g0UHpOUlgtOWlwUXQ0LXBjZHVBUC01YjNvZzhjT3kwVU8zY0hUTzdFTFV2TVJEdnYtT095UmVKRXhzMjZCVDJiN3N3Z3dVZVZfUjFDWHM4OQ?oc=5\" target=\"_blank\">Skretting lanza su Reporte de Sustentabilidad 2022 con alto nivel de transparencia en sus prácticas y operaciones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 820004,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZdmRWaW9pal9wUS1IVkJOMEtJeHRvWHhxNFR3M2Y5N0VHdmd0dUlSdkNKNnlEMHhJWXZVUGQySnY1SmpKak14ZlBtQ2x5WG83R2Vxb0pGRUwzZFJJVUdiNlhMVlJCR0dMcUhfbw?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XC) latest press releases and corporate news - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T05:17:34+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial aggregator listing BioMar stock and corporate news",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK publishes a news aggregation page for BioMar Group A/S (BIOMAC.XC) stock listings and corporate announcements. The page serves as a financial data portal indexing press releases and news items related to the company's publicly traded shares in Denmark (Nasdaq Copenhagen)."
+    },
+    {
+      "id": 820012,
+      "story_id": 2918,
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1YlRvQkh6MFN2M0t4SEhFY2o5ckdDX0hQRXRYMF8zZXF1LXFQa0UtSFRFMk0wWjFNMTJ3eEtEOFAzNFFmRHFhZ2EtX01QQQ?oc=5",
+      "title": "2IT.F Interactive Stock Chart | BioMar Group A/S I Stock - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-12-02T14:45:31+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock chart and trading interface for BioMar Group A/S",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance provides an interactive stock chart for BioMar Group A/S trading under the ticker 2IT.F. The page is a standard financial data tool for viewing and analyzing the company's share price movements and trading activity."
     }
   ],
   "share_of_voice": {
@@ -136548,7 +136610,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 10,
+        "BioMar": 12,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -136556,7 +136618,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2194
+        "count": 2196
       },
       {
         "company": "Cargill",
