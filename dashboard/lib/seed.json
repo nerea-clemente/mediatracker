@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T10:54:38+00:00",
+  "generated_at": "2026-12-04T18:11:11+00:00",
   "stats": {
-    "mention_count": 3863,
-    "story_count": 2751,
-    "analyzed_count": 2211,
+    "mention_count": 3865,
+    "story_count": 2752,
+    "analyzed_count": 2213,
     "off_topic_mentions": 155,
     "off_topic_stories": 92
   },
@@ -486,7 +486,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 9,
+      "pickup_count": 10,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -28881,6 +28881,20 @@
       "first_seen": "2021-01-12T08:00:00+00:00",
       "last_seen": "2021-01-12T08:00:00+00:00",
       "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2923,
+      "headline": "BioMar crea nueva área para apoyar en salud de salmones - Salmonexpert",
+      "story_summary": "BioMar has established a new department dedicated to supporting salmon health. The move reflects the company's strategic focus on health-related solutions within its aquaculture feed business.",
+      "first_seen": "2021-01-12T08:00:00+00:00",
+      "last_seen": "2021-01-12T08:00:00+00:00",
+      "primary_sentiment": "positive",
       "risk_flags": [
         "none"
       ],
@@ -133338,6 +133352,56 @@
         "exec_statement"
       ],
       "summary": "BioMar reported record third-quarter earnings that prompted the company to raise its full-year revenue and EBIT guidance. Despite the positive earnings performance, management signaled softer volume expectations going forward in the fiscal year."
+    },
+    {
+      "id": 824111,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zNlBrOUcwQmtpQ3d1TTBFWldHQXZQYUJ6OW9PY19SckNRcWRmWHZkUERnUGowZlZjWWtxVnpKRVFRSVpOcnlpaVNVNWZHWEFOeV9CUjBseGl6RzJCZzc0Y1NzNmhjVmk4S05vWEM4WE5UQQ?oc=5",
+      "title": "Propiedad y participaciones financieras de personas con información privilegiada de BioMar Group A/S (BIOMAC.XC) - Yahoo Finanzas",
+      "source_name": "Yahoo Finanzas",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-01T19:59:23+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Insider ownership and financial holdings disclosure for BioMar Group",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This article from Yahoo Finanzas presents regulatory disclosures of insider ownership and financial positions held by individuals with privileged information at BioMar Group A/S. The content is a standard financial transparency report on the company's insider shareholdings and related fiduciary details typically required by securities regulators in Nordic markets. This content is a standard financial transparency report on the company's insider shareholdings and related fiduciary details typically required by securities regulators in Nordic markets."
+    },
+    {
+      "id": 824185,
+      "story_id": 2923,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZHZkNmYyT3c3dGsyMTg2RnBKdHdmZ0ItTjhsWjFEZWdQXy1aRlh2cEE1QmFIWnpYZTQ4MDFDQ3ZQRjA2Ujc5R183YXNva3g1eHE3YXBzQUtNX3d4MXNDdTQ4STdORk82dmxuVVFxcDVWeldEeXBOOU5vZkdNZWpDVUNRbGhfb24xSHJDTThuR2RXM3hxS3I5cE9sSngxTEZMMl9mMjNzZTVoeXBrME00SzRyS3EycHprTDZEdTg4MUE?oc=5",
+      "title": "BioMar crea nueva área para apoyar en salud de salmones - Salmonexpert",
+      "source_name": "Salmonexpert",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2021-01-12T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.75,
+      "prominence": "primary",
+      "angle": "BioMar establishes new department to support salmon health",
+      "key_claims": [
+        "BioMar created a new organizational area focused on salmon health support"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar has established a new department dedicated to supporting salmon health. The move reflects the company's strategic focus on health-related solutions within its aquaculture feed business."
     }
   ],
   "share_of_voice": {
@@ -135311,7 +135375,7 @@
       },
       {
         "week": "2021-W02",
-        "BioMar": 2,
+        "BioMar": 3,
         "Cargill": 0,
         "Skretting": 2
       },
@@ -137063,7 +137127,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 23,
+        "BioMar": 24,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -137071,7 +137135,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2211
+        "count": 2213
       },
       {
         "company": "Cargill",
