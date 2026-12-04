@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T18:11:11+00:00",
+  "generated_at": "2026-12-04T23:01:45+00:00",
   "stats": {
-    "mention_count": 3865,
-    "story_count": 2752,
-    "analyzed_count": 2213,
+    "mention_count": 3869,
+    "story_count": 2754,
+    "analyzed_count": 2215,
     "off_topic_mentions": 155,
     "off_topic_stories": 92
   },
@@ -342,6 +342,7 @@
     "Yahoo",
     "Yahoo Finance",
     "Yahoo Finance Australia",
+    "Yahoo Finance France",
     "Yahoo Finance Singapore",
     "Yahoo Finance UK",
     "Yahoo Finanzas",
@@ -435,6 +436,34 @@
   ],
   "stories": [
     {
+      "id": 2925,
+      "headline": "Sendte 530 tonn trevirke til gjenvin­ning – fikk pris for valget - vol.no",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPcWZQVlFOb2tyLUpGb2lBM29zSWZWY0JkWVFoNC0yZV9EWGh2S2xtR2duN3ZFUGpwZFN0eXpBVnU3TFVHQ3R1d3Q4NW9BNk5HcmVoNUpUb0NZbWREN19mR2kzZm54UC02eThOQVZhWFE3U0xmbG80OGEtUmNHZW1LSndSTmx4NFM3aWJVQkQzRmtkbXNETjVScUVvNExRQQ?oc=5\" target=\"_blank\">Sendte 530 tonn trevirke til gjenvin­ning – fikk pris for valget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">vol.no</font>",
+      "first_seen": "2026-12-04T19:12:30+00:00",
+      "last_seen": "2026-12-04T19:12:30+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
+      "id": 2873,
+      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
+      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
+      "first_seen": "2026-11-18T15:54:57+00:00",
+      "last_seen": "2026-12-04T13:22:11+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 31,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2922,
       "headline": "Mowi, Amazon and BioMar join International Salmon Week - IntraFish",
       "story_summary": "BioMar is participating in International Salmon Week, an event that also includes other major aquaculture and technology companies. The announcement reflects industry engagement in the week's activities and discussions.",
@@ -449,16 +478,16 @@
       "company": "BioMar"
     },
     {
-      "id": 2873,
-      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
-      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
-      "first_seen": "2026-11-18T15:54:57+00:00",
-      "last_seen": "2026-12-04T02:27:26+00:00",
+      "id": 2924,
+      "headline": "Graphique interactif des capital-actions BIOMAR.CO| Capital-actions BioMar Group A/S - Yahoo Finance France",
+      "story_summary": "This is a Yahoo Finance France page displaying an interactive stock price chart for BioMar Group A/S (ticker: BIOMAR.CO). The page serves as a financial data tool for investors tracking the company's share performance without editorial commentary or news content.",
+      "first_seen": "2026-12-04T00:17:41+00:00",
+      "last_seen": "2026-12-04T00:17:41+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
-        "financial"
+        "none"
       ],
-      "pickup_count": 30,
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -6919,7 +6948,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 6,
+      "pickup_count": 7,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -133402,6 +133431,102 @@
         "none"
       ],
       "summary": "BioMar has established a new department dedicated to supporting salmon health. The move reflects the company's strategic focus on health-related solutions within its aquaculture feed business."
+    },
+    {
+      "id": 824568,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FUm15TEVFTE4tY2VjbjJMTUZnLXdUV1FYZXVEdXlRYTFGRTh5LW9mQ0xkNEM4cFFyNlRCYkU5YlVGYkI2WHozTVUyV0t6Mk5LRmVoQ0pTNkxrWDFMbGJMQjV0QWtQT1FKNnJRMQ?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XC) stock price, news, quote and history - Yahoo Finance Australia",
+      "source_name": "Yahoo Finance Australia",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-04T13:22:11+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock listing and company information page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance Australia index page for BioMar Group A/S (ticker: BIOMAC.XC) providing stock price, news, quotes and historical data. The page serves as a standard financial reference portal for the company's publicly traded shares on what appears to be an Australian exchange listing or tracking mechanism."
+    },
+    {
+      "id": 824582,
+      "story_id": 2924,
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NM0FnOGdUQkNjMTVqY1B5a0RkN1dCbngydkNBZHBZUVZfSzVTOTJBSFNyekF1VUJnbS1QYXJuclFBYk8tYWNKU0FHRUxRODQ0VVRMUWZ2WQ?oc=5",
+      "title": "Graphique interactif des capital-actions BIOMAR.CO| Capital-actions BioMar Group A/S - Yahoo Finance France",
+      "source_name": "Yahoo Finance France",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-04T00:17:41+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock price chart for BioMar Group A/S on Yahoo Finance",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance France page displaying an interactive stock price chart for BioMar Group A/S (ticker: BIOMAR.CO). The page serves as a financial data tool for investors tracking the company's share performance without editorial commentary or news content."
+    },
+    {
+      "id": 824942,
+      "story_id": 2925,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWZQVlFOb2tyLUpGb2lBM29zSWZWY0JkWVFoNC0yZV9EWGh2S2xtR2duN3ZFUGpwZFN0eXpBVnU3TFVHQ3R1d3Q4NW9BNk5HcmVoNUpUb0NZbWREN19mR2kzZm54UC02eThOQVZhWFE3U0xmbG80OGEtUmNHZW1LSndSTmx4NFM3aWJVQkQzRmtkbXNETjVScUVvNExRQQ?oc=5",
+      "title": "Sendte 530 tonn trevirke til gjenvin­ning – fikk pris for valget - vol.no",
+      "source_name": "vol.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-04T19:12:30+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPcWZQVlFOb2tyLUpGb2lBM29zSWZWY0JkWVFoNC0yZV9EWGh2S2xtR2duN3ZFUGpwZFN0eXpBVnU3TFVHQ3R1d3Q4NW9BNk5HcmVoNUpUb0NZbWREN19mR2kzZm54UC02eThOQVZhWFE3U0xmbG80OGEtUmNHZW1LSndSTmx4NFM3aWJVQkQzRmtkbXNETjVScUVvNExRQQ?oc=5\" target=\"_blank\">Sendte 530 tonn trevirke til gjenvin­ning – fikk pris for valget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">vol.no</font>"
+    },
+    {
+      "id": 824985,
+      "story_id": 1531,
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPM2llOVoycVZHMWVyNGpLdWNSckROQjdZbFYtcGI0WVIyMGNwd2FaRWszQ2t0eHMzNWw0R2RrZldqNGNrY0N3OUVJRzNZUzV0YkRsd2xidDBTYW9XbW5SUWIzSmZzYWgwUGZhei1qU2NRVUJ6TzJEeXUtaDl2bW5TdzJxbHVHNzBFaVNGa1ZOM2gtcEVNemprWUY0bWVWV0lITWw2UE1UYzNGdGpBU0FqSnNhV1UtdGNpTjRFRWdPZ2llZ1kzMnZCcGxzaWYtN3ljZWdpY3ExTmxqU1lOMlhjVDNBM2JUeEgwbmhWQWIxWHpZSFYwczRrOS01bTBEbFNEQ2o2c0pZV2NDRzBHcHdIY0hDc2Nia2s5UThoV1VwaGRQNC1sU3h0MTFBWmJkdw?oc=5",
+      "title": "74’ - Gult kort til Ingeborg Skretting - TV 2",
+      "source_name": "TV 2",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-05-30T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxPM2llOVoycVZHMWVyNGpLdWNSckROQjdZbFYtcGI0WVIyMGNwd2FaRWszQ2t0eHMzNWw0R2RrZldqNGNrY0N3OUVJRzNZUzV0YkRsd2xidDBTYW9XbW5SUWIzSmZzYWgwUGZhei1qU2NRVUJ6TzJEeXUtaDl2bW5TdzJxbHVHNzBFaVNGa1ZOM2gtcEVNemprWUY0bWVWV0lITWw2UE1UYzNGdGpBU0FqSnNhV1UtdGNpTjRFRWdPZ2llZ1kzMnZCcGxzaWYtN3ljZWdpY3ExTmxqU1lOMlhjVDNBM2JUeEgwbmhWQWIxWHpZSFYwczRrOS01bTBEbFNEQ2o2c0pZV2NDRzBHcHdIY0hDc2Nia2s5UThoV1VwaGRQNC1sU3h0MTFBWmJkdw?oc=5\" target=\"_blank\">74’ - Gult kort til Ingeborg Skretting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TV 2</font>"
     }
   ],
   "share_of_voice": {
@@ -136967,7 +137092,7 @@
         "week": "2026-W22",
         "BioMar": 51,
         "Cargill": 0,
-        "Skretting": 20
+        "Skretting": 21
       },
       {
         "week": "2026-W23",
@@ -137127,15 +137252,15 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 24,
+        "BioMar": 26,
         "Cargill": 0,
-        "Skretting": 0
+        "Skretting": 1
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2213
+        "count": 2215
       },
       {
         "company": "Cargill",
@@ -137143,7 +137268,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1331
+        "count": 1333
       }
     ]
   }
