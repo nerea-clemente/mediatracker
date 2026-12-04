@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T06:13:43+00:00",
+  "generated_at": "2026-12-04T10:54:38+00:00",
   "stats": {
-    "mention_count": 3861,
+    "mention_count": 3863,
     "story_count": 2751,
-    "analyzed_count": 2209,
+    "analyzed_count": 2211,
     "off_topic_mentions": 155,
     "off_topic_stories": 92
   },
@@ -453,12 +453,12 @@
       "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
       "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
       "first_seen": "2026-11-18T15:54:57+00:00",
-      "last_seen": "2026-12-03T08:24:35+00:00",
+      "last_seen": "2026-12-04T02:27:26+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 29,
+      "pickup_count": 30,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -1325,9 +1325,10 @@
       "last_seen": "2026-11-04T13:50:45+00:00",
       "primary_sentiment": "positive",
       "risk_flags": [
+        "exec_statement",
         "financial"
       ],
-      "pickup_count": 7,
+      "pickup_count": 8,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -133283,6 +133284,60 @@
         "none"
       ],
       "summary": "An earnings call transcript is referenced by Yahoo Finance, with Jens Bjerg Sørensen (Schouw President) appearing in the content. The article provides only a link and minimal context rather than substantive reporting on the call itself or its outcomes for BioMar or Schouw & Co operations or financial performance."
+    },
+    {
+      "id": 823135,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JRHJPaUFBYlV2ZnF3dElDMlVsWDRVaGZGQi1iU2FweHBBQndjUWg2RkpaT0ZfRTFoUVNyQVlqWDhfUTRvOTV6Y3Jub0Z6Tjg5QkRKMVNwTk40WVAwZjhfZWlqVEZLR3h1MDBYUw?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XC) Latest Press Releases & Corporate News - Yahoo Finance - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-04T02:27:26+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Yahoo Finance press release and news aggregation page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance Canada index page aggregating press releases and corporate news for BioMar Group A/S. The page itself contains no substantive reporting or claims about the company."
+    },
+    {
+      "id": 823180,
+      "story_id": 2775,
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeXpNaGxBSXdMLUNJblI1WW1mMXB2X05FVzVFNjIxcXk5ZmRFbmZ1R1Z5b2JuUWpIVVFfOTdTR0M1VEJUREdPbmJLdnNoTWpmSVhPd1BUeXlwT2R6UW5Dcm1JdlQxMjRGekhMMVN2Y0ZDNmJEZUE4dEdCaGJsUUVLelF6eVFLblJXaVUyQVVRT19IYzdwbW9fa19jbVB3czJsZ3RiM29mN01JSEp5THRGUGtCZktFRUppVU1YOXh3Sm5VNHFSNmg2WUswUGhPUGU1MHk5aWFtQjFiQWxJZFM3N1dvRWg3Y2prZ2NlNHo4Xy1CZDdLX040N3ZyTnpjM1VXMlJTTmNoZjQ4QWM?oc=5",
+      "title": "BIOMAR: Record Q3 earnings lifted FY revenue and EBIT guidance despite softer volume expectations - TradingView",
+      "source_name": "TradingView",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Record Q3 earnings drive full-year revenue and EBIT guidance upgrade",
+      "key_claims": [
+        "BioMar achieved record Q3 earnings",
+        "Full-year revenue guidance was raised",
+        "Full-year EBIT guidance was raised",
+        "Volume expectations are softer than previously anticipated"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial",
+        "exec_statement"
+      ],
+      "summary": "BioMar reported record third-quarter earnings that prompted the company to raise its full-year revenue and EBIT guidance. Despite the positive earnings performance, management signaled softer volume expectations going forward in the fiscal year."
     }
   ],
   "share_of_voice": {
@@ -136984,7 +137039,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 71,
+        "BioMar": 72,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -137008,7 +137063,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 22,
+        "BioMar": 23,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -137016,7 +137071,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2209
+        "count": 2211
       },
       {
         "company": "Cargill",
