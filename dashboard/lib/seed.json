@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T21:18:33+00:00",
+  "generated_at": "2026-12-04T06:13:43+00:00",
   "stats": {
-    "mention_count": 3856,
-    "story_count": 2749,
-    "analyzed_count": 2204,
+    "mention_count": 3861,
+    "story_count": 2751,
+    "analyzed_count": 2209,
     "off_topic_mentions": 155,
     "off_topic_stories": 92
   },
@@ -435,16 +435,16 @@
   ],
   "stories": [
     {
-      "id": 2886,
-      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
-      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
-      "first_seen": "2026-11-17T00:09:13+00:00",
-      "last_seen": "2026-12-03T06:29:49+00:00",
+      "id": 2922,
+      "headline": "Mowi, Amazon and BioMar join International Salmon Week - IntraFish",
+      "story_summary": "BioMar is participating in International Salmon Week, an event that also includes other major aquaculture and technology companies. The announcement reflects industry engagement in the week's activities and discussions.",
+      "first_seen": "2026-12-04T05:11:13+00:00",
+      "last_seen": "2026-12-04T05:11:13+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
-        "financial"
+        "none"
       ],
-      "pickup_count": 21,
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -453,12 +453,26 @@
       "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
       "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
       "first_seen": "2026-11-18T15:54:57+00:00",
-      "last_seen": "2026-12-03T05:19:54+00:00",
+      "last_seen": "2026-12-03T08:24:35+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 27,
+      "pickup_count": 29,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2886,
+      "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
+      "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
+      "first_seen": "2026-11-17T00:09:13+00:00",
+      "last_seen": "2026-12-03T07:43:11+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 22,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -1201,6 +1215,20 @@
         "financial"
       ],
       "pickup_count": 3,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2921,
+      "headline": "EARNINGS_CALL_TRANSCRIPT_TITLE_FORMATTED - Yahoo Finance",
+      "story_summary": "An earnings call transcript is referenced by Yahoo Finance, with Jens Bjerg Sørensen (Schouw President) appearing in the content. The article provides only a link and minimal context rather than substantive reporting on the call itself or its outcomes for BioMar or Schouw & Co operations or financial performance.",
+      "first_seen": "2026-11-06T08:00:00+00:00",
+      "last_seen": "2026-11-06T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -133133,6 +133161,128 @@
         "exec_statement"
       ],
       "summary": "BioMar reported record Q3 2026 earnings and subsequently raised its profit guidance for the full year. The company's strong operational performance drove the upward revision of financial expectations."
+    },
+    {
+      "id": 822478,
+      "story_id": 2922,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXVGWVExY2Z2a09PdWtlR0xEREtOLUxSOE1jS3NDdGxBLW1rLVRWMTZ1MnFrMWVwNnM5LXZHRXNCUDRuaWVyTmlxaDRMSGY2a2Zzd3FlQXg3c2xHVUN6QTZfNVhPVXJJRHF2bEVPTGx6Rm5FX0ZWcnJKVUVRZDhoUmNFNlZuc01jamJvcFFBWEgwMWhXdmVVblhPRzhaWFU?oc=5",
+      "title": "Mowi, Amazon and BioMar join International Salmon Week - IntraFish",
+      "source_name": "IntraFish",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-04T05:11:13+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "secondary",
+      "angle": "BioMar participates in International Salmon Week event",
+      "key_claims": [
+        "BioMar is joining International Salmon Week alongside Mowi and Amazon"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar is participating in International Salmon Week, an event that also includes other major aquaculture and technology companies. The announcement reflects industry engagement in the week's activities and discussions."
+    },
+    {
+      "id": 822479,
+      "story_id": 2886,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlakF0MzJab25lM3hIbUxQRzNWSkwyczcwRjFLVDR1bWVZR1BnN2ZVQkdIaHNOWjEyNkRkTENDU3Yxc2dXbThtMlVwWkxBOXNMc1BRTGdidWlEbDA?oc=5",
+      "title": "BioMar Group A/S (2IT.F) interactive stock chart - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T07:43:11+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock chart and trading information for BioMar Group A/S",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK provides an interactive stock chart for BioMar Group A/S trading under ticker 2IT.F. The article is a standard financial data tool offering with no substantive news or commentary."
+    },
+    {
+      "id": 822481,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zVVhlYTl4RC00RXhsaFprWjAtVmZZQU1aTGFBMUhINC1aMVBZQllSRnprY2lsaVJkOThUTEpIZWlBM0JvRFJ5QW5jNDZqZmN2dVZF?oc=5",
+      "title": "BioMar Group A/S (2IT.F) stock price, news, quote and history - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T08:24:35+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock price and company information listing page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK lists BioMar Group A/S stock information including price, news, quotes, and historical data under ticker 2IT.F. This is a standard financial data aggregation page with no substantive news or analysis content."
+    },
+    {
+      "id": 822492,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xWnpiT1BoWHo5VW44SVd1RFNXUWZaclZhT2trMlhrdzFUSW4tcVZCLXdRZS1jTTlLRS0wTGxGcElVdG1mcnZmVktQME53d0xBc2N1dnRnaEhYNTk1WkFj?oc=5",
+      "title": "BioMar Group A/S (2IT.F) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T08:16:52+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Analyst ratings and financial forecasts for BioMar Group",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK publishes analyst ratings, estimates, and forecasts for BioMar Group A/S trading under ticker 2IT.F. The article is a standard financial data aggregation page providing investment analysis and market metrics for the company's publicly traded stock performance and outlook."
+    },
+    {
+      "id": 822808,
+      "story_id": 2921,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTdXLVItQXJlV2lna3JKNFQwc1Nfd05JRWd6djJ3SWl5bV84LThjdDl5UVRjWnpRS2VzZXpMdFd4R095cEt3LXQ1NTUtOVF3cWZqejRORnJJbXJoOTI2SUFPTi1naF9UT3NLREhkV21wRE84Z2g1RllBa2Y5Z3NTTVMyS0tUSU5KOElNNzZUYUJ4UQ?oc=5",
+      "title": "EARNINGS_CALL_TRANSCRIPT_TITLE_FORMATTED - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "matched_keyword": "Jens Bjerg Sørensen",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.6,
+      "prominence": "passing",
+      "angle": "Earnings call transcript mention of Schouw executive",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "An earnings call transcript is referenced by Yahoo Finance, with Jens Bjerg Sørensen (Schouw President) appearing in the content. The article provides only a link and minimal context rather than substantive reporting on the call itself or its outcomes for BioMar or Schouw & Co operations or financial performance."
     }
   ],
   "share_of_voice": {
@@ -136834,7 +136984,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 70,
+        "BioMar": 71,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -136858,7 +137008,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 18,
+        "BioMar": 22,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -136866,7 +137016,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2204
+        "count": 2209
       },
       {
         "company": "Cargill",
