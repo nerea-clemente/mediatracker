@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T23:01:45+00:00",
+  "generated_at": "2026-12-05T03:16:41+00:00",
   "stats": {
-    "mention_count": 3869,
+    "mention_count": 3870,
     "story_count": 2754,
-    "analyzed_count": 2215,
+    "analyzed_count": 2216,
     "off_topic_mentions": 155,
     "off_topic_stories": 92
   },
@@ -510,12 +510,12 @@
       "headline": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
       "story_summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information.",
       "first_seen": "2026-11-27T15:16:08+00:00",
-      "last_seen": "2026-12-02T18:19:15+00:00",
+      "last_seen": "2026-12-03T05:46:53+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 10,
+      "pickup_count": 11,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -133527,6 +133527,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxPM2llOVoycVZHMWVyNGpLdWNSckROQjdZbFYtcGI0WVIyMGNwd2FaRWszQ2t0eHMzNWw0R2RrZldqNGNrY0N3OUVJRzNZUzV0YkRsd2xidDBTYW9XbW5SUWIzSmZzYWgwUGZhei1qU2NRVUJ6TzJEeXUtaDl2bW5TdzJxbHVHNzBFaVNGa1ZOM2gtcEVNemprWUY0bWVWV0lITWw2UE1UYzNGdGpBU0FqSnNhV1UtdGNpTjRFRWdPZ2llZ1kzMnZCcGxzaWYtN3ljZWdpY3ExTmxqU1lOMlhjVDNBM2JUeEgwbmhWQWIxWHpZSFYwczRrOS01bTBEbFNEQ2o2c0pZV2NDRzBHcHdIY0hDc2Nia2s5UThoV1VwaGRQNC1sU3h0MTFBWmJkdw?oc=5\" target=\"_blank\">74’ - Gult kort til Ingeborg Skretting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TV 2</font>"
+    },
+    {
+      "id": 825610,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51b0xPYTFsbktGLUU1WUs2RDZoUVQ2ZEdsdG9VZ1EzNWlGUDBvSl9ienl5WXhvVnIwYVVzZTZhWXgtcEduX2tXMHNlVnRJdVFVaFVWY3lqcXV4R0dhVnNVM0sxaUpSQlFncXFWSQ?oc=5",
+      "title": "Precio de las acciones, noticias, cotización e historial de BioMar Group A/S (BIOMAC.XC) - Yahoo Finanzas",
+      "source_name": "Yahoo Finanzas",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T05:46:53+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock price and trading information portal page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance portal page providing stock price data, news aggregation, and trading history for BioMar Group A/S listed on the Copenhagen Exchange. The page serves as a financial information hub rather than delivering original reporting or analysis about the company's business or operations."
     }
   ],
   "share_of_voice": {
@@ -137252,7 +137276,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 26,
+        "BioMar": 27,
         "Cargill": 0,
         "Skretting": 1
       }
@@ -137260,7 +137284,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2215
+        "count": 2216
       },
       {
         "company": "Cargill",
