@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T18:14:03+00:00",
+  "generated_at": "2026-12-05T22:38:20+00:00",
   "stats": {
-    "mention_count": 3874,
-    "story_count": 2755,
-    "analyzed_count": 2217,
-    "off_topic_mentions": 155,
-    "off_topic_stories": 92
+    "mention_count": 3877,
+    "story_count": 2756,
+    "analyzed_count": 2220,
+    "off_topic_mentions": 156,
+    "off_topic_stories": 93
   },
   "outlets": [
     ".: El Sol de Margarita :.",
@@ -436,6 +436,34 @@
   ],
   "stories": [
     {
+      "id": 2907,
+      "headline": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
+      "story_summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information.",
+      "first_seen": "2026-11-27T15:16:08+00:00",
+      "last_seen": "2026-12-05T13:06:55+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 12,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2927,
+      "headline": "BIO Mar 2027 390.000 call (BIO270319C00390000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+      "story_summary": "This article is a Yahoo Finance data page for a stock options contract with ticker symbol BIO, not related to BioMar Group. The page displays historical pricing and data for a March 2027 call option with a 390 strike price.",
+      "first_seen": "2026-12-05T06:12:11+00:00",
+      "last_seen": "2026-12-05T06:12:11+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": false,
+      "company": "BioMar"
+    },
+    {
       "id": 2925,
       "headline": "Sendte 530 tonn trevirke til gjenvin­ning – fikk pris for valget - vol.no",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPcWZQVlFOb2tyLUpGb2lBM29zSWZWY0JkWVFoNC0yZV9EWGh2S2xtR2duN3ZFUGpwZFN0eXpBVnU3TFVHQ3R1d3Q4NW9BNk5HcmVoNUpUb0NZbWREN19mR2kzZm54UC02eThOQVZhWFE3U0xmbG80OGEtUmNHZW1LSndSTmx4NFM3aWJVQkQzRmtkbXNETjVScUVvNExRQQ?oc=5\" target=\"_blank\">Sendte 530 tonn trevirke til gjenvin­ning – fikk pris for valget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">vol.no</font>",
@@ -496,26 +524,12 @@
       "headline": "BioMar Group A/S (BIOMAC.XC) cash flow – Yahoo Finance - Yahoo Finance Singapore",
       "story_summary": "Yahoo Finance Singapore published a cash flow data page for BioMar Group A/S (ticker: BIOMAC.XC). The article is a standard financial information resource with no editorial commentary or news angle reported here.",
       "first_seen": "2026-11-17T00:09:13+00:00",
-      "last_seen": "2026-12-03T07:43:11+00:00",
+      "last_seen": "2026-12-03T15:00:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 22,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2907,
-      "headline": "Medidas de valoraciones y estadísticas financieras de BioMar Group A/S(BIOMAC.XC) - Yahoo Finanzas",
-      "story_summary": "The article presents financial valuation metrics and statistics for BioMar Group A/S, a publicly traded company. It is a standard financial data report aggregating quantitative market information.",
-      "first_seen": "2026-11-27T15:16:08+00:00",
-      "last_seen": "2026-12-03T05:46:53+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 11,
+      "pickup_count": 23,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -133661,6 +133675,78 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHB5ZVlOUW9COWdCRWFWTWRndnZ0aUNGc1ZHTDVFeERaOXdlNkJsaFFvTHEzQzAxaGoyVEhETlZfVjBTWGswbjk1VWQ4VC1zNi1mcG5Ic2xWWGxzSUFrMkZ5MlprM0FjZGlrRDg5TEFfd192enJrcmVNOW5EazIwZnc2Zw?oc=5\" target=\"_blank\">This is Skretting’s new Sustainability Manager</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmon Business</font>"
+    },
+    {
+      "id": 828339,
+      "story_id": 2927,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kcGdUYnFFbF9oaTUtekxNMjVkY0FPZlJvNGZLam5PTUl2N0J2X3FBLVoybUUwd2czeHFQb2g4Y0dkZ092RVktcUs2a0NtS2xycFpsa2V3aGk4MXIzUmFDLXZRTzdpcHFJNmswSGFHbw?oc=5",
+      "title": "BIO Mar 2027 390.000 call (BIO270319C00390000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-05T06:12:11+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial options data for unrelated ticker symbol",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This article is a Yahoo Finance data page for a stock options contract with ticker symbol BIO, not related to BioMar Group. The page displays historical pricing and data for a March 2027 call option with a 390 strike price."
+    },
+    {
+      "id": 828350,
+      "story_id": 2886,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTkJTWHE1UW1yNFVQUmhBb3ZwRXpWOW43X01KbmFTVHVJcDhreWxPZTBkNlpYWVYzUXdOUXhMRTZNTFU3RXM1V1Nnd3NvZlptSzVSelF2bHEzbHUyYy1vRHctRG5FRDN6NEZ5Ty1tYw?oc=5",
+      "title": "BioMar Group A/S (2IT.F) recent insider transactions - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Insider trading activity at BioMar Group A/S",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK reports on recent insider transactions involving BioMar Group A/S shares traded on the Frankfurt exchange under ticker 2IT.F. The article documents trading activity by company insiders without editorial commentary or narrative framing beyond the factual reporting of these transactions."
+    },
+    {
+      "id": 828636,
+      "story_id": 2907,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tWjlIaGV0Z1ByOTlqZmhRWkRDX1hpTXVDZEdaTG1laXdib3VRRWFIM19LU01HQ0NoVmRhODAybU9yajl2b2JubDg2bmpkQVFJR01JN2NzZTdSVGt0S0JVQWwxMm9XbXM3Y0hjV3pXcw?oc=5",
+      "title": "Transacciones de personas con información privilegiada de BioMar Group A/S (2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-05T13:06:55+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "passing",
+      "angle": "Insider trading transactions at BioMar Group A/S reported",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance reports insider trading transactions involving BioMar Group A/S shares. The article appears to be a routine disclosure of insiders' stock transactions on the exchange listing 2IT.F ticker symbol without editorial commentary or analysis beyond factual reporting of transaction data."
     }
   ],
   "share_of_voice": {
@@ -137386,7 +137472,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 28,
+        "BioMar": 31,
         "Cargill": 0,
         "Skretting": 1
       }
@@ -137394,7 +137480,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2217
+        "count": 2220
       },
       {
         "company": "Cargill",
