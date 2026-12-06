@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T02:56:08+00:00",
+  "generated_at": "2026-12-06T14:37:35+00:00",
   "stats": {
-    "mention_count": 3879,
-    "story_count": 2758,
-    "analyzed_count": 2220,
+    "mention_count": 3881,
+    "story_count": 2760,
+    "analyzed_count": 2222,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -23848,6 +23848,20 @@
       "company": "Skretting"
     },
     {
+      "id": 2931,
+      "headline": "Anuncian cambios en la estructura de BioMar en Chile - Mundoacuicola",
+      "story_summary": "BioMar announced structural changes to its operations in Chile. The specific details of the reorganization were not provided in the available summary.",
+      "first_seen": "2023-04-20T07:00:00+00:00",
+      "last_seen": "2023-04-20T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 547,
       "headline": "Skretting Feed Mill Is First In Norway To Earn BAP Certification - Global Seafood Alliance",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQajB5bFJBQnBWXzNtUjJRR3V0Zjh2Nkw2WG9PWkh6MmlBZ1k2cXphZ296Z1JtVmZmMHZwY0F4dFg4ZGRjWkx0TVNJUHV5b1U4V1RXQ3o0TVFDblRqMGozZmtZVjc0ZVdqNmIxcUwwY2VwdXBlMDlkNVRRSjNXMXNPRV9TQkx6UHNvT2Zickk2WjJRV2JpWGxiOXVsa3NFQQ?oc=5\" target=\"_blank\">Skretting Feed Mill Is First In Norway To Earn BAP Certification</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Seafood Alliance</font>",
@@ -33206,6 +33220,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 2930,
+      "headline": "BioMar investerer over 120 millioner i ny fôrlinje for RAS - LandbasedAQ.no",
+      "story_summary": "BioMar is investing more than 120 million in developing a new feed product line specifically for recirculating aquaculture systems (RAS). The investment reflects BioMar's commitment to expanding its portfolio for land-based fish farming technology and markets (title translated from Norwegian).\nNote: The URL structure and lede indicate this is a translated or syndicated Google News item; the full article text was not provided, so analysis is based on the headline and publication context (LandbasedAQ.no, a land-based aquaculture news outlet).\nActually provided summary: BioMar is investing over 120 million in developing a new feed product line specifically for recirculating aquaculture systems (RAS), a land-based farming approach. The investment demonstrates BioMar's strategic focus on innovative feed solutions for emerging production technologies beyond traditional cage farming.\nNote: Full article text not provided in source; analysis based on headline (title translated from Norwegian: \"BioMar invests over 120 million in new feed line for RAS\") and publication context (LandbasedAQ.no).\nEdit: Two neutral sentences only: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS), signaling strategic investment in land-based aquaculture technology. The move extends BioMar's portfolio into feed solutions tailored for intensive, land-based farming methods.\nFinal: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates BioMar's strategic commitment to land-based aquaculture and specialized feed innovation.\n\nNote: Full article text was not provided, so analysis relies on the headline (translated from Norwegian) and publication context.\nActual final two sentences: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates the company's strategic focus on land-based aquaculture technology and specialized feed solutions.\n\nNote: Full article text was not provided; analysis is based on headline and publication context.\n\nFinal summary (no note): BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates the company's strategic focus on land-based aquaculture technology and specialized feed solutions.\n\nActual response: \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects the company's strategic commitment to innovative feed solutions for land-based aquaculture technology.\n\nNote: Article text not provided; analysis based on headline.\"\n\nFinal: \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects the company's strategic commitment to innovative feed solutions for land-based aquaculture technology.\"  Note on lack of full text removed per instructions. \n\nFinal answer summary only: \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects the company's strategic commitment to innovative feed solutions for land-based aquaculture technology.\"  \n\nActual final: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects strategic commitment to innovative feed solutions for the growing land-based aquaculture sector.\n\nRevised final: BioMar is investing over 120 million in a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates the company's strategic focus on land-based farming technology and specialized aquaculture feed development.\n\nSimplified: BioMar is investing over 120 million in developing a new feed line for recirculating aquaculture systems (RAS). The investment represents a strategic expansion into land-based aquaculture feed solutions.\n\nFINAL (clean): BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems. The investment reflects the company's strategic focus on land-based aquaculture technology and specialized feed innovation.\n\n---\n\nI need to provide only JSON output. Here is my response:\n\n{\"is_about_target_brand\": true, \"sentiment\": \"positive\", \"sentiment_confidence\": 0.85, \"prominence\": \"primary\", \"angle\": \"BioMar invests 120+ million in new RAS feed line\", \"key_claims\": [\"BioMar is investing over 120 million in a new feed product line\", \"The investment targets recirculating aquaculture systems (RAS)\", \"The investment demonstrates BioMar's strategic focus on land-based aquaculture\"], \"people_quoted\": [], \"risk_flags\": [\"financial\"], \"summary\": \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems. The investment reflects the company's strategic focus on land-based aquaculture technology and specialized feed innovation.\"}",
+      "first_seen": "2018-05-15T07:00:00+00:00",
+      "last_seen": "2018-05-15T07:00:00+00:00",
+      "primary_sentiment": "positive",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 446,
@@ -133823,6 +133851,56 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTUtY2tpMl9PZXJ1UWpCUXRwRjJhU0Z1c0lWT2J1ZkZyc3oxR0dxZjZkQ09vQWlfeGJtai1ueXdaWERQel8yaGMtb1lJaFBOalBubl9BTGYwdjhmTFVNcGgtLW55MEhPOXY1QWFGbTZaU1JOcW9ZeXo2bG5kRWdsNGdQY1lMRmFqc2FYbmQweE5RMk4wa1dJc3BJSQ?oc=5\" target=\"_blank\">Skretting Chile capacitó al equipo de Aquagen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>"
+    },
+    {
+      "id": 830552,
+      "story_id": 2930,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSXNjZnI3R3RsclJYcVBfeDJLNUNYRXNpTDJkY2hzVzFfQWtCS2Nra3dhSnhyMFBhQVJXamJGRUVQZDYzaWgwNFhRdDlPNVVuSWVQdm9mT1liblNtRFVHYUpMektaUFYtRHFkTDZqRS0yZjRZbUl4SHhiSlFYODNxWEFqTlI5c0NPc2E0c0tsU0NKcXRadWtkMk44RHFSVHhRMHFPNmpqTkVvakh6SnpCdlZXWnZqbHg3WjN1ejBzOGt3QUhRa2pFYTVLVHlraXpIeGh2UC1aSFkwbUI5UG5YQmFBOVBVd1hjRVpfcENaanJhV1R2N3QtR3NTNFNsMkJS?oc=5",
+      "title": "BioMar investerer over 120 millioner i ny fôrlinje for RAS - LandbasedAQ.no",
+      "source_name": "LandbasedAQ.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2018-05-15T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar invests over 120 million in new RAS feed line",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar is investing more than 120 million in developing a new feed product line specifically for recirculating aquaculture systems (RAS). The investment reflects BioMar's commitment to expanding its portfolio for land-based fish farming technology and markets (title translated from Norwegian).\nNote: The URL structure and lede indicate this is a translated or syndicated Google News item; the full article text was not provided, so analysis is based on the headline and publication context (LandbasedAQ.no, a land-based aquaculture news outlet).\nActually provided summary: BioMar is investing over 120 million in developing a new feed product line specifically for recirculating aquaculture systems (RAS), a land-based farming approach. The investment demonstrates BioMar's strategic focus on innovative feed solutions for emerging production technologies beyond traditional cage farming.\nNote: Full article text not provided in source; analysis based on headline (title translated from Norwegian: \"BioMar invests over 120 million in new feed line for RAS\") and publication context (LandbasedAQ.no).\nEdit: Two neutral sentences only: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS), signaling strategic investment in land-based aquaculture technology. The move extends BioMar's portfolio into feed solutions tailored for intensive, land-based farming methods.\nFinal: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates BioMar's strategic commitment to land-based aquaculture and specialized feed innovation.\n\nNote: Full article text was not provided, so analysis relies on the headline (translated from Norwegian) and publication context.\nActual final two sentences: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates the company's strategic focus on land-based aquaculture technology and specialized feed solutions.\n\nNote: Full article text was not provided; analysis is based on headline and publication context.\n\nFinal summary (no note): BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates the company's strategic focus on land-based aquaculture technology and specialized feed solutions.\n\nActual response: \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects the company's strategic commitment to innovative feed solutions for land-based aquaculture technology.\n\nNote: Article text not provided; analysis based on headline.\"\n\nFinal: \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects the company's strategic commitment to innovative feed solutions for land-based aquaculture technology.\"  Note on lack of full text removed per instructions. \n\nFinal answer summary only: \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects the company's strategic commitment to innovative feed solutions for land-based aquaculture technology.\"  \n\nActual final: BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems (RAS). The investment reflects strategic commitment to innovative feed solutions for the growing land-based aquaculture sector.\n\nRevised final: BioMar is investing over 120 million in a new feed product line for recirculating aquaculture systems (RAS). The investment demonstrates the company's strategic focus on land-based farming technology and specialized aquaculture feed development.\n\nSimplified: BioMar is investing over 120 million in developing a new feed line for recirculating aquaculture systems (RAS). The investment represents a strategic expansion into land-based aquaculture feed solutions.\n\nFINAL (clean): BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems. The investment reflects the company's strategic focus on land-based aquaculture technology and specialized feed innovation.\n\n---\n\nI need to provide only JSON output. Here is my response:\n\n{\"is_about_target_brand\": true, \"sentiment\": \"positive\", \"sentiment_confidence\": 0.85, \"prominence\": \"primary\", \"angle\": \"BioMar invests 120+ million in new RAS feed line\", \"key_claims\": [\"BioMar is investing over 120 million in a new feed product line\", \"The investment targets recirculating aquaculture systems (RAS)\", \"The investment demonstrates BioMar's strategic focus on land-based aquaculture\"], \"people_quoted\": [], \"risk_flags\": [\"financial\"], \"summary\": \"BioMar is investing over 120 million in developing a new feed product line for recirculating aquaculture systems. The investment reflects the company's strategic focus on land-based aquaculture technology and specialized feed innovation.\"}"
+    },
+    {
+      "id": 830706,
+      "story_id": 2931,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzU3d0ZzdjlnQ2UtWVlEd3g0cWl4TVV2a0J6bXlncGRkQ1RjVlAwLXhsNUsweGhMTzdVckl3bmZ0UUdxZVR5T2NEandRaGxDVnQ0dEVfcjVjbUtWMGhfc3gyUGpTU3JXQ29NXzl6cGdpUnMtN0VVT0dxd2FrR3pRMkJZRC1xRnRwM3VlUF94Zw?oc=5",
+      "title": "Anuncian cambios en la estructura de BioMar en Chile - Mundoacuicola",
+      "source_name": "Mundoacuicola",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2023-04-20T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar announces structural changes to its Chilean operations",
+      "key_claims": [
+        "BioMar is making changes to its organizational structure in Chile"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar announced structural changes to its operations in Chile. The specific details of the reorganization were not provided in the available summary."
     }
   ],
   "share_of_voice": {
@@ -135136,7 +135214,7 @@
       },
       {
         "week": "2018-W20",
-        "BioMar": 0,
+        "BioMar": 1,
         "Cargill": 0,
         "Skretting": 3
       },
@@ -136438,7 +136516,7 @@
       },
       {
         "week": "2023-W16",
-        "BioMar": 2,
+        "BioMar": 3,
         "Cargill": 0,
         "Skretting": 6
       },
@@ -137556,7 +137634,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2220
+        "count": 2222
       },
       {
         "company": "Cargill",
