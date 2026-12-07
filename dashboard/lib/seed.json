@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T17:25:22+00:00",
+  "generated_at": "2026-12-07T23:04:19+00:00",
   "stats": {
-    "mention_count": 3883,
-    "story_count": 2762,
-    "analyzed_count": 2224,
+    "mention_count": 3885,
+    "story_count": 2763,
+    "analyzed_count": 2226,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -475,6 +475,20 @@
       ],
       "pickup_count": 1,
       "is_about_target_brand": false,
+      "company": "BioMar"
+    },
+    {
+      "id": 2934,
+      "headline": "Aktieselskabet Schouw & Co. (0O0N.IL) Seasonal returns chart - Yahoo Finance UK",
+      "story_summary": "Yahoo Finance UK published a seasonal returns chart for Aktieselskabet Schouw & Co. (ticker 0O0N.IL). The article is a standard financial data visualization with no narrative content or commentary about the company's business or performance beyond historical price patterns.",
+      "first_seen": "2026-12-04T19:41:01+00:00",
+      "last_seen": "2026-12-04T19:41:01+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
       "company": "BioMar"
     },
     {
@@ -1562,14 +1576,14 @@
     {
       "id": 2796,
       "headline": "BIOMAR: Q3 EBIT rose 50% YoY as higher guidance outweighed temporary Q4 volume risks - TradingView",
-      "story_summary": "BioMar reported a 50% year-over-year increase in Q3 EBIT and raised full-year guidance, though management flagged temporary volume constraints in Q4. The results reflect strong operational performance that outweighed near-term seasonal and market challenges for the aquaculture feed producer's stock price movement and investor outlook.",
-      "first_seen": "2026-11-03T14:00:28+00:00",
+      "story_summary": "BioMar reported a 50% year-over-year increase in Q3 EBIT, demonstrating strong operational performance and profitability improvements. The company raised guidance for the year despite flagging temporary volume risks in Q4 related to market conditions or supply chain factors.",
+      "first_seen": "2026-11-03T08:00:00+00:00",
       "last_seen": "2026-11-03T14:00:28+00:00",
       "primary_sentiment": "positive",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -133982,6 +133996,54 @@
         "financial"
       ],
       "summary": "Schouw & Co. announced or executed a share buy-back programme during week 49 of 2026. Share buy-back programmes are routine corporate financial actions typically signalling confidence in company value or returning capital to shareholders."
+    },
+    {
+      "id": 835281,
+      "story_id": 2796,
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcE5WZUNxTEQ2aEJfVmFISUcyQ25lbFVKSDVfZURrUXNsVFRFOFA0VHhrN0U0ZUpDXy13LTZSLVNuWE8zcjVZaXluWGEyR0ptRGZEMG9zd2ZoeUR4WjZnYTNlcDNWSnFGY3VLY1BjVnl5dkhORnpCNkhlQ1p6MWVzX1l1Y25hM3c4MzI1M1ZlRUtHOUpndGdURS1TcGhRdkpCdFlSRk5faFY1MnpZQm12dXczMklJNzQ2NGowbl9qQ1d1c3RJNkQtWHJqV0dWVW81TlFmcUlkSDhQQ05mUUZQZnBRandrTC1Vcnl3UzlJS2h3elNETXFkWGRuODM?oc=5",
+      "title": "BIOMAR: Q3 EBIT rose 50% YoY as higher guidance outweighed temporary Q4 volume risks - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Q3 earnings beat with margin expansion despite Q4 volume headwinds",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar reported a 50% year-over-year increase in Q3 EBIT, demonstrating strong operational performance and profitability improvements. The company raised guidance for the year despite flagging temporary volume risks in Q4 related to market conditions or supply chain factors."
+    },
+    {
+      "id": 835356,
+      "story_id": 2934,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PYTltSno3c1B3T0VIMkM3ODIzMXBvWmljNlhjellkNW1obWFGaG80cGNKdzJNeEE5NEpxT0Z4a2pRSUFtM09EdGYyWnBOdTdCNGlQWF9wcE9BeThTMXdjTkcxUEttQQ?oc=5",
+      "title": "Aktieselskabet Schouw & Co. (0O0N.IL) Seasonal returns chart - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-04T19:41:01+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock seasonal returns chart for Schouw & Co.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK published a seasonal returns chart for Aktieselskabet Schouw & Co. (ticker 0O0N.IL). The article is a standard financial data visualization with no narrative content or commentary about the company's business or performance beyond historical price patterns."
     }
   ],
   "share_of_voice": {
@@ -137689,7 +137751,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 72,
+        "BioMar": 73,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -137713,7 +137775,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 31,
+        "BioMar": 32,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -137727,7 +137789,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2224
+        "count": 2226
       },
       {
         "company": "Cargill",
