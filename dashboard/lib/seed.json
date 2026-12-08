@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T17:00:34+00:00",
+  "generated_at": "2026-12-08T21:29:04+00:00",
   "stats": {
-    "mention_count": 3891,
-    "story_count": 2764,
-    "analyzed_count": 2231,
+    "mention_count": 3892,
+    "story_count": 2765,
+    "analyzed_count": 2232,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -435,6 +435,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 2936,
+      "headline": "Feed a 'hot topic' with retailers as social license pressure builds - IntraFish",
+      "story_summary": "Retailers are increasingly scrutinizing aquaculture feed as a key sustainability and social responsibility issue in their supply chains. The article discusses how feed producers, including BioMar, are navigating heightened expectations around environmental and social standards from major retail buyers.",
+      "first_seen": "2026-12-08T11:55:32+00:00",
+      "last_seen": "2026-12-08T11:55:32+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 2935,
       "headline": "BioMar acquires shrimp growth, pond performance tech firms - Undercurrent News",
@@ -134219,6 +134233,30 @@
         "financial"
       ],
       "summary": "Schouw & Co. announced an upward revision to its full-year 2026 financial guidance for both revenue and EBITDA, signalling improved business performance. The parent company of BioMar Group demonstrated confidence in its operational trajectory through this guidance upgrade."
+    },
+    {
+      "id": 839013,
+      "story_id": 2936,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUFBRSVZpS2NiU25vR21LN1ROVXVYbFRsM09IVFFCRHZCVXJCYmJXdjRIclpvNC16TldhLUpJbXZjQ0tJZnFTNnNiekJITzJ2LW5Rd3RBalluLWh4b0taYkpwMFJ1dzFxRk96b2p3dDI5SURvUnFoaW5pNHNHazh3V3JjM3Y3aWhwa3A1d3U4N0dMbnA4cUFKcU9nODRWLWMtenp4dWtiRUt0VlI1?oc=5",
+      "title": "Feed a 'hot topic' with retailers as social license pressure builds - IntraFish",
+      "source_name": "IntraFish",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-08T11:55:32+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.75,
+      "prominence": "secondary",
+      "angle": "Feed industry faces growing retail pressure on sustainability and social license",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Retailers are increasingly scrutinizing aquaculture feed as a key sustainability and social responsibility issue in their supply chains. The article discusses how feed producers, including BioMar, are navigating heightened expectations around environmental and social standards from major retail buyers."
     }
   ],
   "share_of_voice": {
@@ -137956,7 +137994,7 @@
       },
       {
         "week": "2026-W50",
-        "BioMar": 4,
+        "BioMar": 5,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -137964,7 +138002,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2231
+        "count": 2232
       },
       {
         "company": "Cargill",
