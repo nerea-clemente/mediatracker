@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T07:23:52+00:00",
+  "generated_at": "2026-12-08T17:00:34+00:00",
   "stats": {
-    "mention_count": 3889,
-    "story_count": 2763,
-    "analyzed_count": 2229,
+    "mention_count": 3891,
+    "story_count": 2764,
+    "analyzed_count": 2231,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -435,6 +435,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 2935,
+      "headline": "BioMar acquires shrimp growth, pond performance tech firms - Undercurrent News",
+      "story_summary": "BioMar has acquired technology companies focused on shrimp growth and pond performance optimization. The acquisitions represent the company's strategic investment in expanding its shrimp aquaculture segment capabilities.",
+      "first_seen": "2026-12-08T11:22:00+00:00",
+      "last_seen": "2026-12-08T11:22:00+00:00",
+      "primary_sentiment": "positive",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 2933,
       "headline": "Schouw & Co. share buy-back programme, week 49 2026 - The Manila Times",
@@ -4592,6 +4606,20 @@
       "company": "BioMar"
     },
     {
+      "id": 2154,
+      "headline": "Schouw & Co. Raises Its Full-Year 2026 Guidance - TradingView",
+      "story_summary": "Schouw & Co, the parent company of BioMar, announced a raise to its full-year 2026 financial guidance. The upward revision signals improved business performance across the conglomerate's portfolio including its aquaculture feed division BioMar.",
+      "first_seen": "2026-08-13T07:00:00+00:00",
+      "last_seen": "2026-08-14T07:00:00+00:00",
+      "primary_sentiment": "positive",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 6,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2153,
       "headline": "Interim report - second quarter of 2026 - The Manila Times",
       "story_summary": "The article presents Schouw & Co's interim report for the second quarter of 2026, with involvement from President Jens Bjerg Sørensen. The report covers financial performance and related corporate disclosures for the parent company of BioMar Group.",
@@ -4617,20 +4645,6 @@
         "financial"
       ],
       "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2154,
-      "headline": "Schouw & Co. Raises Its Full-Year 2026 Guidance - TradingView",
-      "story_summary": "Schouw & Co, the parent company of BioMar, announced a raise to its full-year 2026 financial guidance. The upward revision signals improved business performance across the conglomerate's portfolio including its aquaculture feed division BioMar.",
-      "first_seen": "2026-08-13T07:00:00+00:00",
-      "last_seen": "2026-08-14T06:18:00+00:00",
-      "primary_sentiment": "positive",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 5,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -134150,6 +134164,61 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOFZyblY5Z25UakhCMklmMVVkME9kNTlObHA4cnlhcmpiY0cwaGNwZG12bjNXNG5wczctak1uVEJvMzBjb0NLUGtHMnA5WF9NSXIyYjBYNGd3OHhGRldBckFXSW5MWHQ4UzdFcVk1YjZxZGRINUFZN0szTmJPWDNEU1Q0T0V0c3JyZ09jSnhPTk5KUlEtUl8wUGVxWkFDVWs4YTZrc1RZeWhJNzlxSEVycV9CWi11dnhobmpBOC0xQU0tN2NmNUpNNmhqQUNpajJkMEE?oc=5\" target=\"_blank\">Skretting Chile presenta C-GROWTH, nuevo pack de crecimiento compensatorio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario De Puerto Montt</font>"
+    },
+    {
+      "id": 837995,
+      "story_id": 2935,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajFiUzhDcWtvbExTUjFkb1BuV0wwUVJ3dkpVWUFKNi03MXc4TmhpY3F0MFlzbm1rUy1pMnBRUTdBcTQzcHZBZjIwMUp4S05QWDg3ZkQzTWRuX1pTal9nN1RVb1ZCdWdvamJxZU1sZG9QdEowY09WOGRxN1VBTzZLTjhJZHp1MjNva20xWG9SSDhvX2lmekRsejA2Q0hSUWp2SzV3OQ?oc=5",
+      "title": "BioMar acquires shrimp growth, pond performance tech firms - Undercurrent News",
+      "source_name": "Undercurrent News",
+      "language": "en",
+      "country": "GB",
+      "outlet_kind": "press",
+      "published_at": "2026-12-08T11:22:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar expands shrimp segment through strategic technology acquisitions",
+      "key_claims": [
+        "BioMar acquired firms specializing in shrimp growth technology",
+        "BioMar acquired firms specializing in pond performance technology",
+        "The acquisitions support BioMar's shrimp business expansion"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "BioMar has acquired technology companies focused on shrimp growth and pond performance optimization. The acquisitions represent the company's strategic investment in expanding its shrimp aquaculture segment capabilities."
+    },
+    {
+      "id": 838404,
+      "story_id": 2154,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpdldlaFlqbW90cnloTUpScDh1S0swVk1fUTN6MXVOUFJCcmt0Sm1PMHc5emwtWmNzdU11YVZBQ3lYU2s1TmRCVDhDc1JiREZOM3p6Tjd6Y1k?oc=5",
+      "title": "Schouw & Co. raises its full-year 2026 guidance on revenue and EBITDA - Taiwan News",
+      "source_name": "Taiwan News",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-08-14T07:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Schouw & Co. raises full-year 2026 financial guidance",
+      "key_claims": [
+        "Schouw & Co. raised its full-year 2026 revenue guidance",
+        "Schouw & Co. raised its full-year 2026 EBITDA guidance"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co. announced an upward revision to its full-year 2026 financial guidance for both revenue and EBITDA, signalling improved business performance. The parent company of BioMar Group demonstrated confidence in its operational trajectory through this guidance upgrade."
     }
   ],
   "share_of_voice": {
@@ -137785,7 +137854,7 @@
       },
       {
         "week": "2026-W33",
-        "BioMar": 90,
+        "BioMar": 91,
         "Cargill": 0,
         "Skretting": 4
       },
@@ -137887,7 +137956,7 @@
       },
       {
         "week": "2026-W50",
-        "BioMar": 3,
+        "BioMar": 4,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -137895,7 +137964,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2229
+        "count": 2231
       },
       {
         "company": "Cargill",
