@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T04:51:39+00:00",
+  "generated_at": "2026-12-08T07:23:52+00:00",
   "stats": {
-    "mention_count": 3887,
+    "mention_count": 3889,
     "story_count": 2763,
-    "analyzed_count": 2228,
+    "analyzed_count": 2229,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -445,7 +445,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -25231,7 +25231,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -134100,6 +134100,56 @@
         "exec_statement"
       ],
       "summary": "Yahoo Finance published the Q3 FY2026 earnings call transcript for Schouw & Co, the parent company of BioMar Group. The document features Jens Bjerg Sørensen, Schouw's President, discussing quarterly results and business performance."
+    },
+    {
+      "id": 837378,
+      "story_id": 2933,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb0U2aVhzOFl5aWRFamRHZjBxbk40NlRQQ0lPRGYzWEpiUUxYRnI0MTlscWZzM3hSdXpNQVVVTHI4eW5jNWRfOWxSUzg2ZmxWdDdmamU3aDhCNWhOUHN2c0c2RnpxZ3NaeTFRUEFKV0NXS1MyUFhPTk1sXzQ3RWVrZ3l1UEpkQkJ6ZWZVaG03QV9SN2d3RkNHWDMta0FWcWxfWkU5WFNDZFhBVHJLd1ZORV9iODZ5YTdtNGZYckdfTXhlWlXSAcMBQVVfeXFMUG9FNmlYczhZeWlkRWpkR2YwcW5ONDZUUENJT0RmM1hKYlFMWEZyNDE5bHFmczN4UnV6TUFVVUxyOHluYzVkXzlsUlM4NmZsVnQ3ZmplN2g4QjVoTlBzdnNHNkZ6cWdzWnkxUVBBSldDV0tTMlBYT05NbF80N0Vla2d5dVBKZEJCemVmVWhtN0FfUjdnd0ZDR1gzLWtBVnFsX1pFOVhTQ2RYQVRyS3dWTkVfYjg2eWE3bTRmWHJHX014ZVpV?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 49 2026 - The Manila Times",
+      "source_name": "The Manila Times",
+      "language": "en",
+      "country": "PH",
+      "outlet_kind": "press",
+      "published_at": "2026-12-07T13:02:24+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. announces share repurchase activity for week 49 2026.",
+      "key_claims": [
+        "Schouw & Co. conducted a share buy-back programme during week 49 of 2026"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co. reported share repurchase activity during week 49 of 2026. The article is a routine corporate disclosure of the parent company's capital allocation activity."
+    },
+    {
+      "id": 837863,
+      "story_id": 526,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOFZyblY5Z25UakhCMklmMVVkME9kNTlObHA4cnlhcmpiY0cwaGNwZG12bjNXNG5wczctak1uVEJvMzBjb0NLUGtHMnA5WF9NSXIyYjBYNGd3OHhGRldBckFXSW5MWHQ4UzdFcVk1YjZxZGRINUFZN0szTmJPWDNEU1Q0T0V0c3JyZ09jSnhPTk5KUlEtUl8wUGVxWkFDVWs4YTZrc1RZeWhJNzlxSEVycV9CWi11dnhobmpBOC0xQU0tN2NmNUpNNmhqQUNpajJkMEE?oc=5",
+      "title": "Skretting Chile presenta C-GROWTH, nuevo pack de crecimiento compensatorio - Diario De Puerto Montt",
+      "source_name": "Diario De Puerto Montt",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2022-09-22T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOFZyblY5Z25UakhCMklmMVVkME9kNTlObHA4cnlhcmpiY0cwaGNwZG12bjNXNG5wczctak1uVEJvMzBjb0NLUGtHMnA5WF9NSXIyYjBYNGd3OHhGRldBckFXSW5MWHQ4UzdFcVk1YjZxZGRINUFZN0szTmJPWDNEU1Q0T0V0c3JyZ09jSnhPTk5KUlEtUl8wUGVxWkFDVWs4YTZrc1RZeWhJNzlxSEVycV9CWi11dnhobmpBOC0xQU0tN2NmNUpNNmhqQUNpajJkMEE?oc=5\" target=\"_blank\">Skretting Chile presenta C-GROWTH, nuevo pack de crecimiento compensatorio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario De Puerto Montt</font>"
     }
   ],
   "share_of_voice": {
@@ -136561,7 +136611,7 @@
         "week": "2022-W38",
         "BioMar": 0,
         "Cargill": 0,
-        "Skretting": 3
+        "Skretting": 4
       },
       {
         "week": "2022-W39",
@@ -137837,7 +137887,7 @@
       },
       {
         "week": "2026-W50",
-        "BioMar": 2,
+        "BioMar": 3,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -137845,7 +137895,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2228
+        "count": 2229
       },
       {
         "company": "Cargill",
@@ -137853,7 +137903,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1338
+        "count": 1339
       }
     ]
   }
