@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T10:07:09+00:00",
+  "generated_at": "2026-12-10T21:11:03+00:00",
   "stats": {
-    "mention_count": 3899,
-    "story_count": 2771,
-    "analyzed_count": 2237,
+    "mention_count": 3901,
+    "story_count": 2772,
+    "analyzed_count": 2239,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -509,15 +509,15 @@
     },
     {
       "id": 2933,
-      "headline": "Schouw & Co. share buy-back programme, week 49 2026 - The Manila Times",
-      "story_summary": "Schouw & Co. announced or executed a share buy-back programme during week 49 of 2026. Share buy-back programmes are routine corporate financial actions typically signalling confidence in company value or returning capital to shareholders.",
-      "first_seen": "2026-12-07T13:02:24+00:00",
+      "headline": "Schouw & Co. share buy-back programme, week 49 2026 - Yahoo! Finance Canada",
+      "story_summary": "Schouw & Co. announced details of its share buy-back programme for week 49 of 2026. The article reports on the routine capital allocation activity by the parent company of BioMar Group, with no material developments or commentary included beyond the buyback announcement itself.",
+      "first_seen": "2026-12-07T13:00:00+00:00",
       "last_seen": "2026-12-07T13:02:24+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -1369,6 +1369,20 @@
       "first_seen": "2026-11-06T08:00:00+00:00",
       "last_seen": "2026-11-06T08:00:00+00:00",
       "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2943,
+      "headline": "Schouw & Co. eleva sus previsiones de resultados consolidados para el ejercicio 2026 - MarketScreener España",
+      "story_summary": "Schouw & Co announced an upward revision to its consolidated earnings forecasts for the 2026 fiscal year. The company's improved outlook reflects stronger-than-expected financial performance across its portfolio of businesses, including BioMar Group's aquaculture feed operations and other industrial divisions under the Aarhus-based conglomerate's umbrella. No detailed breakdown by segment or specific drivers are mentioned in the available summary, though the guidance raise signals management confidence in sustained operational momentum through year-end 2026.",
+      "first_seen": "2026-11-06T08:00:00+00:00",
+      "last_seen": "2026-11-06T08:00:00+00:00",
+      "primary_sentiment": "positive",
       "risk_flags": [
         "none"
       ],
@@ -134520,6 +134534,54 @@
         "none"
       ],
       "summary": "TradingView published financial data tracking cash flow from operating activities for BioMar Group A/S, listed on OMXCOP under ticker BIOMAR. The article is a standard financial data presentation with no editorial commentary or narrative framing beyond the reporting of trading metrics and cash flow information."
+    },
+    {
+      "id": 846453,
+      "story_id": 2933,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RWERSXzBoVm1tcV81cEx5WkRoM1lqUDJOQWlLZjdxcGlrNnd6anV1dDBJeHBhZzRuLWNpaW0yelVacy1CVDZWbUUzNnFyLVpZZXpFbGR0aDhPV1YwQWFacmVIOElDZHc5Qm5oQlkzblpwMFU1RHFZN2IxVFpXdw?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 49 2026 - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-07T13:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. executes share buyback programme in week 49 2026",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Schouw & Co. announced details of its share buy-back programme for week 49 of 2026. The article reports on the routine capital allocation activity by the parent company of BioMar Group, with no material developments or commentary included beyond the buyback announcement itself."
+    },
+    {
+      "id": 846492,
+      "story_id": 2943,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX2NCb1Y5Wng5NFJzRlVDOFZqcjdBWkxCWWw1RDFTTjB5VlFGWkVVTFpsX2s3d0hTTFZ0Y1QwZ3QwZHRsS1F0eElnSS1hRUxrR0o4QzlOZVRLeGlLS2RmdEFUYmtWZmRNQk5VQmVuRlF1cDdnRi1lYXk0c3ZnRlo1RjlyQkJJNVJ0a3VDQVV4Y3MxT0pKSE1OX29JY3Z2SGlyWkFUblRsWU5xTWl5ZjV2TFV1QzhDUjhteUFCT3Qwamdod19Ka0tuLUUwaFZSYW5Ea1JJ?oc=5",
+      "title": "Schouw & Co. eleva sus previsiones de resultados consolidados para el ejercicio 2026 - MarketScreener España",
+      "source_name": "MarketScreener España",
+      "language": "es",
+      "country": "US",
+      "outlet_kind": "release",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Schouw & Co raises full-year 2026 earnings guidance",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Schouw & Co announced an upward revision to its consolidated earnings forecasts for the 2026 fiscal year. The company's improved outlook reflects stronger-than-expected financial performance across its portfolio of businesses, including BioMar Group's aquaculture feed operations and other industrial divisions under the Aarhus-based conglomerate's umbrella. No detailed breakdown by segment or specific drivers are mentioned in the available summary, though the guidance raise signals management confidence in sustained operational momentum through year-end 2026."
     }
   ],
   "share_of_voice": {
@@ -138233,7 +138295,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 74,
+        "BioMar": 75,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -138263,7 +138325,7 @@
       },
       {
         "week": "2026-W50",
-        "BioMar": 8,
+        "BioMar": 9,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -138271,7 +138333,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2237
+        "count": 2239
       },
       {
         "company": "Cargill",
