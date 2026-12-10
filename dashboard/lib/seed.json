@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:14:14+00:00",
+  "generated_at": "2026-12-10T06:07:57+00:00",
   "stats": {
-    "mention_count": 3896,
-    "story_count": 2769,
+    "mention_count": 3898,
+    "story_count": 2771,
     "analyzed_count": 2234,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
@@ -263,6 +263,7 @@
     "Refindustry",
     "Reuters",
     "Revelio Labs",
+    "Revista AQUA",
     "Revista Pharma Market",
     "Ringerikes Blad",
     "Ross-shire Journal",
@@ -18400,6 +18401,20 @@
       "company": "BioMar"
     },
     {
+      "id": 2942,
+      "headline": "Japón: Destacan caso de estudio de dietas Nutra y Extreme de Skretting - Revista AQUA",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXdlWGNEakxlYTJBa1pYVTh3NW51RENTNzRmcGQ4XzBaOVR3SnRGQ3cySGJOUlQ4bTF5TUNnWHp6VzZDOHNUQXJuR1lnbG53NWU0Si1HaVJUeEhjS29BTnlVa0x6YTlEME9PV0dBQlZ5aDNCMktfMGVhYl94LW5NSENzUUVlRURMWURwcWhDT000WmVM?oc=5\" target=\"_blank\">Japón: Destacan caso de estudio de dietas Nutra y Extreme de Skretting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista AQUA</font>",
+      "first_seen": "2025-01-14T08:00:00+00:00",
+      "last_seen": "2025-01-14T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
       "id": 632,
       "headline": "Outlook 2025: Skretting CEO Bastiaan van Tilburg on transparency, digital strategies and power cuts - intrafish.com",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ2VmaHA4OENYLWNlUnl2SHNUZjBVczlYandCVWJodktTYlRBV1A4NEJEY25xeEJFXzJyOWN2bWVpNXhISDRmWGdMWXAwYXhCTHVNaUthMkg2dlM3ZlFCcnA2em5LamUwNTZzWG9NcnFHcnZEMEVOY2xfZEZaU2tESGJKRkZiSlA5NmMxanA2a2dkM2FWaVUtdzVtd2FiMnpJQ3FwdW5VUUlVZEdEcGp1UmFIVmE2Z19yeU5Ed1llbDVWTlVlR2FoamZ4RTNZUHp4MGxJNk9wRkZyQQ?oc=5\" target=\"_blank\">Outlook 2025: Skretting CEO Bastiaan van Tilburg on transparency, digital strategies and power cuts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">intrafish.com</font>",
@@ -20388,6 +20403,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 2941,
+      "headline": "Andrés Rivadulla, new General Manager of BioMar Ecuador - WEAREAQUACULTURE",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGZXQ3VMQ3dCUTRQenJ0eXE1bVMteFR4N1hHbDVLU1hqSG5YZl9yQWVfdGtCOFhQZVZZU29sbmxvMndRWVhnWFNobnluaHpsZGEtdFZuSlNJcmV0VkN5WVVIeV9jNHFBSXRLWUp3Q0NqaDJVWEtPaHpEd0x1ZG9IQzRDVkRBcEFrOVZTNlBKTzYwQ0p0UmpIa0NHUXhVUXdvNWdGOVl4aGjSAbYBQVVfeXFMTUJXbnB0eEUzOVpGZG51Mldud1dPN24zeUhCdWRJM3pYU2hCVkpXekNiU2xpeG1zek41WDJKSUhhMjdaNXFMVVNtR2l6MjVidkJTZkc2SnI1MjVrNlluQThOYzY3Y2x5bnZVbzk3LWc3ZE4tY3RyZUFOYkhvMFFUYVg0RlM4dDFpaWNDMy1RWFNnWXlMcEQ0UGhlX2gyRzMyY2paYU1PRU9hblRCaEM5YnhxV3JFQXc?oc=5\" target=\"_blank\">Andrés Rivadulla, new General Manager of BioMar Ecuador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEAREAQUACULTURE</font>",
+      "first_seen": "2024-05-20T07:00:00+00:00",
+      "last_seen": "2024-05-20T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 600,
@@ -134416,6 +134445,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWROcHBlYzIxaHQ3UFA0SXRaX0JzZW9rOFRwTFhobnU2aHBrU1NPb2VFZjRwd0E5QWZQaUdHRmt1bUJGdTFFMW44d2dVZTFMTUM3Y3h4ZUF3Z3RVT1lTMTF5cS1ieXpMOV9rWk50YzN0TGIxZXZoc2N5M1V1QUpTbURza1lBR29OeF9XOGdZWHpNcGpEeDdGa3dQc3VDSUk?oc=5\" target=\"_blank\">BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+    },
+    {
+      "id": 844138,
+      "story_id": 2941,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGZXQ3VMQ3dCUTRQenJ0eXE1bVMteFR4N1hHbDVLU1hqSG5YZl9yQWVfdGtCOFhQZVZZU29sbmxvMndRWVhnWFNobnluaHpsZGEtdFZuSlNJcmV0VkN5WVVIeV9jNHFBSXRLWUp3Q0NqaDJVWEtPaHpEd0x1ZG9IQzRDVkRBcEFrOVZTNlBKTzYwQ0p0UmpIa0NHUXhVUXdvNWdGOVl4aGjSAbYBQVVfeXFMTUJXbnB0eEUzOVpGZG51Mldud1dPN24zeUhCdWRJM3pYU2hCVkpXekNiU2xpeG1zek41WDJKSUhhMjdaNXFMVVNtR2l6MjVidkJTZkc2SnI1MjVrNlluQThOYzY3Y2x5bnZVbzk3LWc3ZE4tY3RyZUFOYkhvMFFUYVg0RlM4dDFpaWNDMy1RWFNnWXlMcEQ0UGhlX2gyRzMyY2paYU1PRU9hblRCaEM5YnhxV3JFQXc?oc=5",
+      "title": "Andrés Rivadulla, new General Manager of BioMar Ecuador - WEAREAQUACULTURE",
+      "source_name": "WEAREAQUACULTURE",
+      "language": "en",
+      "country": "ES",
+      "outlet_kind": "press",
+      "published_at": "2024-05-20T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGZXQ3VMQ3dCUTRQenJ0eXE1bVMteFR4N1hHbDVLU1hqSG5YZl9yQWVfdGtCOFhQZVZZU29sbmxvMndRWVhnWFNobnluaHpsZGEtdFZuSlNJcmV0VkN5WVVIeV9jNHFBSXRLWUp3Q0NqaDJVWEtPaHpEd0x1ZG9IQzRDVkRBcEFrOVZTNlBKTzYwQ0p0UmpIa0NHUXhVUXdvNWdGOVl4aGjSAbYBQVVfeXFMTUJXbnB0eEUzOVpGZG51Mldud1dPN24zeUhCdWRJM3pYU2hCVkpXekNiU2xpeG1zek41WDJKSUhhMjdaNXFMVVNtR2l6MjVidkJTZkc2SnI1MjVrNlluQThOYzY3Y2x5bnZVbzk3LWc3ZE4tY3RyZUFOYkhvMFFUYVg0RlM4dDFpaWNDMy1RWFNnWXlMcEQ0UGhlX2gyRzMyY2paYU1PRU9hblRCaEM5YnhxV3JFQXc?oc=5\" target=\"_blank\">Andrés Rivadulla, new General Manager of BioMar Ecuador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEAREAQUACULTURE</font>"
+    },
+    {
+      "id": 844895,
+      "story_id": 2942,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXdlWGNEakxlYTJBa1pYVTh3NW51RENTNzRmcGQ4XzBaOVR3SnRGQ3cySGJOUlQ4bTF5TUNnWHp6VzZDOHNUQXJuR1lnbG53NWU0Si1HaVJUeEhjS29BTnlVa0x6YTlEME9PV0dBQlZ5aDNCMktfMGVhYl94LW5NSENzUUVlRURMWURwcWhDT000WmVM?oc=5",
+      "title": "Japón: Destacan caso de estudio de dietas Nutra y Extreme de Skretting - Revista AQUA",
+      "source_name": "Revista AQUA",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2025-01-14T08:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXdlWGNEakxlYTJBa1pYVTh3NW51RENTNzRmcGQ4XzBaOVR3SnRGQ3cySGJOUlQ4bTF5TUNnWHp6VzZDOHNUQXJuR1lnbG53NWU0Si1HaVJUeEhjS29BTnlVa0x6YTlEME9PV0dBQlZ5aDNCMktfMGVhYl94LW5NSENzUUVlRURMWURwcWhDT000WmVM?oc=5\" target=\"_blank\">Japón: Destacan caso de estudio de dietas Nutra y Extreme de Skretting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista AQUA</font>"
     }
   ],
   "share_of_voice": {
@@ -137367,7 +137444,7 @@
       },
       {
         "week": "2024-W21",
-        "BioMar": 3,
+        "BioMar": 4,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -137567,7 +137644,7 @@
         "week": "2025-W03",
         "BioMar": 3,
         "Cargill": 0,
-        "Skretting": 1
+        "Skretting": 2
       },
       {
         "week": "2025-W04",
@@ -138167,7 +138244,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2235
+        "count": 2236
       },
       {
         "company": "Cargill",
@@ -138175,7 +138252,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1340
+        "count": 1341
       }
     ]
   }
