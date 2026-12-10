@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T19:15:48+00:00",
+  "generated_at": "2026-12-10T00:14:14+00:00",
   "stats": {
-    "mention_count": 3895,
-    "story_count": 2768,
+    "mention_count": 3896,
+    "story_count": 2769,
     "analyzed_count": 2234,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
@@ -436,6 +436,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 2940,
+      "headline": "BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi - SeafoodSource",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWROcHBlYzIxaHQ3UFA0SXRaX0JzZW9rOFRwTFhobnU2aHBrU1NPb2VFZjRwd0E5QWZQaUdHRmt1bUJGdTFFMW44d2dVZTFMTUM3Y3h4ZUF3Z3RVT1lTMTF5cS1ieXpMOV9rWk50YzN0TGIxZXZoc2N5M1V1QUpTbURza1lBR29OeF9XOGdZWHpNcGpEeDdGa3dQc3VDSUk?oc=5\" target=\"_blank\">BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
+      "first_seen": "2026-12-09T19:49:00+00:00",
+      "last_seen": "2026-12-09T19:49:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 2939,
       "headline": "BioMar's AQ1 buys two shrimp-tech firms to bundle farm data - Dealroom",
@@ -134378,6 +134392,30 @@
         "none"
       ],
       "summary": "Skretting and BioMar have announced a collaboration on salmon feed supply. The partnership is set to be featured at the NASF 2027 conference."
+    },
+    {
+      "id": 843031,
+      "story_id": 2940,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWROcHBlYzIxaHQ3UFA0SXRaX0JzZW9rOFRwTFhobnU2aHBrU1NPb2VFZjRwd0E5QWZQaUdHRmt1bUJGdTFFMW44d2dVZTFMTUM3Y3h4ZUF3Z3RVT1lTMTF5cS1ieXpMOV9rWk50YzN0TGIxZXZoc2N5M1V1QUpTbURza1lBR29OeF9XOGdZWHpNcGpEeDdGa3dQc3VDSUk?oc=5",
+      "title": "BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi - SeafoodSource",
+      "source_name": "SeafoodSource",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2026-12-09T19:49:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWROcHBlYzIxaHQ3UFA0SXRaX0JzZW9rOFRwTFhobnU2aHBrU1NPb2VFZjRwd0E5QWZQaUdHRmt1bUJGdTFFMW44d2dVZTFMTUM3Y3h4ZUF3Z3RVT1lTMTF5cS1ieXpMOV9rWk50YzN0TGIxZXZoc2N5M1V1QUpTbURza1lBR29OeF9XOGdZWHpNcGpEeDdGa3dQc3VDSUk?oc=5\" target=\"_blank\">BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
     }
   ],
   "share_of_voice": {
@@ -138121,7 +138159,7 @@
       },
       {
         "week": "2026-W50",
-        "BioMar": 7,
+        "BioMar": 8,
         "Cargill": 0,
         "Skretting": 0
       }
@@ -138129,7 +138167,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2234
+        "count": 2235
       },
       {
         "company": "Cargill",
