@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T06:07:57+00:00",
+  "generated_at": "2026-12-10T10:07:09+00:00",
   "stats": {
-    "mention_count": 3898,
+    "mention_count": 3899,
     "story_count": 2771,
-    "analyzed_count": 2234,
+    "analyzed_count": 2237,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -440,12 +440,12 @@
     {
       "id": 2940,
       "headline": "BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi - SeafoodSource",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWROcHBlYzIxaHQ3UFA0SXRaX0JzZW9rOFRwTFhobnU2aHBrU1NPb2VFZjRwd0E5QWZQaUdHRmt1bUJGdTFFMW44d2dVZTFMTUM3Y3h4ZUF3Z3RVT1lTMTF5cS1ieXpMOV9rWk50YzN0TGIxZXZoc2N5M1V1QUpTbURza1lBR29OeF9XOGdZWHpNcGpEeDdGa3dQc3VDSUk?oc=5\" target=\"_blank\">BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
+      "story_summary": "BioMar subsidiary AQ1 has acquired PondVision and SmartCycle software products from Kampi, expanding its digital solutions portfolio for aquaculture operations. The acquisition reflects BioMar's strategic investment in technology and data management tools for the aquaculture industry.",
       "first_seen": "2026-12-09T19:49:00+00:00",
       "last_seen": "2026-12-09T19:49:00+00:00",
-      "primary_sentiment": "neutral",
+      "primary_sentiment": "positive",
       "risk_flags": [
-        "none"
+        "financial"
       ],
       "pickup_count": 1,
       "is_about_target_brand": true,
@@ -6320,7 +6320,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 166,
+      "pickup_count": 167,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -20407,7 +20407,7 @@
     {
       "id": 2941,
       "headline": "Andrés Rivadulla, new General Manager of BioMar Ecuador - WEAREAQUACULTURE",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGZXQ3VMQ3dCUTRQenJ0eXE1bVMteFR4N1hHbDVLU1hqSG5YZl9yQWVfdGtCOFhQZVZZU29sbmxvMndRWVhnWFNobnluaHpsZGEtdFZuSlNJcmV0VkN5WVVIeV9jNHFBSXRLWUp3Q0NqaDJVWEtPaHpEd0x1ZG9IQzRDVkRBcEFrOVZTNlBKTzYwQ0p0UmpIa0NHUXhVUXdvNWdGOVl4aGjSAbYBQVVfeXFMTUJXbnB0eEUzOVpGZG51Mldud1dPN24zeUhCdWRJM3pYU2hCVkpXekNiU2xpeG1zek41WDJKSUhhMjdaNXFMVVNtR2l6MjVidkJTZkc2SnI1MjVrNlluQThOYzY3Y2x5bnZVbzk3LWc3ZE4tY3RyZUFOYkhvMFFUYVg0RlM4dDFpaWNDMy1RWFNnWXlMcEQ0UGhlX2gyRzMyY2paYU1PRU9hblRCaEM5YnhxV3JFQXc?oc=5\" target=\"_blank\">Andrés Rivadulla, new General Manager of BioMar Ecuador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEAREAQUACULTURE</font>",
+      "story_summary": "BioMar Ecuador has appointed Andrés Rivadulla as its new General Manager. The announcement reflects BioMar's regional leadership structure in Latin America's aquaculture sector.",
       "first_seen": "2024-05-20T07:00:00+00:00",
       "last_seen": "2024-05-20T07:00:00+00:00",
       "primary_sentiment": "neutral",
@@ -134435,16 +134435,19 @@
       "matched_keyword": "BioMar",
       "company": "BioMar",
       "is_about_target_brand": true,
-      "sentiment": "neutral",
-      "sentiment_confidence": 0.0,
-      "prominence": "passing",
-      "angle": "",
-      "key_claims": [],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar subsidiary AQ1 acquires aquaculture software assets from Kampi",
+      "key_claims": [
+        "BioMar's subsidiary AQ1 has acquired PondVision and SmartCycle from Kampi",
+        "The acquisition expands BioMar's digital capabilities in aquaculture management"
+      ],
       "people_quoted": [],
       "risk_flags": [
-        "none"
+        "financial"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWROcHBlYzIxaHQ3UFA0SXRaX0JzZW9rOFRwTFhobnU2aHBrU1NPb2VFZjRwd0E5QWZQaUdHRmt1bUJGdTFFMW44d2dVZTFMTUM3Y3h4ZUF3Z3RVT1lTMTF5cS1ieXpMOV9rWk50YzN0TGIxZXZoc2N5M1V1QUpTbURza1lBR29OeF9XOGdZWHpNcGpEeDdGa3dQc3VDSUk?oc=5\" target=\"_blank\">BioMar subsidiary AQ1 acquires PondVision, SmartCycle from Kampi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+      "summary": "BioMar subsidiary AQ1 has acquired PondVision and SmartCycle software products from Kampi, expanding its digital solutions portfolio for aquaculture operations. The acquisition reflects BioMar's strategic investment in technology and data management tools for the aquaculture industry."
     },
     {
       "id": 844138,
@@ -134460,15 +134463,15 @@
       "company": "BioMar",
       "is_about_target_brand": true,
       "sentiment": "neutral",
-      "sentiment_confidence": 0.0,
-      "prominence": "passing",
-      "angle": "",
+      "sentiment_confidence": 0.95,
+      "prominence": "secondary",
+      "angle": "Executive appointment: Andrés Rivadulla named General Manager of BioMar Ecuador",
       "key_claims": [],
       "people_quoted": [],
       "risk_flags": [
         "none"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGZXQ3VMQ3dCUTRQenJ0eXE1bVMteFR4N1hHbDVLU1hqSG5YZl9yQWVfdGtCOFhQZVZZU29sbmxvMndRWVhnWFNobnluaHpsZGEtdFZuSlNJcmV0VkN5WVVIeV9jNHFBSXRLWUp3Q0NqaDJVWEtPaHpEd0x1ZG9IQzRDVkRBcEFrOVZTNlBKTzYwQ0p0UmpIa0NHUXhVUXdvNWdGOVl4aGjSAbYBQVVfeXFMTUJXbnB0eEUzOVpGZG51Mldud1dPN24zeUhCdWRJM3pYU2hCVkpXekNiU2xpeG1zek41WDJKSUhhMjdaNXFMVVNtR2l6MjVidkJTZkc2SnI1MjVrNlluQThOYzY3Y2x5bnZVbzk3LWc3ZE4tY3RyZUFOYkhvMFFUYVg0RlM4dDFpaWNDMy1RWFNnWXlMcEQ0UGhlX2gyRzMyY2paYU1PRU9hblRCaEM5YnhxV3JFQXc?oc=5\" target=\"_blank\">Andrés Rivadulla, new General Manager of BioMar Ecuador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEAREAQUACULTURE</font>"
+      "summary": "BioMar Ecuador has appointed Andrés Rivadulla as its new General Manager. The announcement reflects BioMar's regional leadership structure in Latin America's aquaculture sector."
     },
     {
       "id": 844895,
@@ -134493,6 +134496,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXdlWGNEakxlYTJBa1pYVTh3NW51RENTNzRmcGQ4XzBaOVR3SnRGQ3cySGJOUlQ4bTF5TUNnWHp6VzZDOHNUQXJuR1lnbG53NWU0Si1HaVJUeEhjS29BTnlVa0x6YTlEME9PV0dBQlZ5aDNCMktfMGVhYl94LW5NSENzUUVlRURMWURwcWhDT000WmVM?oc=5\" target=\"_blank\">Japón: Destacan caso de estudio de dietas Nutra y Extreme de Skretting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista AQUA</font>"
+    },
+    {
+      "id": 845377,
+      "story_id": 1651,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ3pfQXhlb1F2NC1rTWlBRGc1RXg4dXI1ci1BY0lqUFRCbkVVcllRbUNsYUtuSmItVi0weFRGZlk2Y3NVN1pRclREQ2hhSFdvSlFvelFkYTM5b2g1TTU5anFvUlhwNHg3alY0NTZaVWZ2a1cya0NDdHVHYWlrdUVCREdsYTdLUTh1bU9hN0lYNUhnVTA5aS1FQWhMR3dBSmc?oc=5",
+      "title": "Cash flow from operating activities de BioMar Group A/S – OMXCOP:BIOMAR - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-06-07T22:31:11+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.9,
+      "prominence": "primary",
+      "angle": "Operating cash flow metrics for BioMar Group A/S trading data.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "TradingView published financial data tracking cash flow from operating activities for BioMar Group A/S, listed on OMXCOP under ticker BIOMAR. The article is a standard financial data presentation with no editorial commentary or narrative framing beyond the reporting of trading metrics and cash flow information."
     }
   ],
   "share_of_voice": {
@@ -138074,7 +138101,7 @@
       },
       {
         "week": "2026-W23",
-        "BioMar": 162,
+        "BioMar": 163,
         "Cargill": 0,
         "Skretting": 9
       },
@@ -138244,7 +138271,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2236
+        "count": 2237
       },
       {
         "company": "Cargill",
