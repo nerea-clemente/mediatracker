@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T07:57:49+00:00",
+  "generated_at": "2026-12-11T11:21:42+00:00",
   "stats": {
-    "mention_count": 3904,
-    "story_count": 2773,
-    "analyzed_count": 2239,
+    "mention_count": 3905,
+    "story_count": 2774,
+    "analyzed_count": 2240,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -33374,6 +33374,20 @@
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2945,
+      "headline": "Går fra Biomar til Veso - Intrafish",
+      "story_summary": "An executive is leaving BioMar to take a position at competitor Veso. The article reports on this personnel transition within the aquaculture feed industry.",
+      "first_seen": "2018-05-21T07:00:00+00:00",
+      "last_seen": "2018-05-21T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "exec_statement"
       ],
       "pickup_count": 1,
       "is_about_target_brand": true,
@@ -134669,6 +134683,32 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOOG1lbmtDYW1oU2I4MmQxdHU1ckFfMDJYOFROZTFoTlNmQlBoLXBCbXNyRXFITjg3U09oVm1TTWx5aUdlUmpadlAyWGFvZmJTU196QmVYNnNPMEdXNndaeWZrZmZkTlhmQ2p3NDlLYjRBSlBZbUR0TWI5dVZHYVl1eWhLeGZEMEZvanVpaElKTzZPSDAybUM4OUVTYU91eTYw?oc=5\" target=\"_blank\">Skretting hadde tre valg. Til slutt valgte de kylling som løsning (+)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Intrafish</font>"
+    },
+    {
+      "id": 849267,
+      "story_id": 2945,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVhTaG4xRlZueEt2U1RvQ3hVX0ZPU182TThoUXVrZVJmaG9aWVFVYWdTa0dsUUdDV3BpRFdFQzlQRGx5amVMT3R6SmFBb3RBbXVNb2NUbFF0akVqN0ZHZ3ZER0dhRUhQYkRkNlp4STVCWFNtdHZGdkVoMTl6bE9Geg?oc=5",
+      "title": "Går fra Biomar til Veso - Intrafish",
+      "source_name": "IntraFish",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2018-05-21T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "secondary",
+      "angle": "Executive transition from BioMar to competitor Veso",
+      "key_claims": [
+        "A BioMar executive is moving to competitor Veso"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "exec_statement"
+      ],
+      "summary": "An executive is leaving BioMar to take a position at competitor Veso. The article reports on this personnel transition within the aquaculture feed industry."
     }
   ],
   "share_of_voice": {
@@ -135988,7 +136028,7 @@
       },
       {
         "week": "2018-W21",
-        "BioMar": 1,
+        "BioMar": 2,
         "Cargill": 0,
         "Skretting": 0
       },
@@ -138420,7 +138460,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2239
+        "count": 2240
       },
       {
         "company": "Cargill",
