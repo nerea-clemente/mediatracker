@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T11:21:42+00:00",
+  "generated_at": "2026-12-11T22:15:00+00:00",
   "stats": {
-    "mention_count": 3905,
-    "story_count": 2774,
+    "mention_count": 3906,
+    "story_count": 2775,
     "analyzed_count": 2240,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
@@ -238,6 +238,7 @@
     "Noticias de Gipuzkoa",
     "Noticias de Navarra",
     "Nutraceutical Business Review",
+    "Nye Troms",
     "Næringslivets sikkerhetsorganisasjon",
     "Offshore-Energy.biz",
     "Oils & Fats International",
@@ -703,6 +704,20 @@
       "pickup_count": 5,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 2946,
+      "headline": "Næringsliv, Cargill | Satser tungt og har ansatt flere før spaden er satt i jorda: – Dette er et steg inn i vår fremtid - Nye Troms",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQc0dUb3BYclpob3ZOMEo4RURRLXdQRVRGMm1RdzhNR1IweXJDU0pLQ1J4M0NTanFHR0pYOXFEclV3Ri0zR21BS3JXQXFldmJlalhCU2o1cGwtREcyUmkwbmFMQk54a3RBa0hiTUdBWGdLNFZBRURlV3hIS3ZSWlJTZFRrZFYtMDZiUGtvTW5yNnFuR2JaWHpLUEJOcElZM3Q5TmNYbTBQR2hWNHNldGFjS2NsbXVMVHUxb0ZRY19QcWU1Vkd0eTBVQi1rT21tQQ?oc=5\" target=\"_blank\">Næringsliv, Cargill | Satser tungt og har ansatt flere før spaden er satt i jorda: – Dette er et steg inn i vår fremtid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nye Troms</font>",
+      "first_seen": "2026-11-28T08:00:00+00:00",
+      "last_seen": "2026-11-28T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Cargill"
     },
     {
       "id": 2913,
@@ -134709,6 +134724,30 @@
         "exec_statement"
       ],
       "summary": "An executive is leaving BioMar to take a position at competitor Veso. The article reports on this personnel transition within the aquaculture feed industry."
+    },
+    {
+      "id": 851023,
+      "story_id": 2946,
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc0dUb3BYclpob3ZOMEo4RURRLXdQRVRGMm1RdzhNR1IweXJDU0pLQ1J4M0NTanFHR0pYOXFEclV3Ri0zR21BS3JXQXFldmJlalhCU2o1cGwtREcyUmkwbmFMQk54a3RBa0hiTUdBWGdLNFZBRURlV3hIS3ZSWlJTZFRrZFYtMDZiUGtvTW5yNnFuR2JaWHpLUEJOcElZM3Q5TmNYbTBQR2hWNHNldGFjS2NsbXVMVHUxb0ZRY19QcWU1Vkd0eTBVQi1rT21tQQ?oc=5",
+      "title": "Næringsliv, Cargill | Satser tungt og har ansatt flere før spaden er satt i jorda: – Dette er et steg inn i vår fremtid - Nye Troms",
+      "source_name": "Nye Troms",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "matched_keyword": "Cargill Aqua",
+      "company": "Cargill",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQc0dUb3BYclpob3ZOMEo4RURRLXdQRVRGMm1RdzhNR1IweXJDU0pLQ1J4M0NTanFHR0pYOXFEclV3Ri0zR21BS3JXQXFldmJlalhCU2o1cGwtREcyUmkwbmFMQk54a3RBa0hiTUdBWGdLNFZBRURlV3hIS3ZSWlJTZFRrZFYtMDZiUGtvTW5yNnFuR2JaWHpLUEJOcElZM3Q5TmNYbTBQR2hWNHNldGFjS2NsbXVMVHUxb0ZRY19QcWU1Vkd0eTBVQi1rT21tQQ?oc=5\" target=\"_blank\">Næringsliv, Cargill | Satser tungt og har ansatt flere før spaden er satt i jorda: – Dette er et steg inn i vår fremtid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nye Troms</font>"
     }
   ],
   "share_of_voice": {
@@ -138441,7 +138480,7 @@
       {
         "week": "2026-W48",
         "BioMar": 60,
-        "Cargill": 0,
+        "Cargill": 1,
         "Skretting": 5
       },
       {
@@ -138464,7 +138503,7 @@
       },
       {
         "company": "Cargill",
-        "count": 322
+        "count": 323
       },
       {
         "company": "Skretting",
