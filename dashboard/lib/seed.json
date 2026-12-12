@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T08:04:02+00:00",
+  "generated_at": "2026-12-12T11:41:34+00:00",
   "stats": {
-    "mention_count": 3906,
+    "mention_count": 3908,
     "story_count": 2775,
-    "analyzed_count": 2240,
+    "analyzed_count": 2242,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -340,6 +340,7 @@
     "WEAREAQUACULTURE",
     "WSJ",
     "WageIndicator",
+    "Webull",
     "Western Sahara Resource Watch",
     "World-Grain.com",
     "Yahoo",
@@ -1606,15 +1607,15 @@
     },
     {
       "id": 2799,
-      "headline": "BioMar Group (CPSE:BIOMAR) Q3 Earnings Build On Higher Guidance - Simply Wall St",
-      "story_summary": "BioMar Group reported Q3 earnings that supported the company's elevated guidance communicated earlier. The results demonstrate ongoing operational performance aligned with management expectations.",
-      "first_seen": "2026-11-03T20:06:01+00:00",
+      "headline": "BioMar Group (CPSE:BIOMAR) Q3 Earnings Build On Higher Guidance - Webull",
+      "story_summary": "BioMar Group reported Q3 earnings that built on previously raised guidance, indicating strong operational performance. The company appears to have delivered results that met or exceeded market expectations in the third quarter of 2026.",
+      "first_seen": "2026-11-03T08:00:00+00:00",
       "last_seen": "2026-11-03T20:06:01+00:00",
       "primary_sentiment": "positive",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -3494,7 +3495,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 5,
+      "pickup_count": 6,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -134748,6 +134749,56 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQc0dUb3BYclpob3ZOMEo4RURRLXdQRVRGMm1RdzhNR1IweXJDU0pLQ1J4M0NTanFHR0pYOXFEclV3Ri0zR21BS3JXQXFldmJlalhCU2o1cGwtREcyUmkwbmFMQk54a3RBa0hiTUdBWGdLNFZBRURlV3hIS3ZSWlJTZFRrZFYtMDZiUGtvTW5yNnFuR2JaWHpLUEJOcElZM3Q5TmNYbTBQR2hWNHNldGFjS2NsbXVMVHUxb0ZRY19QcWU1Vkd0eTBVQi1rT21tQQ?oc=5\" target=\"_blank\">Næringsliv, Cargill | Satser tungt og har ansatt flere før spaden er satt i jorda: – Dette er et steg inn i vår fremtid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nye Troms</font>"
+    },
+    {
+      "id": 853105,
+      "story_id": 2799,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VanBiRmdVYVlZRHE3dlU2U0M2R1k5d1M3bGVWWEJ2TUJFTll1N0pPdjhlUmxWWjV5Q1gzWGQxWkhoM2RQOUZvOTd0ck1GVGZMUEJCSkZ5X1U?oc=5",
+      "title": "BioMar Group (CPSE:BIOMAR) Q3 Earnings Build On Higher Guidance - Webull",
+      "source_name": "Webull",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.75,
+      "prominence": "primary",
+      "angle": "BioMar Q3 earnings results exceed expectations amid raised guidance",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar Group reported Q3 earnings that built on previously raised guidance, indicating strong operational performance. The company appears to have delivered results that met or exceeded market expectations in the third quarter of 2026."
+    },
+    {
+      "id": 853506,
+      "story_id": 2544,
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CV0k3bTJwSHY4TmZnQXVWeFcwU1h1NU53QXYweUdOQ0FYRm9ZLTF2andxRUNvdXRvMXlzaTlSRkQybTVCWXU3UFowYV9MR2EwbXBOXw?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 36 2026 - Taiwan News",
+      "source_name": "Taiwan News",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-09-07T07:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. announces share buy-back programme for week 36",
+      "key_claims": [
+        "Schouw & Co. is conducting a share buy-back programme during week 36 of 2026"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co. has announced a share buy-back programme for week 36 of 2026. The article reports on this corporate capital allocation activity without providing additional context or commentary."
     }
   ],
   "share_of_voice": {
@@ -138413,7 +138464,7 @@
       },
       {
         "week": "2026-W37",
-        "BioMar": 17,
+        "BioMar": 18,
         "Cargill": 0,
         "Skretting": 7
       },
@@ -138461,7 +138512,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 75,
+        "BioMar": 76,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -138499,7 +138550,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2240
+        "count": 2242
       },
       {
         "company": "Cargill",
