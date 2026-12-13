@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T20:57:06+00:00",
+  "generated_at": "2026-12-13T01:21:15+00:00",
   "stats": {
-    "mention_count": 3909,
+    "mention_count": 3910,
     "story_count": 2776,
-    "analyzed_count": 2243,
+    "analyzed_count": 2244,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -441,6 +441,20 @@
   ],
   "stories": [
     {
+      "id": 2873,
+      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
+      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
+      "first_seen": "2026-11-18T15:54:57+00:00",
+      "last_seen": "2026-12-11T22:41:30+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 33,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2947,
       "headline": "BioMar Group A/S (2IT.F) Perspectivas de analistas, precios objetivo y recomendaciones - Yahoo",
       "story_summary": "The article aggregates analyst perspectives, price targets, and investment recommendations for BioMar Group A/S (ticker 2IT.F). This type of content typically summarizes financial analyst research on the company's stock performance and outlook.",
@@ -549,20 +563,6 @@
         "financial"
       ],
       "pickup_count": 3,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2873,
-      "headline": "BioMar Group A/S (BIOMAC.XC) income statement - Yahoo Finance Australia",
-      "story_summary": "Yahoo Finance Australia published financial statement data for BioMar Group A/S, the aquaculture feed producer listed on the exchange under ticker BIOMAC.XC. The article is a standard financial reporting page providing income statement information to investors and analysts tracking the company's performance metrics and earnings data.",
-      "first_seen": "2026-11-18T15:54:57+00:00",
-      "last_seen": "2026-12-07T09:54:34+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "financial"
-      ],
-      "pickup_count": 32,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -134837,6 +134837,30 @@
         "financial"
       ],
       "summary": "The article aggregates analyst perspectives, price targets, and investment recommendations for BioMar Group A/S (ticker 2IT.F). This type of content typically summarizes financial analyst research on the company's stock performance and outlook."
+    },
+    {
+      "id": 855099,
+      "story_id": 2873,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ram5XcXNXc0ZLcVBHNkNoYm55OVAtMmxpcWxaX0xSVlF3Y2U3MzRDczF1UEJ1TWlHWXkxeVY0R3EzQTNudHdVZlFJNk5QcklwekVROC1jQVRWWUhhVVBISUdZSnZpbVE3OVE?oc=5",
+      "title": "BioMar Group A/S (2IT.F) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-11T22:41:30+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.9,
+      "prominence": "primary",
+      "angle": "Analyst insights and price targets for BioMar Group stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Yahoo Finance UK publishes analyst insights, price targets, and recommendations for BioMar Group A/S (ticker 2IT.F). The article aggregates financial analyst coverage of the aquaculture feed company."
     }
   ],
   "share_of_voice": {
@@ -138580,7 +138604,7 @@
       },
       {
         "week": "2026-W50",
-        "BioMar": 10,
+        "BioMar": 11,
         "Cargill": 0,
         "Skretting": 1
       }
@@ -138588,7 +138612,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2243
+        "count": 2244
       },
       {
         "company": "Cargill",
