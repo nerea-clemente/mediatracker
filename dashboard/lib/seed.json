@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T09:49:03+00:00",
+  "generated_at": "2026-12-14T23:08:34+00:00",
   "stats": {
-    "mention_count": 3917,
-    "story_count": 2782,
-    "analyzed_count": 2245,
-    "off_topic_mentions": 156,
-    "off_topic_stories": 93
+    "mention_count": 3928,
+    "story_count": 2789,
+    "analyzed_count": 2255,
+    "off_topic_mentions": 158,
+    "off_topic_stories": 94
   },
   "outlets": [
     ".: El Sol de Margarita :.",
@@ -219,6 +219,7 @@
     "Miljøstiftelsen Bellona",
     "Milling Middle East & Africa",
     "Moomoo",
+    "Morningstar",
     "MorungExpress",
     "Mundo Marítimo",
     "Mundoacuicola",
@@ -441,6 +442,34 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 2960,
+      "headline": "Schouw & Co. share buy-back programme, week 50 2026 - NTB Kommunikasjon",
+      "story_summary": "Schouw & Co announced details of its share buyback programme for week 50 of 2026. The article reports factual information about the repurchase activity during this period as part of the company's capital management strategy.",
+      "first_seen": "2026-12-14T12:30:00+00:00",
+      "last_seen": "2026-12-14T12:46:34+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 3,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2959,
+      "headline": "Aktieselskabet Schouw & Co. Holds 11.71% of Share Capital in Treasury - TradingView",
+      "story_summary": "Aktieselskabet Schouw & Co. reported that it holds 11.71% of its share capital in treasury stock. This is a routine corporate disclosure of equity position and capital structure.",
+      "first_seen": "2026-12-14T12:30:00+00:00",
+      "last_seen": "2026-12-14T12:30:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 2953,
       "headline": "Skretting Chile inicia proceso de recertificación bajo el estándar ASC Feed versión 1.2 - Revista AQUA",
@@ -694,6 +723,20 @@
       "company": "BioMar"
     },
     {
+      "id": 2958,
+      "headline": "Best- and Worst-Performing Danish Stocks - Morningstar",
+      "story_summary": "Morningstar publishes a list of Danish stocks ranked by performance, with Schouw mentioned as one entry among others. The article provides a broad market overview without detailed analysis of individual companies.",
+      "first_seen": "2026-12-03T08:00:00+00:00",
+      "last_seen": "2026-12-03T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": false,
+      "company": "BioMar"
+    },
+    {
       "id": 2891,
       "headline": "Estado de resultados de BioMar Group A/S (2IT.F) - Yahoo",
       "story_summary": "Yahoo Finance publishes BioMar Group A/S financial results. The article provides earnings or operational performance data for the aquaculture feed producer.",
@@ -727,6 +770,20 @@
       "story_summary": "Schouw & Co. announced details of its share buy-back programme for week 48 of 2026. The article reports on the company's capital allocation activity during this period without commentary or editorial framing.",
       "first_seen": "2026-11-30T13:03:27+00:00",
       "last_seen": "2026-11-30T13:03:27+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2957,
+      "headline": "Aktieselskabet Schouw (CPSE:SCHO) Extends Its Buy Back, Is It Fully Priced? - Yahoo Finance",
+      "story_summary": "Aktieselskabet Schouw & Co has extended its share buyback program. The article questions whether the company's valuation fully reflects current market conditions and fundamentals. The article primarily discusses financial/capital allocation matters but also covers Schouw's broader strategic positioning as a holding company owner of multiple business segments including BioMar.",
+      "first_seen": "2026-11-30T08:00:00+00:00",
+      "last_seen": "2026-11-30T08:00:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
@@ -904,6 +961,20 @@
       "company": "Skretting"
     },
     {
+      "id": 2956,
+      "headline": "Mowi (OSE:MOWI): Share purchase programme for employees in Mowi - Yahoo Finance",
+      "story_summary": "Mowi has announced a share purchase programme for its employees. The article does not substantively discuss BioMar or Schouw & Co beyond the keyword match triggering the alert system.",
+      "first_seen": "2026-11-25T08:00:00+00:00",
+      "last_seen": "2026-11-25T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2890,
       "headline": "BioMar supera una de sus metas climáticas y proyecta nuevos desafíos hacia 2030 - Salmonexpert",
       "story_summary": "BioMar has surpassed one of its established climate targets and is now outlining additional environmental objectives for 2030. The article frames the company's progress on sustainability commitments as part of its ongoing corporate strategy.",
@@ -947,15 +1018,15 @@
     },
     {
       "id": 2879,
-      "headline": "Aktieselskabet Schouw & Co. (5RF.F) Seasonal returns chart - Yahoo Finance UK",
-      "story_summary": "Yahoo Finance UK publishes a seasonal returns chart for Schouw & Co. (ticker: 5RF.F) listing on the Frankfurt exchange. The article is a data-driven financial tool with no narrative commentary or news angle beyond displaying historical price patterns by season or calendar period.",
-      "first_seen": "2026-11-22T04:43:01+00:00",
+      "headline": "Is Aktieselskabet Schouw (CPSE:SCHO) Reasonable After Its DKK 75 Million Buyback? - Yahoo Finance",
+      "story_summary": "Yahoo Finance analyzes the valuation of Aktieselskabet Schouw (SCHO) in the context of a DKK 75 million share buyback program. The article examines whether the company's stock represents a reasonable investment following this capital allocation decision.",
+      "first_seen": "2026-11-21T08:00:00+00:00",
       "last_seen": "2026-11-22T04:44:30+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
-        "none"
+        "financial"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -30832,6 +30903,20 @@
       "company": "BioMar"
     },
     {
+      "id": 2955,
+      "headline": "BioMar fined for SuperSmolt infringements - The Fish Site",
+      "story_summary": "BioMar faced a fine related to infringements involving its SuperSmolt product or trademark. The penalty indicates a legal or regulatory compliance issue affecting the company.",
+      "first_seen": "2020-02-26T08:00:00+00:00",
+      "last_seen": "2020-02-26T08:00:00+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "legal"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2185,
       "headline": "Noruega: Biomar tendrá que pagar US$ 2,4 millones en caso de patentes - Salmonexpert",
       "story_summary": "A Norwegian court or regulatory body has ordered BioMar to pay US$2.4 million in relation to a patent dispute. The case represents a financial liability and legal setback for the company in the Norwegian market.",
@@ -35414,15 +35499,15 @@
     },
     {
       "id": 2732,
-      "headline": "Aktieselskabet Schouw & Co. (SCHO.CO) stock price, news, quote and history - Yahoo Finance Singapore",
-      "story_summary": "This is a Yahoo Finance Singapore stock quote page for Aktieselskabet Schouw & Co., providing price, news, and historical data for the company. The content is a standard financial data aggregation service with no substantive reporting or analysis of the company's operations or performance.",
-      "first_seen": "2017-05-19T03:10:57+00:00",
+      "headline": "Schwab Short-Term US Treasury ETF (SCHO) stock price, news, quote and history - Yahoo Finance UK",
+      "story_summary": "This is a Yahoo Finance UK page for the Schwab Short-Term US Treasury ETF (ticker: SCHO). The article has no connection to BioMar Group, Schouw & Co, or aquaculture.",
+      "first_seen": "2017-05-18T23:27:14+00:00",
       "last_seen": "2017-05-20T08:18:39+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -37377,6 +37462,20 @@
       "id": 2028,
       "headline": "Cargill capitalises on growing demand for fish with £959m acquisition of salmon feed maker - The Telegraph",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbUlfTFhiQTN1NE5QM2JEOHMzcm9Vb0RlVXluY1ExbkFBZzBGSXdnS0RmX1RXMWFTaEpFRGxWa2ViSkpBTVZXc3NaWnlzblh5R0k0LUxJckp5QzNhR0lGUnE4eGp6dmI4Q0RHWEhud2NRUnlJejJJRGZEakxPMkJRYkNoa1JtT3dQVlhGb2dFcmtYUFM4dzJoVHhVYTAwQ1A4bkU5MURFREY0b1ZQLVBsQ0RrVVRsUnIxM1ZDdVU2NEt1TTdFakt6cWdxNWJnQXBTNzVGR2ZrazVFNl91NVB4Q0tURnlfVGp2UE9RZm5QQzZLVlE?oc=5\" target=\"_blank\">Cargill capitalises on growing demand for fish with £959m acquisition of salmon feed maker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Telegraph</font>",
+      "first_seen": "2015-08-17T07:00:00+00:00",
+      "last_seen": "2015-08-17T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Cargill"
+    },
+    {
+      "id": 2954,
+      "headline": "Cargill buys EWOS and enters salmon feed market - foodagribusiness.world",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDdCM0tFc2FQZ2pWX0N4R0wyX0lMb00yUFNUcTFYa05CcDd2S2pEQmlLRXRpYXdjUnl2ejR4SmJ3M2ZQWXpLOEJrb2Z4UzFGRkxwVjZ5Y2lpQVM2Q0FVLWpVRTg4ekotRlFEZXFyYmVEdTBjUElGOS1DTUNCZ0tkNU01SkY3RHZwN1drRnFGbDA?oc=5\" target=\"_blank\">Cargill buys EWOS and enters salmon feed market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">foodagribusiness.world</font>",
       "first_seen": "2015-08-17T07:00:00+00:00",
       "last_seen": "2015-08-17T07:00:00+00:00",
       "primary_sentiment": "neutral",
@@ -135114,6 +135213,278 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVRjWUJweXdkVTBPQjRUU2t0YUZ5bW5WNnJkMTk2UFB4ZVc3UXJ2bGtORHhKejJPeHNpaktGMFQ0XzduVFVNeVNPcUMzMlBPZVREcDB2TUVxVzJNVnlHSWd1TTB0clVVOXJkV1VBREFOSmYwU0pPN2c5ZEhwd2NNUXJnU0w5ZjltQTlqaTZ3SnNTYXdrSXZsLThEM3hoVVpVZ2VqWGFYTExLX1Vx?oc=5\" target=\"_blank\">Skretting Chile inicia proceso de recertificación bajo el estándar ASC Feed versión 1.2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista AQUA</font>"
+    },
+    {
+      "id": 862143,
+      "story_id": 2955,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90NG5kMko2S1ZrYXFicUFzRUpidW1WaWNSa2NoQ3NVclpYUU1xQUxpREtYakR2bWJ2VW9YbER1ckFfNUZTMVRnYzZWbWt3bVpLOHJhMHowOHB0elFoc2NGcHQxMFpmcl9OQnJEU0JiTmxzcjgzbzMwY3hWWWZNUQ?oc=5",
+      "title": "BioMar fined for SuperSmolt infringements - The Fish Site",
+      "source_name": "The Fish Site",
+      "language": "en",
+      "country": "GB",
+      "outlet_kind": "press",
+      "published_at": "2020-02-26T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "negative",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar fined for SuperSmolt trademark infringements",
+      "key_claims": [
+        "BioMar was fined for SuperSmolt infringements"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "legal"
+      ],
+      "summary": "BioMar faced a fine related to infringements involving its SuperSmolt product or trademark. The penalty indicates a legal or regulatory compliance issue affecting the company."
+    },
+    {
+      "id": 862458,
+      "story_id": 2959,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXzNlWDhobnZPcm1tdTdBVENfSjl1VmF4QW83WU5MOFFCMFZBUUQxMTk5aTNacXVSczB2VGFZUHVYNkFqZlVqbV9WaEZYR1RGenlSX3hZRS1GMS1nWnBRNW42amVCSUhtVklEc0xfNlh5UmJXYVNVRGNZT0Jnb191YXlBeGQ4b0xTN2hmaHVyU0hPZndkcElHa3N3M0RUdHZPSmdzMmFTWThCOE5tcDNpc0d2dkVhSHNfMUhlZVprNzl2VThHa2c?oc=5",
+      "title": "Aktieselskabet Schouw & Co. Holds 11.71% of Share Capital in Treasury - TradingView",
+      "source_name": "TradingView",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-14T12:30:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Schouw & Co treasury stock holding announcement",
+      "key_claims": [
+        "Aktieselskabet Schouw & Co. holds 11.71% of share capital in treasury"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Aktieselskabet Schouw & Co. reported that it holds 11.71% of its share capital in treasury stock. This is a routine corporate disclosure of equity position and capital structure."
+    },
+    {
+      "id": 862460,
+      "story_id": 2960,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQTdZcFFBQm1fWDBJRnZ3czZEQW1XZEs4Nkc4cTcwWmNnNDM0RGpPdlJjc1VIWlV1VURiVmlVcWVJZDlZSmFoUjZfTHAycE1MWW9PdndjMVNqckxJOTdRS3lLaDJKZFhtUmQ2VmxRd2ZDY01mOTRhOGxPVUczcVhlSTk0b3hyM3VQYlQtU1JCQ185V1B6ZWJJeDFBMmFwOHlKZjlUellYR1B0eWRlSTlDUVFzTF91RWtfMFEwVHBR0gHDAUFVX3lxTFBDZm9WakdjN0U5WnN5YXJhTFN5QlhNT055QURTZGxqQU96WVBFNURjOXRGVDl0OVlZeTMxdDg2RmNyeE1nOXdtQ1plVFBpVGVhNnZidGV0dlR0UGNlNGVqbDZoUHdRWWtKdHpJYzBMS081VFdpaXlwZWJqV1N3alFtUHppTkVITXhtamp0c09qZlRTOGpYYjU5M1BMa3RveHFqRmpLQ3VzamVRRmR0Tno1VENIeG51cUt0SzJoaTFOaHVPYw?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 50 2026 - The Manila Times",
+      "source_name": "The Manila Times",
+      "language": "en",
+      "country": "PH",
+      "outlet_kind": "press",
+      "published_at": "2026-12-14T12:46:34+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. executes share buy-back programme in week 50 2026",
+      "key_claims": [
+        "Schouw & Co. conducted a share buy-back programme during week 50 of 2026"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co. announced or executed a share buy-back programme during week 50 of 2026. Share buy-backs are routine corporate financial actions intended to return capital to shareholders and support share price."
+    },
+    {
+      "id": 862461,
+      "story_id": 2960,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMXdSVXBORXZWVHFiLWdyOVRMRDBldmI2cUJRM0Y5VEpnOW85azFsWjJ0Z2VMdzl5aWhHRUhkRE1EbGYxTGRYWjF4TGd2cHAzUFh3dGF0TjhnRVI3c1o1SEJSeU9PUEpvbVR3b0RVRjRnbkRUMVN5a1BpNFpTR09yWHpTeG9kMnB3OUFtc0g2WEppNnUyUF9nd3dXUFZyY3FNdldBcVQtMXlJWHdNNk12VU5rOURlWmhLLWxGV1EweW1LSS1ZTm1mR2xDVQ?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 50 2026 - NTB Kommunikasjon",
+      "source_name": "NTB Kommunikasjon",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "release",
+      "published_at": "2026-12-14T12:30:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co share buyback programme update week 50 2026",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Schouw & Co announced details of its share buyback programme for week 50 of 2026. The article reports factual information about the repurchase activity during this period as part of the company's capital management strategy."
+    },
+    {
+      "id": 862478,
+      "story_id": 2957,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDU4ZXdvNmN5Z1F6RkFxZmtPRGpnOXd0NHVBczA0V3VEdXppbThNSGZxczFmME5TaFIwdTA4dUVYZG9uOXMxR0hKNHp3M0s1dmFGbHlyLWVlanJPWEg4N1RadEtVeTk4NUVCVVRnUTJhXzhFLWloNTl5cjNSTFRjZEc5ZmlSUzRvUHIwZElkMzFxVUJtLXV2VXpXSld5T0JPU19vTDUzUQ?oc=5",
+      "title": "Aktieselskabet Schouw (CPSE:SCHO) Extends Its Buy Back, Is It Fully Priced? - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "secondary",
+      "angle": "Schouw extends share buyback program; valuation assessment",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Aktieselskabet Schouw & Co has extended its share buyback program. The article questions whether the company's valuation fully reflects current market conditions and fundamentals. The article primarily discusses financial/capital allocation matters but also covers Schouw's broader strategic positioning as a holding company owner of multiple business segments including BioMar."
+    },
+    {
+      "id": 862479,
+      "story_id": 2879,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWm9Ua0pXTjE3YUMycjY0cmVPaHM2ZEQydDI0TVF2dDh1TTVXbHpnLVA4SEJsVkdJMWJFTWtHNFFUVHdMbURxSWU5VmNiV2ZBclFhaURZWmNRQmdwUXl6R0JDcUtURkhJNkxrNkJxUjNpSnFTb0ZjbGxkV3BiZWpqRHlyVHpiemhBSWVsWTh6d3pmQlQ5S0h4S3hyaHhaNEMyY2NEcGw4cVdrbm8?oc=5",
+      "title": "Is Aktieselskabet Schouw (CPSE:SCHO) Reasonable After Its DKK 75 Million Buyback? - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Stock valuation assessment following share buyback announcement",
+      "key_claims": [
+        "Schouw & Co announced a DKK 75 million share buyback"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Yahoo Finance analyzes the valuation of Aktieselskabet Schouw (SCHO) in the context of a DKK 75 million share buyback program. The article examines whether the company's stock represents a reasonable investment following this capital allocation decision."
+    },
+    {
+      "id": 862484,
+      "story_id": 2960,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZndYQVAyMW1yMkZWYldnNnROQzA3SVBXdUM0ZW8tZlQyRHdCbHBkZ2FQa2trbGtwU1NNektKd3FfNGdPUlhjbWZXcHNmZXh1Mi1aTllXdzNnaTZOM3BmLUh1Z25JUW9GdWJKN3dxQVlHMjFSRE8zbmw3cXkyWGI3cmVSVUFBRUQ2aHM5MXViVERCUHEtX0VieFZIcC1FNWZmbHc?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 50 2026 - www.marketscreener.com",
+      "source_name": "www.marketscreener.com",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2026-12-14T12:30:04+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. executes share repurchase programme in week 50 2026.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Schouw & Co. conducted a share buy-back programme during week 50 of 2026. This is a routine corporate financial action by the parent company of BioMar Group and other industrial subsidiaries in its portfolio."
+    },
+    {
+      "id": 862485,
+      "story_id": 2958,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc1VkWVF2Zkh2X2pUQzlxMWhHbHpHcmpHRzFRaFpfbTlOLTI3Rk9tM0VyaFVJM3BUQThjYXZaZ3hsdlFBamx5ODhaaWl6R0tyRk1nSjEzRFFFVlp5TzA0N3VfRWY5d0YxNVhTajFmcS1yZDkwdnFKblB4VEJGSmg5dTcwOTZ2dw?oc=5",
+      "title": "Best- and Worst-Performing Danish Stocks - Morningstar",
+      "source_name": "Morningstar",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "passing",
+      "angle": "Roundup of best- and worst-performing Danish equities",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Morningstar publishes a list of Danish stocks ranked by performance, with Schouw mentioned as one entry among others. The article provides a broad market overview without detailed analysis of individual companies."
+    },
+    {
+      "id": 862487,
+      "story_id": 2956,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUE41aTRuX0I3T01TQVFKN2xiV25wUUJ4Y2JWYXNmVE9tdUJCdkVXdFdrSjdPYV94MVBWLWFMMGJLM0dHQVpsUnl6Qm52anpiVE1qLWdlNG1sMTdIOS1oSDZrZER4V2otcUthV0NVbHB5T2dfWjdqeUNLS0N0N2JLZ1lFZm1OaS1LNWpWS0ZRUUp6VDVhR3E0Uw?oc=5",
+      "title": "Mowi (OSE:MOWI): Share purchase programme for employees in Mowi - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Mowi announces employee share purchase programme",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Mowi has announced a share purchase programme for its employees. The article does not substantively discuss BioMar or Schouw & Co beyond the keyword match triggering the alert system."
+    },
+    {
+      "id": 862494,
+      "story_id": 2732,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RbjFhVHZuS2NrSFhHNnNnZGEtd0xBb3hTV2UwWm9GSEVoaHF6TkRsUUJHZVM5ZWlzdXBXOEZHOUctTFR2TWpRRVpIWHZfQjhSaXc?oc=5",
+      "title": "Schwab Short-Term US Treasury ETF (SCHO) stock price, news, quote and history - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2017-05-18T23:27:14+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 1.0,
+      "prominence": "passing",
+      "angle": "Financial ETF product listing page",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance UK page for the Schwab Short-Term US Treasury ETF (ticker: SCHO). The article has no connection to BioMar Group, Schouw & Co, or aquaculture."
+    },
+    {
+      "id": 862981,
+      "story_id": 2954,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDdCM0tFc2FQZ2pWX0N4R0wyX0lMb00yUFNUcTFYa05CcDd2S2pEQmlLRXRpYXdjUnl2ejR4SmJ3M2ZQWXpLOEJrb2Z4UzFGRkxwVjZ5Y2lpQVM2Q0FVLWpVRTg4ekotRlFEZXFyYmVEdTBjUElGOS1DTUNCZ0tkNU01SkY3RHZwN1drRnFGbDA?oc=5",
+      "title": "Cargill buys EWOS and enters salmon feed market - foodagribusiness.world",
+      "source_name": "foodagribusiness.world",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2015-08-17T07:00:00+00:00",
+      "matched_keyword": "Cargill Aqua",
+      "company": "Cargill",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDdCM0tFc2FQZ2pWX0N4R0wyX0lMb00yUFNUcTFYa05CcDd2S2pEQmlLRXRpYXdjUnl2ejR4SmJ3M2ZQWXpLOEJrb2Z4UzFGRkxwVjZ5Y2lpQVM2Q0FVLWpVRTg4ekotRlFEZXFyYmVEdTBjUElGOS1DTUNCZ0tkNU01SkY3RHZwN1drRnFGbDA?oc=5\" target=\"_blank\">Cargill buys EWOS and enters salmon feed market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">foodagribusiness.world</font>"
     }
   ],
   "share_of_voice": {
@@ -135768,7 +136139,7 @@
       {
         "week": "2015-W34",
         "BioMar": 1,
-        "Cargill": 22,
+        "Cargill": 23,
         "Skretting": 0
       },
       {
@@ -136163,7 +136534,7 @@
       },
       {
         "week": "2017-W20",
-        "BioMar": 3,
+        "BioMar": 4,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -136853,7 +137224,7 @@
       },
       {
         "week": "2020-W09",
-        "BioMar": 3,
+        "BioMar": 4,
         "Cargill": 0,
         "Skretting": 0
       },
@@ -138839,19 +139210,19 @@
       },
       {
         "week": "2026-W47",
-        "BioMar": 15,
+        "BioMar": 16,
         "Cargill": 0,
         "Skretting": 4
       },
       {
         "week": "2026-W48",
-        "BioMar": 60,
+        "BioMar": 61,
         "Cargill": 1,
         "Skretting": 5
       },
       {
         "week": "2026-W49",
-        "BioMar": 32,
+        "BioMar": 34,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -138863,7 +139234,7 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 0,
+        "BioMar": 4,
         "Cargill": 0,
         "Skretting": 2
       }
@@ -138871,11 +139242,11 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2245
+        "count": 2255
       },
       {
         "company": "Cargill",
-        "count": 323
+        "count": 324
       },
       {
         "company": "Skretting",
