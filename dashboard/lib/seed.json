@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T20:12:16+00:00",
+  "generated_at": "2026-12-14T01:10:38+00:00",
   "stats": {
-    "mention_count": 3911,
-    "story_count": 2777,
-    "analyzed_count": 2244,
+    "mention_count": 3913,
+    "story_count": 2778,
+    "analyzed_count": 2245,
     "off_topic_mentions": 156,
     "off_topic_stories": 93
   },
@@ -20782,7 +20782,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -26430,6 +26430,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 2949,
+      "headline": "Nobel Prize-winning economist joins Skretting's AquaVision conference - Aquafeed.com",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNYU92bDV2Vl9ldW1ZNnFnOVRGVWpuczB1c0FFT280UUdMNi1NYjU3X0lmdzNiXzU2V0xpNGx3OHF3blM4dnhIM0FjTWI3WU0xeF9FajlwejdMeU5GR2RLZHN6ZTMzWFhibHpKYmZBd1Q4S0ZGZHJOSE1UZmtsNEVGMmkza3BfcjZSRkZpRjRIOUctTEh6V2tPSW8tYTNkZFhIMEtuZUpCdFhBVnFUZV9fbXd2aGs?oc=5\" target=\"_blank\">Nobel Prize-winning economist joins Skretting's AquaVision conference</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aquafeed.com</font>",
+      "first_seen": "2022-04-12T07:00:00+00:00",
+      "last_seen": "2022-04-12T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
     },
     {
       "id": 66,
@@ -134900,6 +134914,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YcHlVZ25wMU9sZHlvR2Zac3lMRTBmb00xOEM0RUtRcTV5Vy1oM2ZuQ19EemhLTk5DSU1pdlppZmJWVDktN2xOS1N4MnV6LXc?oc=5\" target=\"_blank\">Skretting, Vertom, and Strand Shipping Partner on Diesel-Electric Fleet to Decarbonize Aquaculture Logistics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">imarinenews.com</font>"
+    },
+    {
+      "id": 859317,
+      "story_id": 112,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fcWQ0RS1QeTBKYmk3ck1LWmhOMllCRGY0c2ZIM2xhMjZvaWZtTTBhbGZEYkotc2RfZVQ5NXVuSlAzMS1uN00zeWE3X2cxZmdPNnlZM1ZVb3duQ1FHMnYxTTFmV05GTERmd0pF?oc=5",
+      "title": "BioMar tar i bruk utradisjonelle metoder for å få nok fagarbeidere - MatvareWatch",
+      "source_name": "MatvareWatch",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2024-04-19T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.75,
+      "prominence": "primary",
+      "angle": "BioMar adopts unconventional recruitment methods to address skilled labor shortage.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar is implementing non-traditional methods to attract and recruit skilled workers to address labor shortages. The article discusses the company's approach to workforce challenges in the aquaculture feed sector and broader hiring strategies adapted to current labor market conditions in Scandinavia and beyond."
+    },
+    {
+      "id": 859727,
+      "story_id": 2949,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYU92bDV2Vl9ldW1ZNnFnOVRGVWpuczB1c0FFT280UUdMNi1NYjU3X0lmdzNiXzU2V0xpNGx3OHF3blM4dnhIM0FjTWI3WU0xeF9FajlwejdMeU5GR2RLZHN6ZTMzWFhibHpKYmZBd1Q4S0ZGZHJOSE1UZmtsNEVGMmkza3BfcjZSRkZpRjRIOUctTEh6V2tPSW8tYTNkZFhIMEtuZUpCdFhBVnFUZV9fbXd2aGs?oc=5",
+      "title": "Nobel Prize-winning economist joins Skretting's AquaVision conference - Aquafeed.com",
+      "source_name": "Aquafeed.com",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2022-04-12T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNYU92bDV2Vl9ldW1ZNnFnOVRGVWpuczB1c0FFT280UUdMNi1NYjU3X0lmdzNiXzU2V0xpNGx3OHF3blM4dnhIM0FjTWI3WU0xeF9FajlwejdMeU5GR2RLZHN6ZTMzWFhibHpKYmZBd1Q4S0ZGZHJOSE1UZmtsNEVGMmkza3BfcjZSRkZpRjRIOUctTEh6V2tPSW8tYTNkZFhIMEtuZUpCdFhBVnFUZV9fbXd2aGs?oc=5\" target=\"_blank\">Nobel Prize-winning economist joins Skretting's AquaVision conference</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aquafeed.com</font>"
     }
   ],
   "share_of_voice": {
@@ -137229,7 +137291,7 @@
         "week": "2022-W15",
         "BioMar": 2,
         "Cargill": 1,
-        "Skretting": 0
+        "Skretting": 1
       },
       {
         "week": "2022-W16",
@@ -137821,7 +137883,7 @@
       },
       {
         "week": "2024-W16",
-        "BioMar": 4,
+        "BioMar": 5,
         "Cargill": 0,
         "Skretting": 6
       },
@@ -138651,7 +138713,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2244
+        "count": 2245
       },
       {
         "company": "Cargill",
@@ -138659,7 +138721,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1344
+        "count": 1345
       }
     ]
   }
