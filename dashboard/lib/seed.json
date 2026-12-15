@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T23:08:34+00:00",
+  "generated_at": "2026-12-15T06:51:36+00:00",
   "stats": {
-    "mention_count": 3928,
-    "story_count": 2789,
-    "analyzed_count": 2255,
-    "off_topic_mentions": 158,
-    "off_topic_stories": 94
+    "mention_count": 3930,
+    "story_count": 2790,
+    "analyzed_count": 2257,
+    "off_topic_mentions": 159,
+    "off_topic_stories": 95
   },
   "outlets": [
     ".: El Sol de Margarita :.",
@@ -459,14 +459,14 @@
     {
       "id": 2959,
       "headline": "Aktieselskabet Schouw & Co. Holds 11.71% of Share Capital in Treasury - TradingView",
-      "story_summary": "Aktieselskabet Schouw & Co. reported that it holds 11.71% of its share capital in treasury stock. This is a routine corporate disclosure of equity position and capital structure.",
+      "story_summary": "Aktieselskabet Schouw & Co. disclosed that it holds 11.71% of its share capital in treasury, as reported via TradingView. This is a routine corporate disclosure of share buyback or treasury stock activity by the Danish industrial conglomerate and parent of BioMar Group A/S.",
       "first_seen": "2026-12-14T12:30:00+00:00",
       "last_seen": "2026-12-14T12:30:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -35398,6 +35398,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Cargill"
+    },
+    {
+      "id": 2961,
+      "headline": "Schwab Intermediate-Term U.S. Treasury ETF (SCHR) stock price, news, quote and history - Yahoo Finance Australia",
+      "story_summary": "This article is a Yahoo Finance product page for the Schwab Intermediate-Term U.S. Treasury ETF (ticker: SCHR). The keyword match to 'Schouw' is coincidental; the article has no connection to Schouw & Co or BioMar Group, the aquaculture feed producer.",
+      "first_seen": "2017-06-13T08:08:03+00:00",
+      "last_seen": "2017-06-13T08:08:03+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": false,
+      "company": "BioMar"
     },
     {
       "id": 16,
@@ -135485,6 +135499,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDdCM0tFc2FQZ2pWX0N4R0wyX0lMb00yUFNUcTFYa05CcDd2S2pEQmlLRXRpYXdjUnl2ejR4SmJ3M2ZQWXpLOEJrb2Z4UzFGRkxwVjZ5Y2lpQVM2Q0FVLWpVRTg4ekotRlFEZXFyYmVEdTBjUElGOS1DTUNCZ0tkNU01SkY3RHZwN1drRnFGbDA?oc=5\" target=\"_blank\">Cargill buys EWOS and enters salmon feed market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">foodagribusiness.world</font>"
+    },
+    {
+      "id": 863524,
+      "story_id": 2961,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uZ0s2OHBTVUczSFBUc3lpSGxZeVVJSHIzOTBNX3RDQ0JVY1F5LUdrMFZ0Wng1VXUwZzVaTDNXLTdpSDB4XzBQYzZyb1l5M1Riamc?oc=5",
+      "title": "Schwab Intermediate-Term U.S. Treasury ETF (SCHR) stock price, news, quote and history - Yahoo Finance Australia",
+      "source_name": "Yahoo Finance Australia",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2017-06-13T08:08:03+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 1.0,
+      "prominence": "passing",
+      "angle": "Financial ETF product page, keyword match unrelated to BioMar",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This article is a Yahoo Finance product page for the Schwab Intermediate-Term U.S. Treasury ETF (ticker: SCHR). The keyword match to 'Schouw' is coincidental; the article has no connection to Schouw & Co or BioMar Group, the aquaculture feed producer."
+    },
+    {
+      "id": 863546,
+      "story_id": 2959,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWF2aFdtcXlnM3ZRZ0U0dTRyLTBLaF9tMVkwTFFUT2l6bm9KVmY4X0lLVmhIcnE0U3ozTTBaMmRmVXlfdHhfX0Fzd1phSGxOWERDYTNDN2drMUsyUG9FTEZOVFJSUl9NbG03TGUtQzY0dzNZb2hkVmtqcDMtSEltWWZpaElfZ2xYcUgzUGpwR2RRYi1CS2xTQTZ0cmN5S2I3cG1fdnJ6cndKS1Z2OGItTlg1LUwxS1JPcEhraXpfMGd0MS1G?oc=5",
+      "title": "Aktieselskabet Schouw & Co. Holds 11.71% of Share Capital in Treasury - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-14T12:30:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "secondary",
+      "angle": "Schouw reports treasury share holdings as percentage of capital",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Aktieselskabet Schouw & Co. disclosed that it holds 11.71% of its share capital in treasury, as reported via TradingView. This is a routine corporate disclosure of share buyback or treasury stock activity by the Danish industrial conglomerate and parent of BioMar Group A/S."
     }
   ],
   "share_of_voice": {
@@ -136552,7 +136614,7 @@
       },
       {
         "week": "2017-W24",
-        "BioMar": 1,
+        "BioMar": 2,
         "Cargill": 1,
         "Skretting": 0
       },
@@ -139234,7 +139296,7 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 4,
+        "BioMar": 5,
         "Cargill": 0,
         "Skretting": 2
       }
@@ -139242,7 +139304,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2255
+        "count": 2257
       },
       {
         "company": "Cargill",
