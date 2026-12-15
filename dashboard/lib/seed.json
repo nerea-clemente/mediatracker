@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T06:51:36+00:00",
+  "generated_at": "2026-12-15T12:29:59+00:00",
   "stats": {
-    "mention_count": 3930,
-    "story_count": 2790,
-    "analyzed_count": 2257,
+    "mention_count": 3933,
+    "story_count": 2792,
+    "analyzed_count": 2260,
     "off_topic_mentions": 159,
     "off_topic_stories": 95
   },
@@ -452,7 +452,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -3582,6 +3582,20 @@
         "none"
       ],
       "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2963,
+      "headline": "Borea-forvalter: Sterk balanse er blitt viktigere - Finansavisen",
+      "story_summary": "A Borea fund manager comments on the increased importance of strong balance sheets in the current market environment. The article does not indicate that BioMar or Schouw & Co is the primary subject of discussion.",
+      "first_seen": "2026-09-09T07:00:00+00:00",
+      "last_seen": "2026-09-09T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -17325,6 +17339,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 2962,
+      "headline": "BioMar Posts 12% rise in Sales for First Quarter of the Year - misPeces",
+      "story_summary": "BioMar Group reported a 12% rise in sales for the first quarter of the year. The article highlights positive financial performance for the aquaculture feed producer.",
+      "first_seen": "2025-05-06T07:00:00+00:00",
+      "last_seen": "2025-05-06T07:00:00+00:00",
+      "primary_sentiment": "positive",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 169,
@@ -135547,6 +135575,80 @@
         "none"
       ],
       "summary": "Aktieselskabet Schouw & Co. disclosed that it holds 11.71% of its share capital in treasury, as reported via TradingView. This is a routine corporate disclosure of share buyback or treasury stock activity by the Danish industrial conglomerate and parent of BioMar Group A/S."
+    },
+    {
+      "id": 864243,
+      "story_id": 2963,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGhMSDNFNTF4WnVoZmV4WGtSQWtUcnFyRU80amJWbUZOb2ZiWndWZGZoUmNpbjZ3U0xpd3l2LXRGS091Q1hDREc3bmR2Y1pCSUdyMVgtSzhuMUhwMV9BcUVudXJwVWYxRUdsM3pRQTRLVnRyS0t5OU5teWRZT29NU1dvc1RTUGJxbWk1blM3bjJGWjZlRlBjT1BuTWplTndNeHBZeA?oc=5",
+      "title": "Borea-forvalter: Sterk balanse er blitt viktigere - Finansavisen",
+      "source_name": "Finansavisen",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-09-09T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.6,
+      "prominence": "passing",
+      "angle": "Fund manager discusses balance sheet strength in market conditions",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "A Borea fund manager comments on the increased importance of strong balance sheets in the current market environment. The article does not indicate that BioMar or Schouw & Co is the primary subject of discussion."
+    },
+    {
+      "id": 864544,
+      "story_id": 2960,
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQYUhlcjU4RnRiUGxaTWVnLUFHRkduRXh0RnVyUGdGRXJReHN5TjZ5THBkYU1iY2NRSnhfWXdzV0V4Z1p3WVRWNnNlemxfQmFJRk1TWkZ4YjY4VkNBQ2RvNmxTX0NyMkZINm4tSVY2ZGxGRU9wOWpfTmVPZEtOSEpPbVhXVHNaMnU3T3Q4NXdqdTZCaFBoYTFpU2p5MzNHVllfUDNvbkN1dHd4ZlVscnRCeEZDeDhFRFkxWVY5eXBTaTU1THY2cl9Uc29WeDdVNWg2YVhaTGlIczBYME5LZ2ZHVVNiSGFVYkhJT21MNnFXUDN5YlpPc0lwdzA4TE0zMzFWRzc1Vm1QckNrRTh6c3NDLWVLdVM1emhkQVNXODlqeGo2dw?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 50 2026 - www.marketscreener.com",
+      "source_name": "www.marketscreener.com",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2026-12-14T12:30:04+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Routine share buyback programme update for week 50 2026",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Schouw & Co. announced details of its share buyback programme for week 50 of 2026. The article is a standard corporate disclosure of share repurchase activity during the specified period."
+    },
+    {
+      "id": 864550,
+      "story_id": 2962,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVFhT0J3UWY5WWwyU3ZPNk5FLXlPWV9TdXZ6WkVyZExOVWx4Ri1wY2t0UGRpWFFuZ1Z3SE50VW1OUVNXVllhUjVrV2xSQjhzNGc4LTQ2c0R3SlVHYWtzUUhVYktRWmV1VGNnYkNESl9BcUFOSjQxb1d1dGVNcFF6OXJQNDk3SGF1VmdDaEl1UURiWFZxRkhTcw?oc=5",
+      "title": "BioMar Posts 12% rise in Sales for First Quarter of the Year - misPeces",
+      "source_name": "misPeces",
+      "language": "es",
+      "country": "ES",
+      "outlet_kind": "press",
+      "published_at": "2025-05-06T07:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar reports strong first-quarter sales growth",
+      "key_claims": [
+        "BioMar achieved a 12% sales increase in Q1"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "BioMar Group reported a 12% rise in sales for the first quarter of the year. The article highlights positive financial performance for the aquaculture feed producer."
     }
   ],
   "share_of_voice": {
@@ -138792,7 +138894,7 @@
       },
       {
         "week": "2025-W19",
-        "BioMar": 4,
+        "BioMar": 5,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -139212,7 +139314,7 @@
       },
       {
         "week": "2026-W37",
-        "BioMar": 18,
+        "BioMar": 19,
         "Cargill": 0,
         "Skretting": 7
       },
@@ -139296,7 +139398,7 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 5,
+        "BioMar": 6,
         "Cargill": 0,
         "Skretting": 2
       }
@@ -139304,7 +139406,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2257
+        "count": 2260
       },
       {
         "company": "Cargill",
