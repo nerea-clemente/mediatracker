@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T16:13:55+00:00",
+  "generated_at": "2026-12-16T19:32:35+00:00",
   "stats": {
-    "mention_count": 3954,
+    "mention_count": 3957,
     "story_count": 2805,
-    "analyzed_count": 2274,
-    "off_topic_mentions": 165,
+    "analyzed_count": 2276,
+    "off_topic_mentions": 166,
     "off_topic_stories": 97
   },
   "outlets": [
@@ -458,6 +458,20 @@
       "company": "Skretting"
     },
     {
+      "id": 2967,
+      "headline": "BIO Mar 2027 500.000 call (BIO270319C00500000) stock price, news, quote and history - Yahoo Finance UK",
+      "story_summary": "This article is a Yahoo Finance page listing stock option contract data and pricing information. The content is a technical financial data feed rather than news coverage of any company's operations or business activities.",
+      "first_seen": "2026-12-15T23:41:16+00:00",
+      "last_seen": "2026-12-16T11:06:46+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 6,
+      "is_about_target_brand": false,
+      "company": "BioMar"
+    },
+    {
       "id": 2975,
       "headline": "Multi X partners with Skretting, Veramaris to adopt algal oil in salmon feed - Undercurrent News",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzdDYlZZSm9DTWl3dnY1dlNvdUFaMUM3d3JvMjctSmthMkVIa01jdFN2bENvaUVMa3FfalRFdFBJYkVFSmlsOFRTUk9wMjBzeXZHenJDWmdpNkhCXzM0MVQ0elRlMFA5cy1CUlg0bGF6T3lKVFNoVDBSdFNrZGprdURzZWdCUldYVEJrcjM3OGR4SURnbk1sT1YtYjZ2N3owZGR6ZEVwQlhMMHducVZPMkxJVTJHTG5FLUs3Ng?oc=5\" target=\"_blank\">Multi X partners with Skretting, Veramaris to adopt algal oil in salmon feed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Undercurrent News</font>",
@@ -497,20 +511,6 @@
       ],
       "pickup_count": 1,
       "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2967,
-      "headline": "BIO Mar 2027 500.000 call (BIO270319C00500000) stock price, news, quote and history - Yahoo Finance UK",
-      "story_summary": "This article is a Yahoo Finance page listing stock option contract data and pricing information. The content is a technical financial data feed rather than news coverage of any company's operations or business activities.",
-      "first_seen": "2026-12-15T23:41:16+00:00",
-      "last_seen": "2026-12-16T08:46:11+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 5,
-      "is_about_target_brand": false,
       "company": "BioMar"
     },
     {
@@ -5279,16 +5279,16 @@
     },
     {
       "id": 2138,
-      "headline": "BioMar Updates Earnings Guidance for the Full Year 2026 - marketscreener.com",
-      "story_summary": "BioMar has updated its earnings guidance for the full year 2026. The announcement indicates a material revision to the company's financial outlook for the current fiscal year.",
-      "first_seen": "2026-08-12T11:33:00+00:00",
+      "headline": "BioMar Group raises full-year guidance for 2026 - Finansavisen",
+      "story_summary": "BioMar Group announced an upward revision to its full-year 2026 guidance, signalling improved financial performance expectations. The move reflects positive operational or market developments for the aquaculture feed producer.",
+      "first_seen": "2026-08-12T07:00:00+00:00",
       "last_seen": "2026-08-12T12:03:12+00:00",
       "primary_sentiment": "positive",
       "risk_flags": [
         "exec_statement",
         "financial"
       ],
-      "pickup_count": 4,
+      "pickup_count": 5,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -14405,7 +14405,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -136345,6 +136345,80 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWDloclYzQVpvZmdMMDQwTkx5RUh0QWJfb2w0SlNmQ0hKbEZPY0d4eS1NRVQ0ZldTSzVjZlBDUXF1dWJBM05wckh3aGxXdzlIZ0pyX29feFNBOTBrUGx1YjVNRkRvTlRUMURuSTI4bHk1SVpLRGtOdS1ObDZaSFBGaWk5NjRMaW5JbFJ0b0p5MWl0UFY4NWpFZWVvcWJOeHcza0FrZDlQeHFGR29rbFBFSldweWlVcUpxdDBMam1UVTNBZm9TY21IWUt3SHF3S0JZTzQ1cEdyTkZFa3dBWF9KX1ZfUlFHX1ZZd3JndkkwNnLSAYQCQVVfeXFMTnAzZzR6X1E0czlxWFRpVU02ZGNUQ1ZCOGkxOU1kSTdxWlR0Q2l2dlU5Y0lPY01pMWtWNkNxMEFqLWdUTEtpbDhFTGFNNmx4RW9JU3lHdnVDdzZwemFzMUxoX1RfLU5ycFZ2TjY4WVd2TUxoYzVNR21XMDVPdnFKeDdOdUpqVndiVmFfODdRVnV2NzRleUs5SFpqcUlHR2RxZEl1LWpvcTVJdzNMQU9OUVRnTkNKblNJZ2ctUVNmcmJzT0tDZm9SZHo5OTZTcU1Qa3A1eVBLdHEyeWtuYm5DX0t1T2VKenRBdmg0dmtoamMxREwwV2RWQXFlTC1GdGFzVEdzdms?oc=5\" target=\"_blank\">Del alimento líquido al control del estrés del camarón, las innovaciones que marcan la pauta en la Aquaexpo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Universo</font>"
+    },
+    {
+      "id": 871318,
+      "story_id": 2967,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGVktiQlJva3FyMkdJTFFTTmY4ZXJfM3A4eEhIaDJoOEoyTWdtSm5MQmJqUmxxVWVFcmZkZm5iVDdmMXloNUZVZjRGdVBmVDY0OFN2TzN5ZGlHNGprWEFwNVJTYTR6WUt0UVJuaA?oc=5",
+      "title": "BIO Mar 2027 500.000 call (BIO270319C00500000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-16T11:06:46+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 1.0,
+      "prominence": "passing",
+      "angle": "Financial derivative pricing data for ticker BIO options contract",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance page displaying an interactive stock chart for a BIO March 2027 call option with a $500 strike price. The content is purely technical market data with no narrative or editorial commentary about any company."
+    },
+    {
+      "id": 871397,
+      "story_id": 2138,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQnpYOHhMcFVGNWdsVWNFZFpIV01uMUJaU3ppSG41U1B6QXlJYkgzRklSTzViT2hhaXVzSkd1Sll6X2dtS3F2UHhxU2xZT3ptYWNaal9ub09jOGdVRXU2aHV5T3VJV1FaZ21HeklJMHZQN0huZ1NtaTdOQUdIOE5RZXJMbTZoY0dGdlRKM1BLcDBYMUpKelR2RzdlYUFhRWlMTVJzVnYzY1JDS1lDbnc3djZsVjlsOFF2MXBPenBPeTkxeExPU3VZQ3BlLXZuRk5tWmtn?oc=5",
+      "title": "BioMar Group raises full-year guidance for 2026 - Finansavisen",
+      "source_name": "Finansavisen",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar Group raises full-year financial guidance for 2026",
+      "key_claims": [
+        "BioMar Group raised its full-year guidance for 2026"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "BioMar Group announced an upward revision to its full-year 2026 guidance, signalling improved financial performance expectations. The move reflects positive operational or market developments for the aquaculture feed producer."
+    },
+    {
+      "id": 871861,
+      "story_id": 730,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZFhqZzl6VUF6T216dmdJY25pU09jby1QUjNyOE14TktBMGltQmtya25KMmxGWUV3MUJHUzcxNHpfeUxQUGo3bjJOYjMxSHQxb3hJMWtDYTVjVlk0RjhGcVVsNF9Zdmw2UzNqSG1SR21neHI2TWIxeTFQUmF5d3c?oc=5",
+      "title": "Margaret Rose Skretting Obituary | Pattison Funeral Home | Medicine Hat, AB - Tribute Archive",
+      "source_name": "Tribute Archive",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2025-10-16T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZFhqZzl6VUF6T216dmdJY25pU09jby1QUjNyOE14TktBMGltQmtya25KMmxGWUV3MUJHUzcxNHpfeUxQUGo3bjJOYjMxSHQxb3hJMWtDYTVjVlk0RjhGcVVsNF9Zdmw2UzNqSG1SR21neHI2TWIxeTFQUmF5d3c?oc=5\" target=\"_blank\">Margaret Rose Skretting Obituary | Pattison Funeral Home | Medicine Hat, AB</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tribute Archive</font>"
     }
   ],
   "share_of_voice": {
@@ -139730,7 +139804,7 @@
         "week": "2025-W42",
         "BioMar": 5,
         "Cargill": 0,
-        "Skretting": 5
+        "Skretting": 6
       },
       {
         "week": "2025-W43",
@@ -139986,7 +140060,7 @@
       },
       {
         "week": "2026-W33",
-        "BioMar": 91,
+        "BioMar": 92,
         "Cargill": 0,
         "Skretting": 4
       },
@@ -140094,7 +140168,7 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 13,
+        "BioMar": 14,
         "Cargill": 0,
         "Skretting": 6
       }
@@ -140102,7 +140176,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2274
+        "count": 2276
       },
       {
         "company": "Cargill",
@@ -140110,7 +140184,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1356
+        "count": 1357
       }
     ]
   }
