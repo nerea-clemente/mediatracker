@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T04:26:19+00:00",
+  "generated_at": "2026-12-16T07:38:44+00:00",
   "stats": {
-    "mention_count": 3942,
-    "story_count": 2796,
-    "analyzed_count": 2268,
-    "off_topic_mentions": 162,
+    "mention_count": 3944,
+    "story_count": 2797,
+    "analyzed_count": 2270,
+    "off_topic_mentions": 163,
     "off_topic_stories": 97
   },
   "outlets": [
@@ -452,7 +452,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": false,
       "company": "BioMar"
     },
@@ -2104,6 +2104,20 @@
       "id": 2874,
       "headline": "BioMar: Record quarter and upward revision, the open question is when earnings normalize - Inderes",
       "story_summary": "BioMar delivered record quarterly results and raised earnings guidance, raising investor questions about sustainability of performance levels. The article focuses on when profitability metrics will return to normalized levels.",
+      "first_seen": "2026-11-02T08:00:00+00:00",
+      "last_seen": "2026-11-02T08:00:00+00:00",
+      "primary_sentiment": "positive",
+      "risk_flags": [
+        "financial"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2968,
+      "headline": "BioMar Group raises 2026 revenue and EBIT guidance and lowers volume guidance - Finansavisen",
+      "story_summary": "BioMar Group announced upward revisions to its 2026 revenue and EBIT guidance, while simultaneously reducing volume expectations. The company's improved profitability outlook suggests stronger pricing or margin management despite anticipated lower sales volumes.",
       "first_seen": "2026-11-02T08:00:00+00:00",
       "last_seen": "2026-11-02T08:00:00+00:00",
       "primary_sentiment": "positive",
@@ -135926,6 +135940,58 @@
         "none"
       ],
       "summary": "The article reports on transactions in BioMar Group shares made by persons with managerial responsibilities and their closely associated persons, as required by regulatory disclosure rules. This is a routine filing announcement covering insider trading disclosures and compliance reporting obligations for the aquaculture feed company's shares and stakeholders."
+    },
+    {
+      "id": 868240,
+      "story_id": 2967,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aMXVLV2F1OFhhdUdqV05zYWRWVWdhRTJhMTlUWE1fY0FScEd0T2JveF9FckYwOUdqZVhTdVFWejBXaHlkR1hUVERsZUQ0VjZhNERNNS1XcGtFRzBaUUM4T09pLVNWY3UtWi1Nbg?oc=5",
+      "title": "BIO Mar 2027 500.000 call (BIO270319C00500000) interactive stock chart - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-15T23:44:50+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial derivative trading instrument for unrelated company",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance UK listing for a call option contract on a ticker symbol that shares no meaningful connection to BioMar Group, the Danish aquaculture feed producer. The article is a generic options-chain data page with no editorial content about any company operations or strategy."
+    },
+    {
+      "id": 868305,
+      "story_id": 2968,
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNGh3a2paVG41RXVQYzJfalY0aURpZ21fSnkxWjB6cHY3SUN2QUZkWlFFV2VrUDFTcUw3XzNXVndXWHM2eTJCdjBRdmtlME41cmxUbHdRQTBsc0wwMm5GQllkd1cwd2tzZ29PUjFwQUV6QlowYndIT1U2WjNhZ0N4V19ZZ281SG9WMkVWTVpkbW9aWllCNFBfZlhJaFJTSTRfMTdHYXB6SFFZZ2xOaENhTWZncy1CT2pZQ2lSenhCb2lRallGaGJodk5MUGpsYTdZbzVWODE3MVhOZnNuWHhtcG9OYUF2OXNWQWZjNDZucDBGOThINmY0dnhTWQ?oc=5",
+      "title": "BioMar Group raises 2026 revenue and EBIT guidance and lowers volume guidance - Finansavisen",
+      "source_name": "Finansavisen",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar raises financial guidance for 2026 despite volume headwinds.",
+      "key_claims": [
+        "BioMar Group raised 2026 revenue guidance",
+        "BioMar Group raised 2026 EBIT guidance",
+        "BioMar Group lowered volume guidance for 2026"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "BioMar Group announced upward revisions to its 2026 revenue and EBIT guidance, while simultaneously reducing volume expectations. The company's improved profitability outlook suggests stronger pricing or margin management despite anticipated lower sales volumes."
     }
   ],
   "share_of_voice": {
@@ -139639,7 +139705,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 77,
+        "BioMar": 78,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -139675,7 +139741,7 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 8,
+        "BioMar": 9,
         "Cargill": 0,
         "Skretting": 2
       }
@@ -139683,7 +139749,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2268
+        "count": 2270
       },
       {
         "company": "Cargill",
