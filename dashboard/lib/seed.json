@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T19:32:35+00:00",
+  "generated_at": "2026-12-16T22:56:35+00:00",
   "stats": {
-    "mention_count": 3957,
-    "story_count": 2805,
+    "mention_count": 3958,
+    "story_count": 2806,
     "analyzed_count": 2276,
     "off_topic_mentions": 166,
     "off_topic_stories": 97
@@ -5516,6 +5516,20 @@
       "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 2977,
+      "headline": "Cargill set to expand with new Norwegian facility - IntraFish",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1ItaHNUZEwwa0t4c2ZvZXJXWWRVWkh2QWs0dkhjNVJxbnVmZWRKMVBmaHNUTEhGTDVMejBuYzZTWG9PRDRLaGlFQVEtZE9sUFQ5aVpKUTdVdUpWb0EwT3J4UWxISXR6Q2V3Mnl0ZENoc1pUZGJETFdiMGw1S2dSbEhfZVo1MXV0YlhuYUw3NW9CanZUMFNEMTU3R2JVcEpW?oc=5\" target=\"_blank\">Cargill set to expand with new Norwegian facility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>",
+      "first_seen": "2026-07-31T07:00:00+00:00",
+      "last_seen": "2026-07-31T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Cargill"
     },
     {
       "id": 2095,
@@ -136419,6 +136433,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZFhqZzl6VUF6T216dmdJY25pU09jby1QUjNyOE14TktBMGltQmtya25KMmxGWUV3MUJHUzcxNHpfeUxQUGo3bjJOYjMxSHQxb3hJMWtDYTVjVlk0RjhGcVVsNF9Zdmw2UzNqSG1SR21neHI2TWIxeTFQUmF5d3c?oc=5\" target=\"_blank\">Margaret Rose Skretting Obituary | Pattison Funeral Home | Medicine Hat, AB</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tribute Archive</font>"
+    },
+    {
+      "id": 873264,
+      "story_id": 2977,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1ItaHNUZEwwa0t4c2ZvZXJXWWRVWkh2QWs0dkhjNVJxbnVmZWRKMVBmaHNUTEhGTDVMejBuYzZTWG9PRDRLaGlFQVEtZE9sUFQ5aVpKUTdVdUpWb0EwT3J4UWxISXR6Q2V3Mnl0ZENoc1pUZGJETFdiMGw1S2dSbEhfZVo1MXV0YlhuYUw3NW9CanZUMFNEMTU3R2JVcEpW?oc=5",
+      "title": "Cargill set to expand with new Norwegian facility - IntraFish",
+      "source_name": "IntraFish",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-07-31T07:00:00+00:00",
+      "matched_keyword": "Cargill Aqua",
+      "company": "Cargill",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1ItaHNUZEwwa0t4c2ZvZXJXWWRVWkh2QWs0dkhjNVJxbnVmZWRKMVBmaHNUTEhGTDVMejBuYzZTWG9PRDRLaGlFQVEtZE9sUFQ5aVpKUTdVdUpWb0EwT3J4UWxISXR6Q2V3Mnl0ZENoc1pUZGJETFdiMGw1S2dSbEhfZVo1MXV0YlhuYUw3NW9CanZUMFNEMTU3R2JVcEpW?oc=5\" target=\"_blank\">Cargill set to expand with new Norwegian facility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>"
     }
   ],
   "share_of_voice": {
@@ -140049,7 +140087,7 @@
       {
         "week": "2026-W31",
         "BioMar": 13,
-        "Cargill": 2,
+        "Cargill": 3,
         "Skretting": 11
       },
       {
@@ -140180,7 +140218,7 @@
       },
       {
         "company": "Cargill",
-        "count": 324
+        "count": 325
       },
       {
         "company": "Skretting",
