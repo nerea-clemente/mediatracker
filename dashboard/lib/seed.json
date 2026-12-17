@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T02:00:57+00:00",
+  "generated_at": "2026-12-17T11:51:51+00:00",
   "stats": {
-    "mention_count": 3962,
-    "story_count": 2809,
-    "analyzed_count": 2277,
+    "mention_count": 3974,
+    "story_count": 2814,
+    "analyzed_count": 2284,
     "off_topic_mentions": 166,
     "off_topic_stories": 97
   },
@@ -36,6 +36,7 @@
     "BOK365.no",
     "BURGOSconecta",
     "Baird Maritime",
+    "Barron's",
     "Bech-Bruun",
     "Bergens Tidende",
     "BioBioChile",
@@ -444,6 +445,62 @@
   ],
   "stories": [
     {
+      "id": 2985,
+      "headline": "– Det lukter av at man ønsker å luke bort de små og brysomme - agderposten.no",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTFaamRHXzVmWTJ6NENENkxXX2l4RlZTcUxlbW1RYXUxQTFGMnVtX1pfcFFnUEI3WHBZbU9fejV2THl0R1JMNTh2bEdpdFNSSEI4X0MzcE16LVI3SmdOTWNIS1lxNWF0NWdPZjlVUmo3bUxKcjdJbzV2X2dUdE9qaml1c2ZaNlVlQWZvYzIzV1VhNGxfQXc?oc=5\" target=\"_blank\">– Det lukter av at man ønsker å luke bort de små og brysomme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">agderposten.no</font>",
+      "first_seen": "2026-12-17T10:36:52+00:00",
+      "last_seen": "2026-12-17T10:36:52+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
+      "id": 2984,
+      "headline": "Multi X incorpora omega-3 de algas en dietas para salmones junto a Skretting y Veramaris - Revista AQUA",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVZQVVhGaXBucEFwMDRqbTZiN0hxYWJxTGxWTHU2U3RDaXpmbFRfX1luWDl6cm1yRzlvR0VIUnYzeXU5V041U2lvRi1GU1NIN3dSV1psaFI4Q2VJWnc1X09Sa2pGX245YzQteGZjN1kyMUw4S25XXzdUeWJBVVBiaHR6QVk1anlwV1oyY1FsQzlMdjZqZDJsaHVVbEZXVlRyUkFUeU1oTXJ6cHBFWmc?oc=5\" target=\"_blank\">Multi X incorpora omega-3 de algas en dietas para salmones junto a Skretting y Veramaris</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista AQUA</font>",
+      "first_seen": "2026-12-17T09:54:24+00:00",
+      "last_seen": "2026-12-17T09:54:24+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
+      "id": 2974,
+      "headline": "Multi X, Skretting and Veramaris partner on algae-based Omega-3 supply - IntraFish",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkhBZlhXVjRzMVpCOVFNeUVLNklWeUhHNlgtQVVGemUtbV9MNzk0LV9TVGRZSzhIeGF2QVZDQjR6ZFlyZDJoS0NZX0lpVU1QbWFzcjJUWkdlVXVBRHlyRnVRcGdmVk1UcF8yTU1OcHRCX3pXRFd2dXV6VW50ZkE3Y2wyOTM2Yjgzb3JZYW1ySDRmSGVua2prSG1aeGxZVTN2ZnNJcHpmMzN6SzVuTzMySmln?oc=5\" target=\"_blank\">Multi X, Skretting and Veramaris partner on algae-based Omega-3 supply</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>",
+      "first_seen": "2026-12-16T10:42:50+00:00",
+      "last_seen": "2026-12-17T09:23:39+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
+      "id": 2983,
+      "headline": "Skretting advarer: – Europa risikerer å bli hengende etter - iLaks",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFB1T0RVU28xRWk4VEJlaEZnX19zaFAwMkJTZll0TjJ1Yy1XelFZUVpKcDRJV1owWE1UQllsTkFNeW41dTRkZm80UkZOVnhpYTQ3bFdZbUdZUS05d2xXWk5lSE9DeGtkazl0TGFTLXFvMUo4Sms0SlpIWUYzN2xXZw?oc=5\" target=\"_blank\">Skretting advarer: – Europa risikerer å bli hengende etter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iLaks</font>",
+      "first_seen": "2026-12-17T07:06:37+00:00",
+      "last_seen": "2026-12-17T07:06:37+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
       "id": 2980,
       "headline": "Julia og Agnes feirer større fabrikk: – Vi føler stor trygghet for framtiden - Tidens Krav",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHZMV3loZlRYTkgxbGRZYUprVkF2ajl2NW1XN3kxMFc1SThXUHMwSVJ3Wi01dnU4TWFJa3JXR3FLY0pEaXV3OWpmS2VLYW9GRFdKa2Fxb211U3JzUVBZYlhZdFNCV0lKSTVJNlpiM0FyMlpnT3J4NURjTXd3b01GXzgwNnJjREhuTXRILUl6UHc1R0hLU2RIMlZ5a05KbVBoMVVkeDZDTFI?oc=5\" target=\"_blank\">Julia og Agnes feirer større fabrikk: – Vi føler stor trygghet for framtiden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tidens Krav</font>",
@@ -456,6 +513,34 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 2981,
+      "headline": "Schouw & Co A/S (SCHOC.XD) stock price, news, quote and history - Yahoo Finance UK",
+      "story_summary": "This is a Yahoo Finance UK listing page for Schouw & Co A/S, providing stock price, historical data, and news aggregation for the company. The page is a standard financial data portal with no editorial analysis or reporting of company-specific developments.",
+      "first_seen": "2026-12-16T08:53:08+00:00",
+      "last_seen": "2026-12-16T20:43:45+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2982,
+      "headline": "Schouw & Co. A/S Company & People | 5RF - Barron's",
+      "story_summary": "This is a Barron's company profile page listing information about Schouw & Co. A/S and its people. The article provides standard corporate reference data without editorial commentary or specific news developments.",
+      "first_seen": "2026-12-16T17:55:05+00:00",
+      "last_seen": "2026-12-16T17:55:05+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 2976,
@@ -491,20 +576,6 @@
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzdDYlZZSm9DTWl3dnY1dlNvdUFaMUM3d3JvMjctSmthMkVIa01jdFN2bENvaUVMa3FfalRFdFBJYkVFSmlsOFRTUk9wMjBzeXZHenJDWmdpNkhCXzM0MVQ0elRlMFA5cy1CUlg0bGF6T3lKVFNoVDBSdFNrZGprdURzZWdCUldYVEJrcjM3OGR4SURnbk1sT1YtYjZ2N3owZGR6ZEVwQlhMMHducVZPMkxJVTJHTG5FLUs3Ng?oc=5\" target=\"_blank\">Multi X partners with Skretting, Veramaris to adopt algal oil in salmon feed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Undercurrent News</font>",
       "first_seen": "2026-12-16T10:47:00+00:00",
       "last_seen": "2026-12-16T10:47:00+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "Skretting"
-    },
-    {
-      "id": 2974,
-      "headline": "Multi X, Skretting and Veramaris partner on algae-based Omega-3 supply - IntraFish",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkhBZlhXVjRzMVpCOVFNeUVLNklWeUhHNlgtQVVGemUtbV9MNzk0LV9TVGRZSzhIeGF2QVZDQjR6ZFlyZDJoS0NZX0lpVU1QbWFzcjJUWkdlVXVBRHlyRnVRcGdmVk1UcF8yTU1OcHRCX3pXRFd2dXV6VW50ZkE3Y2wyOTM2Yjgzb3JZYW1ySDRmSGVua2prSG1aeGxZVTN2ZnNJcHpmMzN6SzVuTzMySmln?oc=5\" target=\"_blank\">Multi X, Skretting and Veramaris partner on algae-based Omega-3 supply</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>",
-      "first_seen": "2026-12-16T10:42:50+00:00",
-      "last_seen": "2026-12-16T10:42:50+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
@@ -1565,15 +1636,15 @@
     },
     {
       "id": 2822,
-      "headline": "Schouw & Co AS (FRA:5RF) (Q3 2026) Earnings Call Highlights: Record Quarter Sparks Guidance ... - Yahoo Finance",
-      "story_summary": "Schouw & Co achieved record quarterly results in Q3 2026, prompting the company to raise its forward guidance. The earnings call highlights indicate strong operational and financial performance across the conglomerate's portfolio, including its aquaculture feed division BioMar Group.",
-      "first_seen": "2026-11-06T19:16:01+00:00",
+      "headline": "Schouw & Co A/S (SCHOC.XD) Q3 FY2026 earnings call transcript - Yahoo Finance",
+      "story_summary": "Schouw & Co held a Q3 FY2026 earnings call, with the transcript published on Yahoo Finance. The article provides access to the company's quarterly financial results discussion.",
+      "first_seen": "2026-11-06T08:00:00+00:00",
       "last_seen": "2026-11-06T19:16:01+00:00",
       "primary_sentiment": "positive",
       "risk_flags": [
-        "none"
+        "financial"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -1745,7 +1816,7 @@
         "exec_statement",
         "financial"
       ],
-      "pickup_count": 8,
+      "pickup_count": 9,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -2194,9 +2265,9 @@
       "last_seen": "2026-11-02T13:32:33+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
-        "none"
+        "financial"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -5317,7 +5388,7 @@
         "exec_statement",
         "financial"
       ],
-      "pickup_count": 5,
+      "pickup_count": 6,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -12638,7 +12709,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 5,
+      "pickup_count": 6,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -136600,6 +136671,296 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2Nsc0VrbnQ4d0x2NEpjNGlJdFhETExWaWxKU0t0QUh6dWkzaG1lLTJ3Z3NvMzI1T3FKTlJwYU1VS29YOC1XVktaWUNtbUIwaEdFSU80RFZJM0dnQ2pHZzFLczhwZnRsbTFLTy16WHNHUjJ0Y3dIUGJMVFNaT0tKN25fU0ZHZEhnSkdPMm9nRTZQRWZrRmJPTkV2bGR2Sy1SemJpbWRZRkFicTl1Qk1vSG1TQ2Vhdw?oc=5\" target=\"_blank\">Skretting Chile: cambios organizacionales refuerzan área comercial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>"
+    },
+    {
+      "id": 874415,
+      "story_id": 2775,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd3poS2Ixb3ViMGp4QS1rZU90U3ZwXzllQmtKVTBJVTk0RzlyVk1QdExDTzFWVG9jb1Bqa05IclFpUWJEMTd0VkgwNnktWjdyQzRJcXE2bXpCalhINGJsWkZJWDJJM1NNd3Qzcl9iMTY0V1VSQWtMMDRFLU4zUklMVl80UnhJX0ZmVV90T0tVZzVUSndaOVlka21NaXRTSEFaUEx1dUs5b2ZWaXE2ejhCcXFXQmEzRXRyN3BZZVlhQ01mQ2lpRENvUWFhcnRjVGwxcUppRVNMRUJaM044NnBaVGxGc2pQT2tyWkpqSEktQWRHbjktVUhJdWxnNEhPMngz?oc=5",
+      "title": "BIOMAR: Record Q3 earnings lifted FY EBIT guidance despite softer volume expectations - TradingView",
+      "source_name": "TradingView",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Record Q3 earnings drive full-year EBIT guidance raise despite volume headwinds",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "BioMar reported record Q3 earnings and raised its full-year EBIT guidance, though the company expects softer volume growth ahead. The positive profitability performance offset concerns about volume trends for the remainder of the year.\"  key_claims\": [\"BioMar achieved record Q3 earnings\", \"Company raised full-year EBIT guidance\", \"Volume expectations are softer than previously anticipated\"], "
+    },
+    {
+      "id": 874471,
+      "story_id": 2138,
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3lxWGxKUlFHN0REZlhpa295ZmR4QmFTTmMydnVTb2FhbTFPVTRNVEFTdUZNeXNZYWhSWUs5V0JhNlVYRWhpcTNzbTFGU0k0Ui16R2w0WE1tWnlIMVhsSzA2eDhIaFhUM1JPbEx1R0VXUUd0eGZPM1o4TV9nVm56QU00ME5yWGFpTUoxRGZtSUVCTlFBdVEwdWMzYWJ6V3ZCdHpSY3lMWE9VYVNUaUZ2X2ozT090YzJVSXAtUmFncTU1WnBaWjlQTWRNdXZlWEo5QVNxRQ?oc=5",
+      "title": "BioMar Group A/S - Half Year 2026 Financial Report - Finansavisen",
+      "source_name": "Finansavisen",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "BioMar Group publishes half-year 2026 financial results",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "BioMar Group A/S released its half-year 2026 financial report. The article provides regulatory financial disclosure for the aquaculture feed producer."
+    },
+    {
+      "id": 874678,
+      "story_id": 2981,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZ0ZHZGJXN05SNlpVaWN2R0JQSE1EcFhDUlI1ZmZPeEpMNGZVVzRSb3dZLUc2Z3IzTXd6Q0ZGNFd1cHVTT3pZZmFid2NJTzl1U0loQjkyTUNNbHFydy1pZVJZNWJJZjg?oc=5",
+      "title": "Schouw & Co A/S (SCHOC.XD) stock price, news, quote and history - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-16T08:53:08+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock listing page and financial data aggregation",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance UK listing page for Schouw & Co A/S, providing stock price, historical data, and news aggregation for the company. The page is a standard financial data portal with no editorial analysis or reporting of company-specific developments."
+    },
+    {
+      "id": 874690,
+      "story_id": 2769,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFkwWC1ZWVhOLVVkSGY1MXVRWDFnMUdoMGd2NktWcEw1RnZHeXhUVWdibmpEbFFHNzh1YVBneGRHY1pkWjllWndHWWpUTWVpX1dYc3l3VzlwVXE5bUR1Q21BaS02dGFiQmw2TW5EdFI1MVdWakRibVJoLS14OEhOY2l4OWtYQXRaOTF0VVZISzhIMUphTXBLaG5LRmlFM1Vnd0hhemU5SW14Q2VHSkxIcEFrT0k?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 44 2026 - StreetInsider",
+      "source_name": "StreetInsider",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co. executes share buyback in week 44 of 2026",
+      "key_claims": [
+        "Schouw & Co. conducted a share buyback programme during week 44 of 2026"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co. announced execution of its share buyback programme for week 44 of 2026. The article reports on the company's capital allocation activity during this period."
+    },
+    {
+      "id": 874691,
+      "story_id": 2982,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM1poSFltS2syUUxRdHJRV3lUbkJKQkF5UHhzWjFjMW9CQmxETEtsMndVSW40a3Y2d2Y0cVpBcjItSzVnd1NRbm8tdk9mYlNCQlNxRUp0VGk5MDhFZWdpWFBRV1l4ZXR5RExMQmVUQWlvOVBuam1tU2tEMzRHbzBOVFJsSDZHZ2h5Z1pwTE9n?oc=5",
+      "title": "Schouw & Co. A/S Company & People | 5RF - Barron's",
+      "source_name": "Barron's",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-16T17:55:05+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.9,
+      "prominence": "passing",
+      "angle": "Company profile and people listing for Schouw & Co.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Barron's company profile page listing information about Schouw & Co. A/S and its people. The article provides standard corporate reference data without editorial commentary or specific news developments."
+    },
+    {
+      "id": 874698,
+      "story_id": 2822,
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPck9uRkhrY2I5RG1TYVI2NmlBejVlbDk4MFRYMVphSm1zOTdOOXYycEo4U3Fud29VVnhWQnFDZTF5RjlVbENpUGlPTmZ4ZURkbEM3eVowWkZrVmd5VTN1VHJwYVJldmJTWmlvelVsRWU3d3lUaHlQWTNEd0ZRMlNBMmZZUFFuajY5TjBqamNnQ3NwQldaTUZj?oc=5",
+      "title": "Schouw & Co A/S (SCHOC.XD) Q3 FY2026 earnings call transcript - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Schouw & Co reports Q3 FY2026 financial results via earnings call",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co held a Q3 FY2026 earnings call, with the transcript published on Yahoo Finance. The article provides access to the company's quarterly financial results discussion."
+    },
+    {
+      "id": 874702,
+      "story_id": 2981,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JR0IwUHdzX043NFBuZmlnXzhWYzIwaTdQLVM1d2VIZk9Pbk1vSWV6ZGNHUVN1Wmk3YnJSU1N5T2R5U1hFcm9JNWF2Vi1obzdwWUVjNjFSbzQwZ1puU1ZlTjNhemdUanc?oc=5",
+      "title": "Schouw & Co A/S (SCHOC.XD) Seasonal returns chart - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-16T20:43:45+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Seasonal returns chart for Schouw & Co stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK publishes a seasonal returns chart for Schouw & Co A/S shares. The article is a data visualization tool with no substantive commentary or news content about the company's operations or performance."
+    },
+    {
+      "id": 874782,
+      "story_id": 2974,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0RnWGtweVpYclNtMFlPNTc2NkkyNUFKUnRsOWpPbDAwTTZ2NHRmMTF6RFRzdTRMRk00ZjZjdUNWblJaS0Y1SWJfYXctSXljbjM0RXl6UThNM1B2ZUtibTVYU3BCSm5URkdOM3VXRk5UMmw5WnU5R3c3QkZXcUpldktYM2F2U29Rd01OYVRvOUtDRWNDWWhNZEw5YkVvQWVXRFdMblQ5aU5zZw?oc=5",
+      "title": "Multi X partners with Skretting and Veramaris to strengthen omega-3 supply - Salmon Business",
+      "source_name": "Salmon Business",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-17T09:23:39+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0RnWGtweVpYclNtMFlPNTc2NkkyNUFKUnRsOWpPbDAwTTZ2NHRmMTF6RFRzdTRMRk00ZjZjdUNWblJaS0Y1SWJfYXctSXljbjM0RXl6UThNM1B2ZUtibTVYU3BCSm5URkdOM3VXRk5UMmw5WnU5R3c3QkZXcUpldktYM2F2U29Rd01OYVRvOUtDRWNDWWhNZEw5YkVvQWVXRFdMblQ5aU5zZw?oc=5\" target=\"_blank\">Multi X partners with Skretting and Veramaris to strengthen omega-3 supply</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmon Business</font>"
+    },
+    {
+      "id": 874881,
+      "story_id": 2983,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1T0RVU28xRWk4VEJlaEZnX19zaFAwMkJTZll0TjJ1Yy1XelFZUVpKcDRJV1owWE1UQllsTkFNeW41dTRkZm80UkZOVnhpYTQ3bFdZbUdZUS05d2xXWk5lSE9DeGtkazl0TGFTLXFvMUo4Sms0SlpIWUYzN2xXZw?oc=5",
+      "title": "Skretting advarer: – Europa risikerer å bli hengende etter - iLaks",
+      "source_name": "iLaks",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-17T07:06:37+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFB1T0RVU28xRWk4VEJlaEZnX19zaFAwMkJTZll0TjJ1Yy1XelFZUVpKcDRJV1owWE1UQllsTkFNeW41dTRkZm80UkZOVnhpYTQ3bFdZbUdZUS05d2xXWk5lSE9DeGtkazl0TGFTLXFvMUo4Sms0SlpIWUYzN2xXZw?oc=5\" target=\"_blank\">Skretting advarer: – Europa risikerer å bli hengende etter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iLaks</font>"
+    },
+    {
+      "id": 874882,
+      "story_id": 2985,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTFaamRHXzVmWTJ6NENENkxXX2l4RlZTcUxlbW1RYXUxQTFGMnVtX1pfcFFnUEI3WHBZbU9fejV2THl0R1JMNTh2bEdpdFNSSEI4X0MzcE16LVI3SmdOTWNIS1lxNWF0NWdPZjlVUmo3bUxKcjdJbzV2X2dUdE9qaml1c2ZaNlVlQWZvYzIzV1VhNGxfQXc?oc=5",
+      "title": "– Det lukter av at man ønsker å luke bort de små og brysomme - agderposten.no",
+      "source_name": "agderposten.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-17T10:36:52+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTFaamRHXzVmWTJ6NENENkxXX2l4RlZTcUxlbW1RYXUxQTFGMnVtX1pfcFFnUEI3WHBZbU9fejV2THl0R1JMNTh2bEdpdFNSSEI4X0MzcE16LVI3SmdOTWNIS1lxNWF0NWdPZjlVUmo3bUxKcjdJbzV2X2dUdE9qaml1c2ZaNlVlQWZvYzIzV1VhNGxfQXc?oc=5\" target=\"_blank\">– Det lukter av at man ønsker å luke bort de små og brysomme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">agderposten.no</font>"
+    },
+    {
+      "id": 874948,
+      "story_id": 759,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbW1LQVhEV19mTnN0VlF6dFlnRVk2ODkxZ24xX2l5X1JWcXpDSEliWHViOHZ2RWFDMGNmcDBEOVNCRXREQ0JXRkdHOFpKekhDakFMUWRQZjFFdUlZOVhfZkFvRzFfX21WaVY5V3dPNGRIekplNkpBNEtkWHJleF9iaXBkbG5icG8?oc=5",
+      "title": "Mowi inngår partnerskap med Skretting - Kyst.no",
+      "source_name": "Kyst.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2025-12-22T08:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQbW1LQVhEV19mTnN0VlF6dFlnRVk2ODkxZ24xX2l5X1JWcXpDSEliWHViOHZ2RWFDMGNmcDBEOVNCRXREQ0JXRkdHOFpKekhDakFMUWRQZjFFdUlZOVhfZkFvRzFfX21WaVY5V3dPNGRIekplNkpBNEtkWHJleF9iaXBkbG5icG8?oc=5\" target=\"_blank\">Mowi inngår partnerskap med Skretting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kyst.no</font>"
+    },
+    {
+      "id": 874981,
+      "story_id": 2984,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVZQVVhGaXBucEFwMDRqbTZiN0hxYWJxTGxWTHU2U3RDaXpmbFRfX1luWDl6cm1yRzlvR0VIUnYzeXU5V041U2lvRi1GU1NIN3dSV1psaFI4Q2VJWnc1X09Sa2pGX245YzQteGZjN1kyMUw4S25XXzdUeWJBVVBiaHR6QVk1anlwV1oyY1FsQzlMdjZqZDJsaHVVbEZXVlRyUkFUeU1oTXJ6cHBFWmc?oc=5",
+      "title": "Multi X incorpora omega-3 de algas en dietas para salmones junto a Skretting y Veramaris - Revista AQUA",
+      "source_name": "Revista AQUA",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-12-17T09:54:24+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVZQVVhGaXBucEFwMDRqbTZiN0hxYWJxTGxWTHU2U3RDaXpmbFRfX1luWDl6cm1yRzlvR0VIUnYzeXU5V041U2lvRi1GU1NIN3dSV1psaFI4Q2VJWnc1X09Sa2pGX245YzQteGZjN1kyMUw4S25XXzdUeWJBVVBiaHR6QVk1anlwV1oyY1FsQzlMdjZqZDJsaHVVbEZXVlRyUkFUeU1oTXJ6cHBFWmc?oc=5\" target=\"_blank\">Multi X incorpora omega-3 de algas en dietas para salmones junto a Skretting y Veramaris</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista AQUA</font>"
     }
   ],
   "share_of_voice": {
@@ -140045,7 +140406,7 @@
         "week": "2025-W52",
         "BioMar": 8,
         "Cargill": 0,
-        "Skretting": 26
+        "Skretting": 27
       },
       {
         "week": "2026-W01",
@@ -140241,7 +140602,7 @@
       },
       {
         "week": "2026-W33",
-        "BioMar": 92,
+        "BioMar": 93,
         "Cargill": 0,
         "Skretting": 4
       },
@@ -140313,7 +140674,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 79,
+        "BioMar": 82,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -140349,15 +140710,15 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 14,
+        "BioMar": 17,
         "Cargill": 0,
-        "Skretting": 7
+        "Skretting": 11
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2277
+        "count": 2284
       },
       {
         "company": "Cargill",
@@ -140365,7 +140726,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1360
+        "count": 1365
       }
     ]
   }
