@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T22:56:35+00:00",
+  "generated_at": "2026-12-17T02:00:57+00:00",
   "stats": {
-    "mention_count": 3958,
-    "story_count": 2806,
-    "analyzed_count": 2276,
+    "mention_count": 3962,
+    "story_count": 2809,
+    "analyzed_count": 2277,
     "off_topic_mentions": 166,
     "off_topic_stories": 97
   },
@@ -443,6 +443,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 2980,
+      "headline": "Julia og Agnes feirer større fabrikk: – Vi føler stor trygghet for framtiden - Tidens Krav",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHZMV3loZlRYTkgxbGRZYUprVkF2ajl2NW1XN3kxMFc1SThXUHMwSVJ3Wi01dnU4TWFJa3JXR3FLY0pEaXV3OWpmS2VLYW9GRFdKa2Fxb211U3JzUVBZYlhZdFNCV0lKSTVJNlpiM0FyMlpnT3J4NURjTXd3b01GXzgwNnJjREhuTXRILUl6UHc1R0hLU2RIMlZ5a05KbVBoMVVkeDZDTFI?oc=5\" target=\"_blank\">Julia og Agnes feirer større fabrikk: – Vi føler stor trygghet for framtiden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tidens Krav</font>",
+      "first_seen": "2026-12-16T23:30:00+00:00",
+      "last_seen": "2026-12-16T23:30:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
     {
       "id": 2976,
       "headline": "Kine (17) visste hvor hun ville jobbe - Trav og Galopp-Nytt",
@@ -1580,15 +1594,16 @@
     },
     {
       "id": 2817,
-      "headline": "Schouw & Co Q3 2026 EBITDA DKK 1.20 Billion - TradingView",
-      "story_summary": "Schouw & Co reported Q3 2026 EBITDA of DKK 1.20 billion. The announcement was published on TradingView financial platform on 6 November 2026. Note: The snippet contains only the headline and source information without detailed earnings commentary or context from the full article body. Without access to the complete article text, claim details are limited to the headline figure alone. Recommend review of full earnings report or press release for comprehensive analysis of segment performance, including BioMar's contribution to group results. Sentiment: neutral - factual, straightforward financial disclosure. Confidence: high (0.95) - financial results are presented without commentary that would shift tone. Prominence: primary - Schouw & Co and its financial results are the clear focus. Angle: routine quarterly earnings announcement. Key claims: limited to the single data point provided in headline. Risk flags: ['financial'] - this is a quarterly earnings disclosure involving a parent company of BioMar Group. Exec_statement flag not applied as no named executive quote is present in the provided text snippet; if the full article contains CEO or CFO commentary, please re-submit with complete text. People quoted: none identified in the snippet provided. Additional analysis pending access to full article content including management commentary, segment results, forward guidance, or other substantive discussion of BioMar's performance or strategy within the group results context. Based on the information provided, this is a standard financial disclosure. Without the body text, interpretation is limited to headline data only. If the full article contains material discussion of BioMar, its brands (LARVIVA, INICIO, EFICO, ORBIT, SIGMA), regional performance, or strategic commentary from Carlos Diaz or other named executives, those details should be incorporated into a revised analysis. For now: Key claims: ['Schouw & Co reported Q3 2026 EBITDA of DKK 1.20 billion']  Risk flags: ['financial'] People quoted: [] is_about_target_brand: true, ",
-      "first_seen": "2026-11-06T07:09:00+00:00",
+      "headline": "Schouw & Co. Raises 2026 Revenue, EBITDA Guidance - TradingView",
+      "story_summary": "Schouw & Co announced an upward revision to its 2026 full-year revenue and EBITDA guidance. The guidance raise reflects positive business momentum across the industrial conglomerate's portfolio, which includes BioMar.",
+      "first_seen": "2026-11-05T08:00:00+00:00",
       "last_seen": "2026-11-06T08:57:50+00:00",
       "primary_sentiment": "positive",
       "risk_flags": [
+        "exec_statement",
         "financial"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -3417,6 +3432,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 2979,
+      "headline": "Samferdsel, Høvik | Foreldrenes dilemma - føler seg presset - Budstikka",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPZW1KcjhGQjVhUXBaVE5PTUVOMC1OaU9UQ0EzbV9OZEZFZlhqYnc4UFptRGpBLWg2RmhISEFXY0RPWllrX1AxRzZBRUdCS0Y0c21NNjlObVBTVXJKdzdXQ2FEQWI2RHFXVHpGeVdqYWFvTUUxT0dQNGI1SmhQTFBtbTcxSQ?oc=5\" target=\"_blank\">Samferdsel, Høvik | Foreldrenes dilemma - føler seg presset</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Budstikka</font>",
+      "first_seen": "2026-09-21T07:00:00+00:00",
+      "last_seen": "2026-09-21T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
     },
     {
       "id": 2588,
@@ -33901,6 +33930,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Cargill"
+    },
+    {
+      "id": 2978,
+      "headline": "Skretting Chile: cambios organizacionales refuerzan área comercial - Salmonexpert",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2Nsc0VrbnQ4d0x2NEpjNGlJdFhETExWaWxKU0t0QUh6dWkzaG1lLTJ3Z3NvMzI1T3FKTlJwYU1VS29YOC1XVktaWUNtbUIwaEdFSU80RFZJM0dnQ2pHZzFLczhwZnRsbTFLTy16WHNHUjJ0Y3dIUGJMVFNaT0tKN25fU0ZHZEhnSkdPMm9nRTZQRWZrRmJPTkV2bGR2Sy1SemJpbWRZRkFicTl1Qk1vSG1TQ2Vhdw?oc=5\" target=\"_blank\">Skretting Chile: cambios organizacionales refuerzan área comercial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>",
+      "first_seen": "2018-05-01T07:00:00+00:00",
+      "last_seen": "2018-05-01T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
     },
     {
       "id": 1416,
@@ -136457,6 +136500,106 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1ItaHNUZEwwa0t4c2ZvZXJXWWRVWkh2QWs0dkhjNVJxbnVmZWRKMVBmaHNUTEhGTDVMejBuYzZTWG9PRDRLaGlFQVEtZE9sUFQ5aVpKUTdVdUpWb0EwT3J4UWxISXR6Q2V3Mnl0ZENoc1pUZGJETFdiMGw1S2dSbEhfZVo1MXV0YlhuYUw3NW9CanZUMFNEMTU3R2JVcEpW?oc=5\" target=\"_blank\">Cargill set to expand with new Norwegian facility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>"
+    },
+    {
+      "id": 873829,
+      "story_id": 2817,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUdMVzBTQU5YVGVhcUhhLWZmei1qR3ZuSDVQZC1sZnVLZVc2Q3RSRGRHX1c3aWFib0ptd09wQWpQQ1Q4X19MbUVtSGJqWWEwUl9nSEg3NUN6YjU1c25GWkJjOWJnS1VKMFc4RmNSSjBSVktNVThWeWUybjNxQnVuYzJxNkJ6VFhCbVRKRnJzT3BKWmpVUktWakV6Q1FvYTJJbGJPZkxNWVZIU3RUdDRsaTd3NHM?oc=5",
+      "title": "Schouw & Co. Raises 2026 Revenue, EBITDA Guidance - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Schouw & Co raises full-year revenue and EBITDA guidance for 2026",
+      "key_claims": [
+        "Schouw & Co raised its 2026 revenue guidance",
+        "Schouw & Co raised its 2026 EBITDA guidance"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial",
+        "exec_statement"
+      ],
+      "summary": "Schouw & Co announced an upward revision to its 2026 full-year revenue and EBITDA guidance. The guidance raise reflects positive business momentum across the industrial conglomerate's portfolio, which includes BioMar."
+    },
+    {
+      "id": 873975,
+      "story_id": 2980,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHZMV3loZlRYTkgxbGRZYUprVkF2ajl2NW1XN3kxMFc1SThXUHMwSVJ3Wi01dnU4TWFJa3JXR3FLY0pEaXV3OWpmS2VLYW9GRFdKa2Fxb211U3JzUVBZYlhZdFNCV0lKSTVJNlpiM0FyMlpnT3J4NURjTXd3b01GXzgwNnJjREhuTXRILUl6UHc1R0hLU2RIMlZ5a05KbVBoMVVkeDZDTFI?oc=5",
+      "title": "Julia og Agnes feirer større fabrikk: – Vi føler stor trygghet for framtiden - Tidens Krav",
+      "source_name": "Tidens Krav",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-16T23:30:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHZMV3loZlRYTkgxbGRZYUprVkF2ajl2NW1XN3kxMFc1SThXUHMwSVJ3Wi01dnU4TWFJa3JXR3FLY0pEaXV3OWpmS2VLYW9GRFdKa2Fxb211U3JzUVBZYlhZdFNCV0lKSTVJNlpiM0FyMlpnT3J4NURjTXd3b01GXzgwNnJjREhuTXRILUl6UHc1R0hLU2RIMlZ5a05KbVBoMVVkeDZDTFI?oc=5\" target=\"_blank\">Julia og Agnes feirer større fabrikk: – Vi føler stor trygghet for framtiden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tidens Krav</font>"
+    },
+    {
+      "id": 874008,
+      "story_id": 2979,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZW1KcjhGQjVhUXBaVE5PTUVOMC1OaU9UQ0EzbV9OZEZFZlhqYnc4UFptRGpBLWg2RmhISEFXY0RPWllrX1AxRzZBRUdCS0Y0c21NNjlObVBTVXJKdzdXQ2FEQWI2RHFXVHpGeVdqYWFvTUUxT0dQNGI1SmhQTFBtbTcxSQ?oc=5",
+      "title": "Samferdsel, Høvik | Foreldrenes dilemma - føler seg presset - Budstikka",
+      "source_name": "Budstikka",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-09-21T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPZW1KcjhGQjVhUXBaVE5PTUVOMC1OaU9UQ0EzbV9OZEZFZlhqYnc4UFptRGpBLWg2RmhISEFXY0RPWllrX1AxRzZBRUdCS0Y0c21NNjlObVBTVXJKdzdXQ2FEQWI2RHFXVHpGeVdqYWFvTUUxT0dQNGI1SmhQTFBtbTcxSQ?oc=5\" target=\"_blank\">Samferdsel, Høvik | Foreldrenes dilemma - føler seg presset</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Budstikka</font>"
+    },
+    {
+      "id": 874246,
+      "story_id": 2978,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2Nsc0VrbnQ4d0x2NEpjNGlJdFhETExWaWxKU0t0QUh6dWkzaG1lLTJ3Z3NvMzI1T3FKTlJwYU1VS29YOC1XVktaWUNtbUIwaEdFSU80RFZJM0dnQ2pHZzFLczhwZnRsbTFLTy16WHNHUjJ0Y3dIUGJMVFNaT0tKN25fU0ZHZEhnSkdPMm9nRTZQRWZrRmJPTkV2bGR2Sy1SemJpbWRZRkFicTl1Qk1vSG1TQ2Vhdw?oc=5",
+      "title": "Skretting Chile: cambios organizacionales refuerzan área comercial - Salmonexpert",
+      "source_name": "Salmonexpert",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2018-05-01T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2Nsc0VrbnQ4d0x2NEpjNGlJdFhETExWaWxKU0t0QUh6dWkzaG1lLTJ3Z3NvMzI1T3FKTlJwYU1VS29YOC1XVktaWUNtbUIwaEdFSU80RFZJM0dnQ2pHZzFLczhwZnRsbTFLTy16WHNHUjJ0Y3dIUGJMVFNaT0tKN25fU0ZHZEhnSkdPMm9nRTZQRWZrRmJPTkV2bGR2Sy1SemJpbWRZRkFicTl1Qk1vSG1TQ2Vhdw?oc=5\" target=\"_blank\">Skretting Chile: cambios organizacionales refuerzan área comercial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>"
     }
   ],
   "share_of_voice": {
@@ -137760,7 +137903,7 @@
         "week": "2018-W18",
         "BioMar": 1,
         "Cargill": 0,
-        "Skretting": 0
+        "Skretting": 1
       },
       {
         "week": "2018-W19",
@@ -140136,7 +140279,7 @@
         "week": "2026-W39",
         "BioMar": 9,
         "Cargill": 0,
-        "Skretting": 8
+        "Skretting": 9
       },
       {
         "week": "2026-W40",
@@ -140170,7 +140313,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 78,
+        "BioMar": 79,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -140208,13 +140351,13 @@
         "week": "2026-W51",
         "BioMar": 14,
         "Cargill": 0,
-        "Skretting": 6
+        "Skretting": 7
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2276
+        "count": 2277
       },
       {
         "company": "Cargill",
@@ -140222,7 +140365,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1357
+        "count": 1360
       }
     ]
   }
