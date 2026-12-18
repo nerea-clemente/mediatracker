@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T20:21:32+00:00",
+  "generated_at": "2026-12-18T01:11:36+00:00",
   "stats": {
-    "mention_count": 3979,
+    "mention_count": 3980,
     "story_count": 2816,
-    "analyzed_count": 2287,
+    "analyzed_count": 2288,
     "off_topic_mentions": 167,
     "off_topic_stories": 97
   },
@@ -1844,7 +1844,7 @@
         "exec_statement",
         "financial"
       ],
-      "pickup_count": 9,
+      "pickup_count": 10,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -137109,6 +137109,34 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1SSE5VdWpoemp3UGFMTG80Nlh5UllzNWZSdThNWjFYamZTQnpUOGx0MDZ2S2hMeE5CQXFDSGhkbmdkVm1CdzlEVTNNSGlIX3NrNmJOb1V3QTB1RGZVZlhzWHZqTnBQRjdFS0E?oc=5\" target=\"_blank\">Multi X, Skretting Chile y Veramaris se alían en pro de una alimentación sostenible para el salmón con fuentes de omega3 a partir de algas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IPac Acuicultura</font>"
+    },
+    {
+      "id": 877479,
+      "story_id": 2775,
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNjQtZ1dad0FMT1J1VEZJYmZ6T09uUEtYb0xoMVZoNXBkdV9VTDhLSG9NdlRVa3dTMm5iUlp2ZG03ZGFYemp6LTRFMFAzbm1rYTZnU1RJczZJSlhQSE5tYVBieG96S1ZWLXJvbVBqZlA4ckNSc0dQQXBMTDZDSEhHaXFIOW81dHcxWkQzSXczLWlNNzlMZFlwckpvSkZZZnVvMFIycjNIRjE0SjlLRjBjUThPZ216Vm1Xa0NBSkZmWG5jeVg4MnprT0ktRXhDWVpzRmpaT2F2Y2dmR2NvdDU4LUY3d2FibzQ2X1cweExBWlc1ZGdsVzZraGFiWDQxbXc?oc=5",
+      "title": "BIOMAR: Record Q3 earnings lifted FY EBIT guidance despite softer volume expectations - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "positive",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "Record Q3 earnings drive full-year EBIT guidance upgrade",
+      "key_claims": [
+        "BioMar achieved record Q3 earnings",
+        "Full-year EBIT guidance was raised",
+        "Volume expectations are softer than previously anticipated"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "BioMar posted record Q3 earnings results, prompting the company to raise its full-year EBIT guidance. Despite the strong earnings performance, the company is managing softer volume expectations for the remainder of the fiscal year."
     }
   ],
   "share_of_voice": {
@@ -140822,7 +140850,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 83,
+        "BioMar": 84,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -140866,7 +140894,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2287
+        "count": 2288
       },
       {
         "company": "Cargill",
