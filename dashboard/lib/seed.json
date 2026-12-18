@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T15:52:40+00:00",
+  "generated_at": "2026-12-18T20:22:53+00:00",
   "stats": {
-    "mention_count": 3985,
-    "story_count": 2819,
-    "analyzed_count": 2291,
+    "mention_count": 3993,
+    "story_count": 2826,
+    "analyzed_count": 2297,
     "off_topic_mentions": 167,
     "off_topic_stories": 97
   },
@@ -392,6 +392,7 @@
     "gat.no",
     "heraldo.es",
     "hitra-froya.no",
+    "https://auroranoticias.cl/",
     "iLaks",
     "iSandnessjøen",
     "imarinenews.com",
@@ -445,6 +446,109 @@
   ],
   "stories": [
     {
+      "id": 2997,
+      "headline": "Chile fines Skretting and BioMar $42.5 million for price fixing - Aquafeed.com",
+      "story_summary": "Chilean regulators have imposed a $42.5 million fine on BioMar and Skretting for price-fixing conduct in the aquafeed market. The enforcement action represents a significant legal and financial penalty against the company.",
+      "first_seen": "2026-12-18T18:47:23+00:00",
+      "last_seen": "2026-12-18T18:47:23+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "financial",
+        "legal"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2996,
+      "headline": "Skretting y Biomar: TLDC sanciona con multa de 42,5 millones de dólares a dos productoras de alimentos para salmones por colusión - https://auroranoticias.cl/",
+      "story_summary": "Chile's competition authority has imposed a $42.5 million fine on BioMar and Skretting for collusive conduct in the salmon feed market. The sanction represents a significant legal and financial penalty against the two major aquaculture feed producers.",
+      "first_seen": "2026-12-18T16:43:11+00:00",
+      "last_seen": "2026-12-18T16:43:11+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "controversy",
+        "financial",
+        "legal"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2994,
+      "headline": "Schouw & Co. says court fines BioMar Chile about DKK 119m in competition case - www.marketscreener.com",
+      "story_summary": "Schouw & Co announced that a court has imposed a fine of approximately DKK 119 million on BioMar Chile in connection with a competition law matter. The fine represents a significant financial and legal consequence for the company's Chilean operations.",
+      "first_seen": "2026-12-18T16:43:04+00:00",
+      "last_seen": "2026-12-18T16:43:04+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "financial",
+        "legal"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2995,
+      "headline": "Un tribunal impone a BioMar Chile una multa de unos 119 millones DKK en un caso de competencia, según Schouw & Co. - MarketScreener España",
+      "story_summary": "A Chilean court has imposed a fine of approximately 119 million DKK on BioMar Chile in a competition law case. The penalty was disclosed by parent company Schouw & Co.",
+      "first_seen": "2026-12-18T16:43:04+00:00",
+      "last_seen": "2026-12-18T16:43:04+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "financial",
+        "legal"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2993,
+      "headline": "First-instance ruling in the case concerning BioMar Chile S.A. - The Manila Times",
+      "story_summary": "A first-instance court ruling has been issued in a legal case concerning BioMar Chile S.A., a subsidiary of the aquaculture feed producer. The specific details and outcome of the ruling are not disclosed in the available headline and summary information provided by the news aggregator entry.",
+      "first_seen": "2026-12-18T16:35:33+00:00",
+      "last_seen": "2026-12-18T16:35:33+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2992,
+      "headline": "Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case - TradingView",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOc1Fmc0ZxTF90c3lBaE1ta3RtU01NRGFNMjZhWEFmRHJ6YTZPb0NmQjZPWElNclVrZEZMaWpfWnNoaXVUWUQ2VjJSRGlGdEdsYldsWXN2OGh5LU9hRFZ6b01mMlhaUVVVQ1pxdk9vZWNaM2d1SG5hSEJQSm44WnZQNGdkMjdUcGJYX2VMdllSSDlDbVQ5MW1FbzR4RHdEVU1WSXdpWFdBbFZDakU1cWRqRmlWV3V3UWdxRjNyNV8zbU1PWnlpLUE?oc=5\" target=\"_blank\">Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "first_seen": "2026-12-18T16:31:00+00:00",
+      "last_seen": "2026-12-18T16:31:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2973,
+      "headline": "Multi X, Skretting y Veramaris generan alianza para fortalecer suministro de omega-3 EPA+DHA - Salmonexpert",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVZ5cG9ySVRKd2lXcjNfdm9kYUxhMWxGQjFhN1NzVlU1amVOQUtPNFFNREl3NXFESEFydUxESVA3ZzZWSlFZcHdXWUY1eFItaTRJVG0ydzVFTDMyU0wyc2tlSnZKUFhwakE4Yl83S3ZILWZXNGkzeWd5RUpsRjhuQUxocTFjMzRWeVUtcThPeUkyNW83MzY1alNiQklWRkhId0Ezckw0U19fUk9GYWRoQml2ejljbEZ6OWxyMkVkS1U2YjlyUmNZVkluVWl2MXl1YXlxa080UHhWaEsyckFqSmI4Zno3UVM2SmhKOE9UbHEtdUFkd3c?oc=5\" target=\"_blank\">Multi X, Skretting y Veramaris generan alianza para fortalecer suministro de omega-3 EPA+DHA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>",
+      "first_seen": "2026-12-16T08:30:00+00:00",
+      "last_seen": "2026-12-18T16:07:14+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
       "id": 2990,
       "headline": "Colusión en alimentos para salmones: TDLC multa a Biomar y Skretting por US$42,5 millones - El Mostrador",
       "story_summary": "Chile's TDLC competition tribunal imposed a US$42.5 million fine against BioMar and Skretting for colluding on salmon feed prices. The case represents a significant legal and financial penalty for the aquaculture feed suppliers in the Chilean market.",
@@ -455,6 +559,20 @@
         "controversy",
         "financial",
         "legal"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 2991,
+      "headline": "Precio de acciones, noticias, cotización e historial de BioMar Group A/S (2IT.F) - Yahoo",
+      "story_summary": "This is a Yahoo Finance page providing stock price data, news aggregation, and trading history for BioMar Group A/S listed on the Frankfurt exchange. The page serves as a financial reference tool rather than editorial coverage of the company's business or operations.",
+      "first_seen": "2026-12-18T11:01:41+00:00",
+      "last_seen": "2026-12-18T11:01:41+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
       ],
       "pickup_count": 1,
       "is_about_target_brand": true,
@@ -641,20 +759,6 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
-    },
-    {
-      "id": 2973,
-      "headline": "Multi X, Skretting y Veramaris generan alianza para fortalecer suministro de omega-3 EPA+DHA - Salmonexpert",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVZ5cG9ySVRKd2lXcjNfdm9kYUxhMWxGQjFhN1NzVlU1amVOQUtPNFFNREl3NXFESEFydUxESVA3ZzZWSlFZcHdXWUY1eFItaTRJVG0ydzVFTDMyU0wyc2tlSnZKUFhwakE4Yl83S3ZILWZXNGkzeWd5RUpsRjhuQUxocTFjMzRWeVUtcThPeUkyNW83MzY1alNiQklWRkhId0Ezckw0U19fUk9GYWRoQml2ejljbEZ6OWxyMkVkS1U2YjlyUmNZVkluVWl2MXl1YXlxa080UHhWaEsyckFqSmI4Zno3UVM2SmhKOE9UbHEtdUFkd3c?oc=5\" target=\"_blank\">Multi X, Skretting y Veramaris generan alianza para fortalecer suministro de omega-3 EPA+DHA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>",
-      "first_seen": "2026-12-16T08:30:00+00:00",
-      "last_seen": "2026-12-16T08:30:00+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "Skretting"
     },
     {
       "id": 2970,
@@ -137309,6 +137413,217 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVcwNWlteTd5SG1oVnl6WGNWb2JSTW5heV85dnVXZUItRkFINmZ2U25tZGZDVGNpMk5yTXJlMl8yVGNNQWZPWk0zZmg4aF9tUjByQkRWa0NxMERZakhGR0JmS25GSnc0YjUtZVgzdlk3WHdiVGowdW50MDBmemszczNWNXNLeEpwTGdyY1lDdkpfUDdUczdFME1BcHBwUXAxeG05Xy1jNVVVQzZWeWE5OHBPNzUzeUJrSmRfTFA4ZGdsQTdQ?oc=5\" target=\"_blank\">Skretting launches new aquafeed formulation concept</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Feed Strategy</font>"
+    },
+    {
+      "id": 879974,
+      "story_id": 2992,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc1Fmc0ZxTF90c3lBaE1ta3RtU01NRGFNMjZhWEFmRHJ6YTZPb0NmQjZPWElNclVrZEZMaWpfWnNoaXVUWUQ2VjJSRGlGdEdsYldsWXN2OGh5LU9hRFZ6b01mMlhaUVVVQ1pxdk9vZWNaM2d1SG5hSEJQSm44WnZQNGdkMjdUcGJYX2VMdllSSDlDbVQ5MW1FbzR4RHdEVU1WSXdpWFdBbFZDakU1cWRqRmlWV3V3UWdxRjNyNV8zbU1PWnlpLUE?oc=5",
+      "title": "Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case - TradingView",
+      "source_name": "TradingView",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T16:31:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOc1Fmc0ZxTF90c3lBaE1ta3RtU01NRGFNMjZhWEFmRHJ6YTZPb0NmQjZPWElNclVrZEZMaWpfWnNoaXVUWUQ2VjJSRGlGdEdsYldsWXN2OGh5LU9hRFZ6b01mMlhaUVVVQ1pxdk9vZWNaM2d1SG5hSEJQSm44WnZQNGdkMjdUcGJYX2VMdllSSDlDbVQ5MW1FbzR4RHdEVU1WSXdpWFdBbFZDakU1cWRqRmlWV3V3UWdxRjNyNV8zbU1PWnlpLUE?oc=5\" target=\"_blank\">Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 879975,
+      "story_id": 2997,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakk0ZEpXZWJnSjBlel9OTk5ES0hiNVFaRnVmR0ZvUi1kOUNuTkpaOGE4U0J1SE9NZndFM2RUUHdyUjNSaGZROHVITWphekd0UlpzZkpOXzU5Uk5HN0ppeVp3MTJKU25ieUx6RlVWYWFDOVJ5SjEwb3dJaUZPa1ZhQ1BlSjJKMUNxb2RKQ1Zua1BaeWtLb05zZWJUUjRmSXJqSVRmNUY0NV90Sl9IMkE?oc=5",
+      "title": "Chile fines Skretting and BioMar $42.5 million for price fixing - Aquafeed.com",
+      "source_name": "Aquafeed.com",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T18:47:23+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "negative",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Chile imposes major antitrust fine on aquafeed producers",
+      "key_claims": [
+        "BioMar was fined $42.5 million by Chilean authorities",
+        "The fine was for price-fixing violations",
+        "Skretting was also fined in the same enforcement action"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "legal",
+        "financial"
+      ],
+      "summary": "Chilean regulators have imposed a $42.5 million fine on BioMar and Skretting for price-fixing conduct in the aquafeed market. The enforcement action represents a significant legal and financial penalty against the company."
+    },
+    {
+      "id": 879976,
+      "story_id": 2994,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDFCMWcxcDQ0OWdyV3ktTVhZM09mVTA3YkoydTVZSTIzM3ppaWpXTHluQi1LeVBJdnkxMy1zTWpSdDI4N3Rkc0lJVkltcEE3dDZvc25vVGw2eEQzMlp2WlMzc2dNV3AwWTBfaWFiejEyb292el96RGdHRWdUdUFmN2h2X19mX0VqY3pETlFka0UyX2pFTzVSSW1WdnRvNG1CRWZnendYWlRjU1lTQ2dXOTlsQzNBdkx4ZFQ4R2d5QlRweU5kQ3c?oc=5",
+      "title": "Schouw & Co. says court fines BioMar Chile about DKK 119m in competition case - www.marketscreener.com",
+      "source_name": "www.marketscreener.com",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T16:43:04+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "negative",
+      "sentiment_confidence": 0.85,
+      "prominence": "primary",
+      "angle": "BioMar Chile hit with substantial court fine in competition case",
+      "key_claims": [
+        "A court fined BioMar Chile approximately DKK 119 million in a competition case"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "legal",
+        "financial"
+      ],
+      "summary": "Schouw & Co announced that a court has imposed a fine of approximately DKK 119 million on BioMar Chile in connection with a competition law matter. The fine represents a significant financial and legal consequence for the company's Chilean operations."
+    },
+    {
+      "id": 879977,
+      "story_id": 2993,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZDN0RlRwZlJVY2k2RV95ZXA1MUpYZmNEY1gtVFpITm8yYllOVkpoQnB6M21sTGVyd0xod1MwcWNRUFBkaklwY25QV1ZUcDlNR0dNY0R6YmRsN21MQWtTSlFpbDNYYzBGbkJoSG1iX2FoRlRyR2VFbUhEVGFSZG0wZDRDNUhiMlp6d2hNcW42UG1YTmxQeDF3Q1BmRzhBaWFqei1RNjJfOVAtZ0J4VUJqQmFkcjVqYS1nNnA4NzBrQ1hkd3dPZXNqbHVseDZuQmPSAdQBQVVfeXFMT1loS1oyZjVTZ1cxTnZ1d2d4eFVYVFNPLUQ1TnluaFUtLTNqOV9VT1dBZW9GbGYtcWNINGZqd1JMc2JENUdQR2JnUVdSN09Ka0tCRFVmVlNQbW1SdkU5V0lFQzlycWVUMlRjUUVfa2JvOUFoMHNXdkIwU19TSzVraUREbnlwQ2FkRU96VEZjQ05ZYXI3M2NKN05raE0zaXpZN1ZjUHhocWhYUjg5V0hYaF9mOW9hZzZxRWNVazY0RmMwOGI2UDlIdEsxcUhWWU1mQmotZm0?oc=5",
+      "title": "First-instance ruling in the case concerning BioMar Chile S.A. - The Manila Times",
+      "source_name": "The Manila Times",
+      "language": "en",
+      "country": "PH",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T16:35:33+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "secondary",
+      "angle": "Legal ruling issued in case involving BioMar Chile S.A.",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "A first-instance court ruling has been issued in a legal case concerning BioMar Chile S.A., a subsidiary of the aquaculture feed producer. The specific details and outcome of the ruling are not disclosed in the available headline and summary information provided by the news aggregator entry."
+    },
+    {
+      "id": 880075,
+      "story_id": 2995,
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV3liQk1MbEZFVFp2V3ZCakxLY0xNQXg2MjNuSTlzQmp2SV85M1J4YUNGWVpVeVhCc1o4SDRFcjNmcmF3cEF1RDdLT0JuUU1zZmljZTFEbjcyU1FvbXhNYkJza0tVVkJxZXZSY2RUaFZJdnV2Q3Yyd1FtNy1kLWs5bXBQMjhJMEVjUzJreEV6SGtXOEU1WFhfUjNZb25LZ2FmMGNOS2xEVUdaSnR6NDRnUHdaeWVhUnRoQ2JpZk1hQjRuSXY4OTAyeXpjb3ZWa0IteEtKM2R1bmRvcW1FM3lRZzdUS3drSmZpZXc?oc=5",
+      "title": "Un tribunal impone a BioMar Chile una multa de unos 119 millones DKK en un caso de competencia, según Schouw & Co. - MarketScreener España",
+      "source_name": "MarketScreener España",
+      "language": "es",
+      "country": "US",
+      "outlet_kind": "release",
+      "published_at": "2026-12-18T16:43:04+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "negative",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Chilean court fines BioMar Chile 119 million DKK in competition case",
+      "key_claims": [
+        "BioMar Chile has been fined approximately 119 million DKK by a Chilean court",
+        "The fine relates to a competition/antitrust case",
+        "Schouw & Co reported this development"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "legal",
+        "financial"
+      ],
+      "summary": "A Chilean court has imposed a fine of approximately 119 million DKK on BioMar Chile in a competition law case. The penalty was disclosed by parent company Schouw & Co."
+    },
+    {
+      "id": 880076,
+      "story_id": 2996,
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVGZwdGlhNkoyYlFzVldDaHdYWHlHLWxOblhjcGNtNXVOZFVaR2VnUWxLNTA1alpJX2JuZkNSaHR1azhlcnNqd3paQmlQM1dEUmlWV21EWS03SVpnUXZfVWtKRzBYcEJZSVpva3Rfd3Q3eEVlUklEUTFoV3ZiN1NhUC1lS0o0QUVMVHdxRUphM25kNkJNeEkxenRSOHJxWW1YODR4OGk4bEYtcEwwNDRjQXV5LUwxVFdvaktESXZlZ3lDa2FOMW0yYTJKSGhTY0VZeWpWSEgydmxNOU5UalBWTkZBbWc4WkY5b2QxOUt4aW5nQUxuSG1neg?oc=5",
+      "title": "Skretting y Biomar: TLDC sanciona con multa de 42,5 millones de dólares a dos productoras de alimentos para salmones por colusión - https://auroranoticias.cl/",
+      "source_name": "https://auroranoticias.cl/",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T16:43:11+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "negative",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Competition authority fines BioMar and Skretting for salmon feed collusion",
+      "key_claims": [
+        "BioMar and Skretting were fined $42.5 million by Chile's competition authority (TLDC)",
+        "The fine was imposed for collusive practices in the salmon feed market",
+        "BioMar is one of two major salmon feed producers sanctioned"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "legal",
+        "financial",
+        "controversy"
+      ],
+      "summary": "Chile's competition authority has imposed a $42.5 million fine on BioMar and Skretting for collusive conduct in the salmon feed market. The sanction represents a significant legal and financial penalty against the two major aquaculture feed producers."
+    },
+    {
+      "id": 880078,
+      "story_id": 2991,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Md1A2a3pKeWhCUWpObWhOY2ZWckg1N3B3eVdCdjNkRHRsVE1qSHIwYlRpX0ZZdlVudXR6QVR6YXUtVFZwY0MySGRvTndNRjBkR3Ixd09TbzNQYVVQRVY1eFFGdw?oc=5",
+      "title": "Precio de acciones, noticias, cotización e historial de BioMar Group A/S (2IT.F) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T11:01:41+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Stock price and trading information for BioMar Group A/S",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This is a Yahoo Finance page providing stock price data, news aggregation, and trading history for BioMar Group A/S listed on the Frankfurt exchange. The page serves as a financial reference tool rather than editorial coverage of the company's business or operations."
+    },
+    {
+      "id": 880584,
+      "story_id": 2973,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2dBRFhOVHZKVlhta1NqTDF4ZGpIdTNUZmtrWV9TSGVlVVE4T1dJendqbkxOTkptczNTUzdnMktKV1hPd0xXcUFxUVlYdHB5RTlBTWF4Zl9rckFjeTBuTGdYRXM4a2Y2RUNDTEZUQ1ZaOFlVbnExWjcyTXlXWjBpQ2FLVzRQd2poNUNsV1p6cV9VbmNaUzFzcF9VUHd5Z2JjQnlXWHcwMWkwdDUwZG1GZTQxdlRuTzIxYldLV043b09PV0tuZDZsQWtBMENJbUszaWFIeVB4Y3FOMVZTWFloTmZCcFhudw?oc=5",
+      "title": "Multi X, Skretting Chile y Veramaris establecen una alianza para fortalecer el suministro de omega-3 en salmonicultura - Mundoacuicola",
+      "source_name": "Mundoacuicola",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T16:07:14+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2dBRFhOVHZKVlhta1NqTDF4ZGpIdTNUZmtrWV9TSGVlVVE4T1dJendqbkxOTkptczNTUzdnMktKV1hPd0xXcUFxUVlYdHB5RTlBTWF4Zl9rckFjeTBuTGdYRXM4a2Y2RUNDTEZUQ1ZaOFlVbnExWjcyTXlXWjBpQ2FLVzRQd2poNUNsV1p6cV9VbmNaUzFzcF9VUHd5Z2JjQnlXWHcwMWkwdDUwZG1GZTQxdlRuTzIxYldLV043b09PV0tuZDZsQWtBMENJbUszaWFIeVB4Y3FOMVZTWFloTmZCcFhudw?oc=5\" target=\"_blank\">Multi X, Skretting Chile y Veramaris establecen una alianza para fortalecer el suministro de omega-3 en salmonicultura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
     }
   ],
   "share_of_voice": {
@@ -141058,15 +141373,15 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 20,
+        "BioMar": 27,
         "Cargill": 0,
-        "Skretting": 13
+        "Skretting": 14
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2291
+        "count": 2298
       },
       {
         "company": "Cargill",
@@ -141074,7 +141389,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1369
+        "count": 1370
       }
     ]
   }
