@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T01:11:36+00:00",
+  "generated_at": "2026-12-18T11:31:46+00:00",
   "stats": {
-    "mention_count": 3980,
+    "mention_count": 3982,
     "story_count": 2816,
-    "analyzed_count": 2288,
+    "analyzed_count": 2289,
     "off_topic_mentions": 167,
     "off_topic_stories": 97
   },
@@ -698,15 +698,15 @@
     },
     {
       "id": 2952,
-      "headline": "Skretting had three choices. Ultimately, it opted for chicken - IntraFish",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOYlZzZUNTY19lTFVZaV8zY0hHSldiWUdlLUppS3IxLTdNUVREeTByeHFWdGpSTVh1aUwyV0k5YUx6cjZTZjVPRDhLQzF5bE5qLXRmMGtQY2NtUTRwUnYwUmh6Zk9QaEJBZEpuMm5GMjFHNGtxbExiODU4TkFZZk42SDh1ckVabDRPLS0xX2hBTGJRZGJMMVJfM3M2TQ?oc=5\" target=\"_blank\">Skretting had three choices. Ultimately, it opted for chicken</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>",
-      "first_seen": "2026-12-14T06:08:10+00:00",
+      "headline": "Skretting had three choices. Ultimately, it opted for chicken. - www.intrafish.com",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWhkTlpKeEhfMHVmcmZmMC11bHZqdGVOazgzbk9fcjZUajVHRWpRbEFGSzN2Q3pDN1JFQ21QUWZRbWs2b193aWpzUTJ6TU4xMGRmUjNOOGI1QXFYUGNyMEFYTjhhNFpMVmlRRjVJNnM4YUdzS3ZJMmRVM2VoSGZNc3Q5VUUyNWxLc1FFN2NMeXV2ZkE5ZU9Pb3pQSVgzUVdHY2ZJUndB?oc=5\" target=\"_blank\">Skretting had three choices. Ultimately, it opted for chicken.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.intrafish.com</font>",
+      "first_seen": "2026-12-13T08:00:00+00:00",
       "last_seen": "2026-12-14T06:08:10+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -1672,7 +1672,7 @@
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -137137,6 +137137,54 @@
         "financial"
       ],
       "summary": "BioMar posted record Q3 earnings results, prompting the company to raise its full-year EBIT guidance. Despite the strong earnings performance, the company is managing softer volume expectations for the remainder of the fiscal year."
+    },
+    {
+      "id": 878495,
+      "story_id": 2822,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1V3ZzVuU1duYVgyN0prMUgycFhFQWZmRXhvN0ozbHc3VEg4VnFfX1dSOUF1M3cwOFFHbVNnUjB3cEluRHJ6ZlRsS19qd0RSbTVCZmlmODdpSXlyUGFVRXJCanE4aUNZeG9taXhvOFVsRllwSzRGRUZUbG9DQjVtS0tXR2ctTVkwSkxxNkY5SlNndw?oc=5",
+      "title": "SCHOUW & CO. AS N (5RF.DU) Q3 FY2026 earnings call transcript - Yahoo Finance",
+      "source_name": "Yahoo Finance",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "release",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.9,
+      "prominence": "primary",
+      "angle": "Schouw & Co Q3 FY2026 earnings call transcript",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "financial"
+      ],
+      "summary": "Schouw & Co released its Q3 FY2026 earnings call transcript on Yahoo Finance. The document provides financial results and management commentary for the company's third-quarter performance."
+    },
+    {
+      "id": 878578,
+      "story_id": 2952,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWhkTlpKeEhfMHVmcmZmMC11bHZqdGVOazgzbk9fcjZUajVHRWpRbEFGSzN2Q3pDN1JFQ21QUWZRbWs2b193aWpzUTJ6TU4xMGRmUjNOOGI1QXFYUGNyMEFYTjhhNFpMVmlRRjVJNnM4YUdzS3ZJMmRVM2VoSGZNc3Q5VUUyNWxLc1FFN2NMeXV2ZkE5ZU9Pb3pQSVgzUVdHY2ZJUndB?oc=5",
+      "title": "Skretting had three choices. Ultimately, it opted for chicken. - www.intrafish.com",
+      "source_name": "www.intrafish.com",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWhkTlpKeEhfMHVmcmZmMC11bHZqdGVOazgzbk9fcjZUajVHRWpRbEFGSzN2Q3pDN1JFQ21QUWZRbWs2b193aWpzUTJ6TU4xMGRmUjNOOGI1QXFYUGNyMEFYTjhhNFpMVmlRRjVJNnM4YUdzS3ZJMmRVM2VoSGZNc3Q5VUUyNWxLc1FFN2NMeXV2ZkE5ZU9Pb3pQSVgzUVdHY2ZJUndB?oc=5\" target=\"_blank\">Skretting had three choices. Ultimately, it opted for chicken.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.intrafish.com</font>"
     }
   ],
   "share_of_voice": {
@@ -140850,7 +140898,7 @@
       },
       {
         "week": "2026-W45",
-        "BioMar": 84,
+        "BioMar": 85,
         "Cargill": 1,
         "Skretting": 9
       },
@@ -140882,7 +140930,7 @@
         "week": "2026-W50",
         "BioMar": 11,
         "Cargill": 0,
-        "Skretting": 1
+        "Skretting": 2
       },
       {
         "week": "2026-W51",
@@ -140894,7 +140942,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2288
+        "count": 2289
       },
       {
         "company": "Cargill",
@@ -140902,7 +140950,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1367
+        "count": 1368
       }
     ]
   }
