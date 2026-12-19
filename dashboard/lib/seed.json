@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T20:22:53+00:00",
+  "generated_at": "2026-12-19T01:00:09+00:00",
   "stats": {
-    "mention_count": 3993,
-    "story_count": 2826,
-    "analyzed_count": 2297,
+    "mention_count": 3996,
+    "story_count": 2828,
+    "analyzed_count": 2299,
     "off_topic_mentions": 167,
     "off_topic_stories": 97
   },
@@ -393,6 +393,7 @@
     "heraldo.es",
     "hitra-froya.no",
     "https://auroranoticias.cl/",
+    "https://tropicalisima.cl/",
     "iLaks",
     "iSandnessjøen",
     "imarinenews.com",
@@ -446,6 +447,22 @@
   ],
   "stories": [
     {
+      "id": 2990,
+      "headline": "Colusión en alimentos para salmones: TDLC multa a Biomar y Skretting por US$42,5 millones - El Mostrador",
+      "story_summary": "Chile's TDLC competition tribunal imposed a US$42.5 million fine against BioMar and Skretting for colluding on salmon feed prices. The case represents a significant legal and financial penalty for the aquaculture feed suppliers in the Chilean market.",
+      "first_seen": "2026-12-18T15:50:08+00:00",
+      "last_seen": "2026-12-18T19:45:04+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "controversy",
+        "financial",
+        "legal"
+      ],
+      "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 2997,
       "headline": "Chile fines Skretting and BioMar $42.5 million for price fixing - Aquafeed.com",
       "story_summary": "Chilean regulators have imposed a $42.5 million fine on BioMar and Skretting for price-fixing conduct in the aquafeed market. The enforcement action represents a significant legal and financial penalty against the company.",
@@ -459,6 +476,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 2999,
+      "headline": "Chile fines Skretting and BioMar $42.5 million for price fixing - Aquafeed.com",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1czUUVWdFA5VEhuNVNRMFpocWJzN2RyVUN2bmFIcllvR2NTMG14SXdaMlB2OXZQUUZNRG1hTFllcndTbWNTREZuSUJraDZiNUVwcFZncmxHTHB1aUtBUWFEZTNLMDdId3VudlhOdW1TQk10MElKNzZFNWlWQU1kd3NTa3JveGZZbXE0ZGNXOGVmWVd1SXZCVXdNdjh0RGR1YjJz?oc=5\" target=\"_blank\">Chile fines Skretting and BioMar $42.5 million for price fixing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aquafeed.com</font>",
+      "first_seen": "2026-12-18T18:37:20+00:00",
+      "last_seen": "2026-12-18T18:37:20+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
     },
     {
       "id": 2996,
@@ -523,12 +554,13 @@
     {
       "id": 2992,
       "headline": "Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case - TradingView",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOc1Fmc0ZxTF90c3lBaE1ta3RtU01NRGFNMjZhWEFmRHJ6YTZPb0NmQjZPWElNclVrZEZMaWpfWnNoaXVUWUQ2VjJSRGlGdEdsYldsWXN2OGh5LU9hRFZ6b01mMlhaUVVVQ1pxdk9vZWNaM2d1SG5hSEJQSm44WnZQNGdkMjdUcGJYX2VMdllSSDlDbVQ5MW1FbzR4RHdEVU1WSXdpWFdBbFZDakU1cWRqRmlWV3V3UWdxRjNyNV8zbU1PWnlpLUE?oc=5\" target=\"_blank\">Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "story_summary": "Aktieselskabet Schouw & Co, the parent company of BioMar Group, has been issued a DKK 119 million fine in connection with a matter involving BioMar's Chilean operations. The fine represents a significant financial and legal development for the company.",
       "first_seen": "2026-12-18T16:31:00+00:00",
       "last_seen": "2026-12-18T16:31:00+00:00",
-      "primary_sentiment": "neutral",
+      "primary_sentiment": "negative",
       "risk_flags": [
-        "none"
+        "financial",
+        "legal"
       ],
       "pickup_count": 1,
       "is_about_target_brand": true,
@@ -547,22 +579,6 @@
       "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
-    },
-    {
-      "id": 2990,
-      "headline": "Colusión en alimentos para salmones: TDLC multa a Biomar y Skretting por US$42,5 millones - El Mostrador",
-      "story_summary": "Chile's TDLC competition tribunal imposed a US$42.5 million fine against BioMar and Skretting for colluding on salmon feed prices. The case represents a significant legal and financial penalty for the aquaculture feed suppliers in the Chilean market.",
-      "first_seen": "2026-12-18T15:50:08+00:00",
-      "last_seen": "2026-12-18T15:50:08+00:00",
-      "primary_sentiment": "negative",
-      "risk_flags": [
-        "controversy",
-        "financial",
-        "legal"
-      ],
-      "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "BioMar"
     },
     {
       "id": 2991,
@@ -30141,6 +30157,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Cargill"
+    },
+    {
+      "id": 2998,
+      "headline": "NovoNutrients partners up on its pathway to commercialization - Global Seafood Alliance",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1QxUWF4M1J5cHZfeTFJMUkzOXVrUHItVnVEVUc4RTc2NEFpM1pDQzVkdVVkYVZkbW5zWkNaSV9rd3k1UUd4a0wtZFFoeUpKU1BTUHEwdWttMjZfU08yYVdSczFlQUEwVTBwOU03QVRHSTBicjFIcENFeDZfb2RHam5OU0FBMEhHbjNBVUVaTjlQenNnaVRtU1pJbzRBVmNPMVFJ?oc=5\" target=\"_blank\">NovoNutrients partners up on its pathway to commercialization</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Seafood Alliance</font>",
+      "first_seen": "2020-11-16T08:00:00+00:00",
+      "last_seen": "2020-11-16T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
     },
     {
       "id": 949,
@@ -137427,16 +137457,20 @@
       "matched_keyword": "BioMar",
       "company": "BioMar",
       "is_about_target_brand": true,
-      "sentiment": "neutral",
-      "sentiment_confidence": 0.0,
-      "prominence": "passing",
-      "angle": "",
-      "key_claims": [],
+      "sentiment": "negative",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Schouw & Co faces significant financial penalty in BioMar Chile matter",
+      "key_claims": [
+        "Aktieselskabet Schouw & Co is facing a DKK 119 million fine",
+        "The fine relates to a BioMar Chile case"
+      ],
       "people_quoted": [],
       "risk_flags": [
-        "none"
+        "financial",
+        "legal"
       ],
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOc1Fmc0ZxTF90c3lBaE1ta3RtU01NRGFNMjZhWEFmRHJ6YTZPb0NmQjZPWElNclVrZEZMaWpfWnNoaXVUWUQ2VjJSRGlGdEdsYldsWXN2OGh5LU9hRFZ6b01mMlhaUVVVQ1pxdk9vZWNaM2d1SG5hSEJQSm44WnZQNGdkMjdUcGJYX2VMdllSSDlDbVQ5MW1FbzR4RHdEVU1WSXdpWFdBbFZDakU1cWRqRmlWV3V3UWdxRjNyNV8zbU1PWnlpLUE?oc=5\" target=\"_blank\">Aktieselskabet Schouw & Co. Faces DKK 119M Fine in BioMar Chile Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+      "summary": "Aktieselskabet Schouw & Co, the parent company of BioMar Group, has been issued a DKK 119 million fine in connection with a matter involving BioMar's Chilean operations. The fine represents a significant financial and legal development for the company."
     },
     {
       "id": 879975,
@@ -137624,6 +137658,85 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2dBRFhOVHZKVlhta1NqTDF4ZGpIdTNUZmtrWV9TSGVlVVE4T1dJendqbkxOTkptczNTUzdnMktKV1hPd0xXcUFxUVlYdHB5RTlBTWF4Zl9rckFjeTBuTGdYRXM4a2Y2RUNDTEZUQ1ZaOFlVbnExWjcyTXlXWjBpQ2FLVzRQd2poNUNsV1p6cV9VbmNaUzFzcF9VUHd5Z2JjQnlXWHcwMWkwdDUwZG1GZTQxdlRuTzIxYldLV043b09PV0tuZDZsQWtBMENJbUszaWFIeVB4Y3FOMVZTWFloTmZCcFhudw?oc=5\" target=\"_blank\">Multi X, Skretting Chile y Veramaris establecen una alianza para fortalecer el suministro de omega-3 en salmonicultura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 881061,
+      "story_id": 2990,
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDhNcXUtZ0FIVmlHUEJScmlJTHZ3Y0hqcUFNYnRvTjg1LUtIOU1CUGlfenRwN1R6WXhaMjJidE02dTJzeVk2NjRnYVdralJaWERIZWl1Q0U1UzlCeVBCX3N4c3h0endLZWRWQm9oUWFWOURGSXdDV0RadXctaFIwYS1JWXRBOW51ZVVhTEJWXzg3Q3JKZjJReWdadmNTa2JqMWY5Mklfdlc3SXlpLVIxejdodTRremdNVzh5dXl4VElpY3FZRnBMUmJPRHIzdVFFM2pJc29QQWE?oc=5",
+      "title": "Colusión en la industria del salmón: TDLC multa a Biomar y Skretting con US$42,5 millones por fijar precios - https://tropicalisima.cl/",
+      "source_name": "https://tropicalisima.cl/",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T19:45:04+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "negative",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "TDLC fines BioMar and Skretting US$42.5M for price-fixing collusion",
+      "key_claims": [
+        "BioMar was fined by TDLC (Chilean competition tribunal) for price-fixing",
+        "Skretting was also fined by TDLC for the same price-fixing violation",
+        "The combined fine against both companies totaled US$42.5 million",
+        "The case involves collusion in the salmon feed industry"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "legal",
+        "financial",
+        "controversy"
+      ],
+      "summary": "Chile's TDLC (competition tribunal) has imposed a US$42.5 million fine against BioMar and Skretting for price-fixing collusion in the salmon feed industry. The enforcement action represents a significant legal and financial penalty for anticompetitive conduct in the aquaculture sector."
+    },
+    {
+      "id": 881268,
+      "story_id": 2999,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1czUUVWdFA5VEhuNVNRMFpocWJzN2RyVUN2bmFIcllvR2NTMG14SXdaMlB2OXZQUUZNRG1hTFllcndTbWNTREZuSUJraDZiNUVwcFZncmxHTHB1aUtBUWFEZTNLMDdId3VudlhOdW1TQk10MElKNzZFNWlWQU1kd3NTa3JveGZZbXE0ZGNXOGVmWVd1SXZCVXdNdjh0RGR1YjJz?oc=5",
+      "title": "Chile fines Skretting and BioMar $42.5 million for price fixing - Aquafeed.com",
+      "source_name": "Aquafeed.com",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T18:37:20+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1czUUVWdFA5VEhuNVNRMFpocWJzN2RyVUN2bmFIcllvR2NTMG14SXdaMlB2OXZQUUZNRG1hTFllcndTbWNTREZuSUJraDZiNUVwcFZncmxHTHB1aUtBUWFEZTNLMDdId3VudlhOdW1TQk10MElKNzZFNWlWQU1kd3NTa3JveGZZbXE0ZGNXOGVmWVd1SXZCVXdNdjh0RGR1YjJz?oc=5\" target=\"_blank\">Chile fines Skretting and BioMar $42.5 million for price fixing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aquafeed.com</font>"
+    },
+    {
+      "id": 881317,
+      "story_id": 2998,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1QxUWF4M1J5cHZfeTFJMUkzOXVrUHItVnVEVUc4RTc2NEFpM1pDQzVkdVVkYVZkbW5zWkNaSV9rd3k1UUd4a0wtZFFoeUpKU1BTUHEwdWttMjZfU08yYVdSczFlQUEwVTBwOU03QVRHSTBicjFIcENFeDZfb2RHam5OU0FBMEhHbjNBVUVaTjlQenNnaVRtU1pJbzRBVmNPMVFJ?oc=5",
+      "title": "NovoNutrients partners up on its pathway to commercialization - Global Seafood Alliance",
+      "source_name": "Global Seafood Alliance",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2020-11-16T08:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1QxUWF4M1J5cHZfeTFJMUkzOXVrUHItVnVEVUc4RTc2NEFpM1pDQzVkdVVkYVZkbW5zWkNaSV9rd3k1UUd4a0wtZFFoeUpKU1BTUHEwdWttMjZfU08yYVdSczFlQUEwVTBwOU03QVRHSTBicjFIcENFeDZfb2RHam5OU0FBMEhHbjNBVUVaTjlQenNnaVRtU1pJbzRBVmNPMVFJ?oc=5\" target=\"_blank\">NovoNutrients partners up on its pathway to commercialization</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Seafood Alliance</font>"
     }
   ],
   "share_of_voice": {
@@ -139557,7 +139670,7 @@
         "week": "2020-W47",
         "BioMar": 2,
         "Cargill": 1,
-        "Skretting": 1
+        "Skretting": 2
       },
       {
         "week": "2020-W48",
@@ -141373,15 +141486,15 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 27,
+        "BioMar": 28,
         "Cargill": 0,
-        "Skretting": 14
+        "Skretting": 15
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2298
+        "count": 2299
       },
       {
         "company": "Cargill",
@@ -141389,7 +141502,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1370
+        "count": 1372
       }
     ]
   }
