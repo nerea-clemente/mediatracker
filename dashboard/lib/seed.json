@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T11:00:45+00:00",
+  "generated_at": "2026-12-20T15:21:50+00:00",
   "stats": {
-    "mention_count": 4016,
-    "story_count": 2845,
-    "analyzed_count": 2306,
-    "off_topic_mentions": 168,
-    "off_topic_stories": 96
+    "mention_count": 4021,
+    "story_count": 2850,
+    "analyzed_count": 2310,
+    "off_topic_mentions": 170,
+    "off_topic_stories": 98
   },
   "outlets": [
     ".: El Sol de Margarita :.",
@@ -447,6 +447,35 @@
   ],
   "stories": [
     {
+      "id": 3021,
+      "headline": "Fôrgiganter bøtelagt for omfattende prisfiksing - iLaks",
+      "story_summary": "Major aquaculture feed producers, including BioMar, have been penalized for involvement in an extensive price-fixing scheme. The article reports on regulatory enforcement action against feed industry giants for anticompetitive conduct.",
+      "first_seen": "2026-12-20T15:17:22+00:00",
+      "last_seen": "2026-12-20T15:17:22+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "financial",
+        "legal"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3020,
+      "headline": "Giganter dømt i kartellsak – Bergens-selskap tystet - Finansavisen",
+      "story_summary": "A cartel case has resulted in convictions for large companies, with a Bergen-based firm declining to comment. The article mentions BioMar only incidentally in relation to broader industry or competitive dynamics.",
+      "first_seen": "2026-12-20T12:42:07+00:00",
+      "last_seen": "2026-12-20T12:42:07+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": false,
+      "company": "BioMar"
+    },
+    {
       "id": 3016,
       "headline": "Brukte et helt år på det de senere klarte på fire døgn - vol.no",
       "story_summary": "The article discusses a contrast between time spent on a task over a full year versus accomplishing similar work in four days. BioMar is mentioned but appears to be incidental to the main narrative about operational efficiency or process improvement in the aquaculture sector.",
@@ -473,6 +502,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 3019,
+      "headline": "Gráfico de rentabilidades estacionales de BIO Mar 2027 500.000 call (BIO270319C00500000) - Yahoo",
+      "story_summary": "This article is a financial options trading chart from Yahoo Finance displaying seasonal return patterns for a BIO Mar 2027 call option contract. The content is technical market data unrelated to BioMar Group, the aquaculture feed producer based in Aarhus, Denmark.",
+      "first_seen": "2026-12-19T19:28:15+00:00",
+      "last_seen": "2026-12-19T19:28:15+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": false,
+      "company": "BioMar"
     },
     {
       "id": 3007,
@@ -1177,6 +1220,20 @@
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3018,
+      "headline": "'Who wants to be first mover?': Feed giants urge industry to act fast on GMO shift - IntraFish",
+      "story_summary": "Feed industry leaders, including BioMar, are calling on the aquaculture sector to accelerate its adoption of GMO feed ingredients. The article frames this as a competitive opportunity, with executives positioning early movers as advantaged.",
+      "first_seen": "2026-12-02T08:00:00+00:00",
+      "last_seen": "2026-12-02T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "exec_statement"
       ],
       "pickup_count": 1,
       "is_about_target_brand": true,
@@ -6817,6 +6874,20 @@
       "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 3017,
+      "headline": "XI Congreso Nacional de Acuicultura suma nuevos auspiciadores y consolida respaldo de la industria - Mundoacuicola",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2Y5Z3VBdXFPd2NmdkVDNHRBQjIxcURQTktxY2RRUXNyWlJnSlFWd2w1QlhkazlhV2RhcHJIUnNDSkRYN2p1bEhDLUtZTHZOb3dyMkRiRlFHZjBuaFZmaE1OWlJvVnJ3VmxweTF4amF2RmlsejlrNDVtdTdPcWdMWFQ1Y2tBR3NsbjJ1YXBiV2g5dG1fX3dIZm9JNG5KcFB1dEVSR1ppbm9MT3NobGs3cW9VOG8xQzg1c3psdml5a0ZLWmdiUkMwMV9mMHk?oc=5\" target=\"_blank\">XI Congreso Nacional de Acuicultura suma nuevos auspiciadores y consolida respaldo de la industria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>",
+      "first_seen": "2026-06-29T07:00:00+00:00",
+      "last_seen": "2026-06-29T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
     },
     {
       "id": 1908,
@@ -138458,6 +138529,133 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQN2xMVDV5NjFTelRxZjQ4LTVJUFF0OTJKd2ZoVVBDZktpaE11Y2xtX1NmNzBlZ2hKUUNDbVB6T2ZsRXc4N3dLV0FBN3E0dG5RanFqTjBrOVZiZkVGbDNjVVc1RFJXekRhVUhMRGh2aFdjVDBma1g0b1ljb3JNZlJsT1NaRQ?oc=5\" target=\"_blank\">Using prebiotics with salmon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">intrafish.com</font>"
+    },
+    {
+      "id": 886930,
+      "story_id": 3018,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFdMTjVHUjZ2N2VUWFN2TW9ET3NvTDdla2NYcW16bFpCbVBKVjRiQTFVeGlQZ1ZIRVJHTGlJbTZHREF2Y1p0eHhHZUg2YVF3OGZ3ZndkMEgyR0o5ZG13bF9FTEVKMmJkZW1UNjZMVmZDZjZkM2RwT1k5YjY1cFdQYVhMMGl4czRHY3IzaXhDT3A5UmlPTGhBYVV3RFFyYy15QjFrSVRIOGEtQmpqMENlQ3BTSVVfd1E1TVFnQ25R?oc=5",
+      "title": "'Who wants to be first mover?': Feed giants urge industry to act fast on GMO shift - IntraFish",
+      "source_name": "IntraFish",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "secondary",
+      "angle": "Feed industry leaders encourage rapid adoption of GMO feed ingredients.",
+      "key_claims": [
+        "BioMar is among feed giants urging faster industry action on GMO shift",
+        "The company frames GMO adoption as a competitive first-mover opportunity"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "exec_statement"
+      ],
+      "summary": "Feed industry leaders, including BioMar, are calling on the aquaculture sector to accelerate its adoption of GMO feed ingredients. The article frames this as a competitive opportunity, with executives positioning early movers as advantaged."
+    },
+    {
+      "id": 886988,
+      "story_id": 3021,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRV29aYVpFMkVkbE9VTzhBWHF2Wm43Z0lYRW9VUkh2dHJwVXlGMk4tX2luRU4zLTNGSjBNeHNlcWxxWWNGMXVQSGhiQkFQZjJ4X2tYc2gzbDExa0xJaFVuaXZ6Nk4wYjJBYWZad1hGTGZrd28?oc=5",
+      "title": "Fôrgiganter bøtelagt for omfattende prisfiksing - iLaks",
+      "source_name": "iLaks",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-20T15:17:22+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "negative",
+      "sentiment_confidence": 0.95,
+      "prominence": "primary",
+      "angle": "Feed giants penalized for extensive price fixing",
+      "key_claims": [
+        "BioMar was among major feed companies fined for price-fixing",
+        "The price-fixing scheme was described as comprehensive"
+      ],
+      "people_quoted": [],
+      "risk_flags": [
+        "legal",
+        "financial"
+      ],
+      "summary": "Major aquaculture feed producers, including BioMar, have been penalized for involvement in an extensive price-fixing scheme. The article reports on regulatory enforcement action against feed industry giants for anticompetitive conduct."
+    },
+    {
+      "id": 886989,
+      "story_id": 3020,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOam80RzNmRVA4X21ldW5ZY25TQjg1NjJBTWpCc0RQM3c5aDlMYzNQckRfLXIxV3pHNGlFUlY3Q1E1WmdpdFhvS1RJS3I4dW1Sb05XcFg2bGJVdkh6WFhGb0Y4NFN6MmNuMV9Hem9yVzRKMW1qYnhuWE9HUW1OZkoxb3hEOE91b2V3VDVFWHplQ0dzRng4bDNLbnpra0E3Tml3RXctMERB?oc=5",
+      "title": "Giganter dømt i kartellsak – Bergens-selskap tystet - Finansavisen",
+      "source_name": "Finansavisen",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-20T12:42:07+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.85,
+      "prominence": "passing",
+      "angle": "Giants convicted in cartel case; Bergen company remains silent",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "A cartel case has resulted in convictions for large companies, with a Bergen-based firm declining to comment. The article mentions BioMar only incidentally in relation to broader industry or competitive dynamics."
+    },
+    {
+      "id": 887194,
+      "story_id": 3019,
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aN1NpVUV6NlFIV1YyOTZiUDZmNXdqYW1CaUtqUDd3QWYxMlhVeDNrZVBRRU5jdzNTclM3Q2dFbkpRZlcxYVc4Z0pxX0diS3RWM0tPdlFKOWdKREdyWEsybWgwUlRCQlVkaml6YndxcWlLUGs4?oc=5",
+      "title": "Gráfico de rentabilidades estacionales de BIO Mar 2027 500.000 call (BIO270319C00500000) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-19T19:28:15+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": false,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial options chart for ticker BIO Mar call option",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "This article is a financial options trading chart from Yahoo Finance displaying seasonal return patterns for a BIO Mar 2027 call option contract. The content is technical market data unrelated to BioMar Group, the aquaculture feed producer based in Aarhus, Denmark."
+    },
+    {
+      "id": 887720,
+      "story_id": 3017,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2Y5Z3VBdXFPd2NmdkVDNHRBQjIxcURQTktxY2RRUXNyWlJnSlFWd2w1QlhkazlhV2RhcHJIUnNDSkRYN2p1bEhDLUtZTHZOb3dyMkRiRlFHZjBuaFZmaE1OWlJvVnJ3VmxweTF4amF2RmlsejlrNDVtdTdPcWdMWFQ1Y2tBR3NsbjJ1YXBiV2g5dG1fX3dIZm9JNG5KcFB1dEVSR1ppbm9MT3NobGs3cW9VOG8xQzg1c3psdml5a0ZLWmdiUkMwMV9mMHk?oc=5",
+      "title": "XI Congreso Nacional de Acuicultura suma nuevos auspiciadores y consolida respaldo de la industria - Mundoacuicola",
+      "source_name": "Mundoacuicola",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-06-29T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2Y5Z3VBdXFPd2NmdkVDNHRBQjIxcURQTktxY2RRUXNyWlJnSlFWd2w1QlhkazlhV2RhcHJIUnNDSkRYN2p1bEhDLUtZTHZOb3dyMkRiRlFHZjBuaFZmaE1OWlJvVnJ3VmxweTF4amF2RmlsejlrNDVtdTdPcWdMWFQ1Y2tBR3NsbjJ1YXBiV2g5dG1fX3dIZm9JNG5KcFB1dEVSR1ppbm9MT3NobGs3cW9VOG8xQzg1c3psdml5a0ZLWmdiUkMwMV9mMHk?oc=5\" target=\"_blank\">XI Congreso Nacional de Acuicultura suma nuevos auspiciadores y consolida respaldo de la industria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
     }
   ],
   "share_of_voice": {
@@ -142065,7 +142263,7 @@
         "week": "2026-W27",
         "BioMar": 100,
         "Cargill": 0,
-        "Skretting": 10
+        "Skretting": 11
       },
       {
         "week": "2026-W28",
@@ -142195,7 +142393,7 @@
       },
       {
         "week": "2026-W49",
-        "BioMar": 35,
+        "BioMar": 36,
         "Cargill": 0,
         "Skretting": 1
       },
@@ -142207,7 +142405,7 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 32,
+        "BioMar": 35,
         "Cargill": 0,
         "Skretting": 16
       }
@@ -142215,7 +142413,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2306
+        "count": 2310
       },
       {
         "company": "Cargill",
@@ -142223,7 +142421,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1384
+        "count": 1385
       }
     ]
   }
