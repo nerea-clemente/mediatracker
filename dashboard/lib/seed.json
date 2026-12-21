@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T19:50:39+00:00",
+  "generated_at": "2026-12-21T00:53:31+00:00",
   "stats": {
-    "mention_count": 4021,
-    "story_count": 2850,
-    "analyzed_count": 2310,
+    "mention_count": 4024,
+    "story_count": 2852,
+    "analyzed_count": 2312,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
   },
@@ -591,6 +591,48 @@
       "company": "Skretting"
     },
     {
+      "id": 2981,
+      "headline": "Schouw & Co A/S (SCHOC.XD) stock price, news, quote and history - Yahoo Finance UK",
+      "story_summary": "This is a Yahoo Finance UK listing page for Schouw & Co A/S, providing stock price, historical data, and news aggregation for the company. The page is a standard financial data portal with no editorial analysis or reporting of company-specific developments.",
+      "first_seen": "2026-12-16T08:53:08+00:00",
+      "last_seen": "2026-12-18T18:30:09+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 3,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3023,
+      "headline": "Gráfico de rentabilidades estacionales de Schouw & Co A/S (5RF.DU) - Yahoo",
+      "story_summary": "Yahoo Finance publishes a seasonal return chart for Schouw & Co A/S shares (ticker 5RF.DU). The article is a data visualization tool showing historical performance patterns without editorial commentary or claims about the company itself.",
+      "first_seen": "2026-12-18T18:30:09+00:00",
+      "last_seen": "2026-12-18T18:30:09+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3022,
+      "headline": "Skretting, BioMar hit with $42.5m in fines in Chilean salmon feed price-fixing case - Undercurrent News",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPYnBVY0QxaHlDYm5TTGdoQWdGRDlkdkZFbE9kVzVlQmdXMU4yRFM2NHYzZXBGLXVZTVBGdUwwRTdUUWdDQmRkdno2R2RUMGVkTkdFazdVUUhGbkIxU1U1Sk1HS08zV29kZDRIaHNTQ2VmZWs3TFpWT0xGTUY4eFdFR3JGWWZ1WC14VGt1eTJQelVMV1RhY2JxTlA0Um1DTG9QaHN1OTJRSndOUVlPQ1c2ZEhWa1pQcWhsYnowWTJfMW5RYWxS?oc=5\" target=\"_blank\">Skretting, BioMar hit with $42.5m in fines in Chilean salmon feed price-fixing case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Undercurrent News</font>",
+      "first_seen": "2026-12-18T18:04:00+00:00",
+      "last_seen": "2026-12-18T18:04:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
       "id": 2996,
       "headline": "Skretting y Biomar: TLDC sanciona con multa de 42,5 millones de dólares a dos productoras de alimentos para salmones por colusión - https://auroranoticias.cl/",
       "story_summary": "Chile's competition authority has imposed a $42.5 million fine on BioMar and Skretting for collusive conduct in the salmon feed market. The sanction represents a significant legal and financial penalty against the two major aquaculture feed producers.",
@@ -802,20 +844,6 @@
         "none"
       ],
       "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 2981,
-      "headline": "Schouw & Co A/S (SCHOC.XD) stock price, news, quote and history - Yahoo Finance UK",
-      "story_summary": "This is a Yahoo Finance UK listing page for Schouw & Co A/S, providing stock price, historical data, and news aggregation for the company. The page is a standard financial data portal with no editorial analysis or reporting of company-specific developments.",
-      "first_seen": "2026-12-16T08:53:08+00:00",
-      "last_seen": "2026-12-16T20:43:45+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -138656,6 +138684,78 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2Y5Z3VBdXFPd2NmdkVDNHRBQjIxcURQTktxY2RRUXNyWlJnSlFWd2w1QlhkazlhV2RhcHJIUnNDSkRYN2p1bEhDLUtZTHZOb3dyMkRiRlFHZjBuaFZmaE1OWlJvVnJ3VmxweTF4amF2RmlsejlrNDVtdTdPcWdMWFQ1Y2tBR3NsbjJ1YXBiV2g5dG1fX3dIZm9JNG5KcFB1dEVSR1ppbm9MT3NobGs3cW9VOG8xQzg1c3psdml5a0ZLWmdiUkMwMV9mMHk?oc=5\" target=\"_blank\">XI Congreso Nacional de Acuicultura suma nuevos auspiciadores y consolida respaldo de la industria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 889342,
+      "story_id": 2981,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iaV9lbjJGMXpScnhxQjlqZmNrV0NGR0dLY2tPUlNPbGJtb1IxeWRPVEpOMnVQOG8xZnM4VnVJNmt0dkRzbzlSTWhCZ2JhNjBuVU16anZYWEd6QjJLbFN6OExmanE?oc=5",
+      "title": "Schouw & Co A/S (5RF.DU) Seasonal returns chart - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T18:30:09+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Financial data visualization of seasonal returns chart",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance UK publishes a seasonal returns chart for Schouw & Co A/S stock (5RF.DU). The article is a data-driven financial tool rather than news or analysis about the company's operations or performance."
+    },
+    {
+      "id": 889382,
+      "story_id": 3023,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKdHRTY1lmZU52Z2VlckRGM1ZHUkkxMnF0VUhRLV9zeFdta3hfWFRINDJVbjE0anF1WEItdjl6bENlNDlwVzFOOHVjc2FiN0g0ODdmcHVqaTZlbVkxRExtSUdJSEM?oc=5",
+      "title": "Gráfico de rentabilidades estacionales de Schouw & Co A/S (5RF.DU) - Yahoo",
+      "source_name": "Yahoo",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T18:30:09+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.95,
+      "prominence": "passing",
+      "angle": "Seasonal return chart for Schouw & Co stock",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "Yahoo Finance publishes a seasonal return chart for Schouw & Co A/S shares (ticker 5RF.DU). The article is a data visualization tool showing historical performance patterns without editorial commentary or claims about the company itself."
+    },
+    {
+      "id": 889441,
+      "story_id": 3022,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYnBVY0QxaHlDYm5TTGdoQWdGRDlkdkZFbE9kVzVlQmdXMU4yRFM2NHYzZXBGLXVZTVBGdUwwRTdUUWdDQmRkdno2R2RUMGVkTkdFazdVUUhGbkIxU1U1Sk1HS08zV29kZDRIaHNTQ2VmZWs3TFpWT0xGTUY4eFdFR3JGWWZ1WC14VGt1eTJQelVMV1RhY2JxTlA0Um1DTG9QaHN1OTJRSndOUVlPQ1c2ZEhWa1pQcWhsYnowWTJfMW5RYWxS?oc=5",
+      "title": "Skretting, BioMar hit with $42.5m in fines in Chilean salmon feed price-fixing case - Undercurrent News",
+      "source_name": "Undercurrent News",
+      "language": "en",
+      "country": "GB",
+      "outlet_kind": "press",
+      "published_at": "2026-12-18T18:04:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPYnBVY0QxaHlDYm5TTGdoQWdGRDlkdkZFbE9kVzVlQmdXMU4yRFM2NHYzZXBGLXVZTVBGdUwwRTdUUWdDQmRkdno2R2RUMGVkTkdFazdVUUhGbkIxU1U1Sk1HS08zV29kZDRIaHNTQ2VmZWs3TFpWT0xGTUY4eFdFR3JGWWZ1WC14VGt1eTJQelVMV1RhY2JxTlA0Um1DTG9QaHN1OTJRSndOUVlPQ1c2ZEhWa1pQcWhsYnowWTJfMW5RYWxS?oc=5\" target=\"_blank\">Skretting, BioMar hit with $42.5m in fines in Chilean salmon feed price-fixing case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Undercurrent News</font>"
     }
   ],
   "share_of_voice": {
@@ -142405,15 +142505,15 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 35,
+        "BioMar": 37,
         "Cargill": 0,
-        "Skretting": 16
+        "Skretting": 17
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2310
+        "count": 2312
       },
       {
         "company": "Cargill",
@@ -142421,7 +142521,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1385
+        "count": 1386
       }
     ]
   }
