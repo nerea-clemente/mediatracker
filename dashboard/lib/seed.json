@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T22:52:16+00:00",
+  "generated_at": "2026-12-22T02:59:44+00:00",
   "stats": {
-    "mention_count": 4046,
-    "story_count": 2868,
+    "mention_count": 4047,
+    "story_count": 2869,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -446,6 +446,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3040,
+      "headline": "BioMar Group A/S (BIOMAC.XD) options chain - Yahoo Finance Australia",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE56Q1d5ejdTblZfYWhsZVZPSGh1YkdWcy1Bdm9USkJSV3NfcDBYSTB1cWVzZ1RvTFB5S2pGU2xuWFJQN2Y4QnVxeHA3ZnAzZ3BfamlJTTlTRTFuTEh6ZHlxMDJzRQ?oc=5\" target=\"_blank\">BioMar Group A/S (BIOMAC.XD) options chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>",
+      "first_seen": "2026-12-21T20:53:52+00:00",
+      "last_seen": "2026-12-21T20:53:52+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 3039,
       "headline": "Chile upholds USD 42.5 million in fines against BioMar, Skretting over price fixing - SeafoodSource",
@@ -139533,6 +139547,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemVKN2hrMXJXcnYtaE9MWTczOTJFWm1pT0VTbzhnUl96Y01lTUc2MDMzYWhMTlo5VVVzMXFZRW5JVEhhRWIxeG1vc1FUam1tVGNSTEd3Uy1KdEl0akhDLWtLaUZrVnc3bFFReVlfek5JRS04aVcxcFRUd2dldDRPU2NsMjBTSk1uWHF3OHZhQ1JRU0hzVk5ST2lyNngxOFBEYzJuNHFYRnR4dU44TkxJaWdBWEM3Ymk1Ni1PVjhETFY0VlpaSFU0T01LTkFqb0JPTDIxOUx3?oc=5\" target=\"_blank\">Precision nutrition: Advancing salmon nutrition from essential nitrogen to effective energy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aquafeed.com</font>"
+    },
+    {
+      "id": 892819,
+      "story_id": 3040,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56Q1d5ejdTblZfYWhsZVZPSGh1YkdWcy1Bdm9USkJSV3NfcDBYSTB1cWVzZ1RvTFB5S2pGU2xuWFJQN2Y4QnVxeHA3ZnAzZ3BfamlJTTlTRTFuTEh6ZHlxMDJzRQ?oc=5",
+      "title": "BioMar Group A/S (BIOMAC.XD) options chain - Yahoo Finance Australia",
+      "source_name": "Yahoo Finance Australia",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-21T20:53:52+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE56Q1d5ejdTblZfYWhsZVZPSGh1YkdWcy1Bdm9USkJSV3NfcDBYSTB1cWVzZ1RvTFB5S2pGU2xuWFJQN2Y4QnVxeHA3ZnAzZ3BfamlJTTlTRTFuTEh6ZHlxMDJzRQ?oc=5\" target=\"_blank\">BioMar Group A/S (BIOMAC.XD) options chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>"
     }
   ],
   "share_of_voice": {
@@ -143288,7 +143326,7 @@
       },
       {
         "week": "2026-W52",
-        "BioMar": 12,
+        "BioMar": 13,
         "Cargill": 0,
         "Skretting": 3
       }
@@ -143296,7 +143334,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2328
+        "count": 2329
       },
       {
         "company": "Cargill",
