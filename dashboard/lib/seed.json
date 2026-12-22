@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T17:00:46+00:00",
+  "generated_at": "2026-12-22T21:16:06+00:00",
   "stats": {
-    "mention_count": 4056,
-    "story_count": 2875,
+    "mention_count": 4057,
+    "story_count": 2876,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -446,6 +446,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3047,
+      "headline": "Schouw & Co A/S Market Cap – OMXCOP:SCHO - TradingView",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBmMlg3U2ZwNWYtdFB1YVNEZTVVd0RKb0ZfWGxlWWM2MFJtS3FKRXJHb085QTBpbEc3U044b1BzUUVvS0M3ZXA5VUduTXZzZmhOSmV4TW1sbVNvTUFVc2dvMURtNXoyN2h4eFRSWGF0OFVQYkhrbFlISkpR?oc=5\" target=\"_blank\">Schouw & Co A/S Market Cap – OMXCOP:SCHO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "first_seen": "2026-12-22T17:49:27+00:00",
+      "last_seen": "2026-12-22T17:49:27+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 3046,
       "headline": "BioMar Group A/S Market Cap – TURQUOISE:BIOMAC - TradingView",
@@ -139871,6 +139885,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEdhRS14SFpMUUtiRjl0dll5S3pDR09YRHNIdEJlVkcxdHJYbE9lSkx5Vm1QTFlTMjhuODUxSGdScldzclhqZU9wNWo2R2h0STc1eWhvVHdGdldGVWlDSmJTUnE1WU1paWVzMXNwZGMtanVOcTNLZkJ4VjF1QkZ4YUs0VjBaWjQ4dGhCY1YwZnF4RkUyM3VDTVNBTkJLWmdlc1E?oc=5\" target=\"_blank\">Cargill sees algae playing big role in Ewos' future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">intrafish.com</font>"
+    },
+    {
+      "id": 896219,
+      "story_id": 3047,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmMlg3U2ZwNWYtdFB1YVNEZTVVd0RKb0ZfWGxlWWM2MFJtS3FKRXJHb085QTBpbEc3U044b1BzUUVvS0M3ZXA5VUduTXZzZmhOSmV4TW1sbVNvTUFVc2dvMURtNXoyN2h4eFRSWGF0OFVQYkhrbFlISkpR?oc=5",
+      "title": "Schouw & Co A/S Market Cap – OMXCOP:SCHO - TradingView",
+      "source_name": "TradingView",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-22T17:49:27+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBmMlg3U2ZwNWYtdFB1YVNEZTVVd0RKb0ZfWGxlWWM2MFJtS3FKRXJHb085QTBpbEc3U044b1BzUUVvS0M3ZXA5VUduTXZzZmhOSmV4TW1sbVNvTUFVc2dvMURtNXoyN2h4eFRSWGF0OFVQYkhrbFlISkpR?oc=5\" target=\"_blank\">Schouw & Co A/S Market Cap – OMXCOP:SCHO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
     }
   ],
   "share_of_voice": {
@@ -143626,7 +143664,7 @@
       },
       {
         "week": "2026-W52",
-        "BioMar": 19,
+        "BioMar": 20,
         "Cargill": 0,
         "Skretting": 3
       }
@@ -143634,7 +143672,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2335
+        "count": 2336
       },
       {
         "company": "Cargill",
