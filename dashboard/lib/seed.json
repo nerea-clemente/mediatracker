@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T02:59:44+00:00",
+  "generated_at": "2026-12-22T12:54:31+00:00",
   "stats": {
-    "mention_count": 4047,
-    "story_count": 2869,
+    "mention_count": 4050,
+    "story_count": 2871,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -446,6 +446,34 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3042,
+      "headline": "(+) Vil trolig anke millionbot - Kyst.no",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5ieW54NnRIc1hKcGM1RnpiZWM2QkJ1THl2LXpyb1FOckxtSDgwbVlZazU5YUhSZFI1WktEcnFjWWd1U1NSNXZWX2JDcEJmLXpadHZBdXJ2SkJ5Ql9JRWQ5Sks5SWwyWnl1SHlzRW1HWFF6ZFYxYjFLN0poMA?oc=5\" target=\"_blank\">(+) Vil trolig anke millionbot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kyst.no</font>",
+      "first_seen": "2026-12-22T11:37:47+00:00",
+      "last_seen": "2026-12-22T11:37:47+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3041,
+      "headline": "BioMar Chile plans to appeal against price-fixing conviction and $17m fine - Fishfarming expert",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTWFpNHRkQko2Rm5DMHQyR2QtNU1hSHpJM2JIOWJxaXJiTHU4YjI4OGF3aDVWTENMVkhPRmNBTkZiM2l0anhXd0J6WFVnNjR0bWtXRXlCZExxYm8xUGpMQ3ctTUpQWFl5VVdia1c5aS1OaVFRaGdmQlVUNmRkQWpwbTljeWJFV1Z0YUotdjFUQmU5M1k2N0I3MkpLU05NdGRMY1lwTmxFU29BR1RndHlxd0k3Z1dUQTU0NWoydm1wV2tnSTJhbzFBVU9Wd2FuOERYSmh4d2FnaFBrd0plQUJIQ19jU1IyUEpNb3BuVW1xZ3BsejkwaUJxbTlFNA?oc=5\" target=\"_blank\">BioMar Chile plans to appeal against price-fixing conviction and $17m fine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fishfarming expert</font>",
+      "first_seen": "2026-12-22T10:07:11+00:00",
+      "last_seen": "2026-12-22T10:07:11+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 3040,
       "headline": "BioMar Group A/S (BIOMAC.XD) options chain - Yahoo Finance Australia",
@@ -25184,7 +25212,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -139571,6 +139599,78 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE56Q1d5ejdTblZfYWhsZVZPSGh1YkdWcy1Bdm9USkJSV3NfcDBYSTB1cWVzZ1RvTFB5S2pGU2xuWFJQN2Y4QnVxeHA3ZnAzZ3BfamlJTTlTRTFuTEh6ZHlxMDJzRQ?oc=5\" target=\"_blank\">BioMar Group A/S (BIOMAC.XD) options chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>"
+    },
+    {
+      "id": 893852,
+      "story_id": 3041,
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTWFpNHRkQko2Rm5DMHQyR2QtNU1hSHpJM2JIOWJxaXJiTHU4YjI4OGF3aDVWTENMVkhPRmNBTkZiM2l0anhXd0J6WFVnNjR0bWtXRXlCZExxYm8xUGpMQ3ctTUpQWFl5VVdia1c5aS1OaVFRaGdmQlVUNmRkQWpwbTljeWJFV1Z0YUotdjFUQmU5M1k2N0I3MkpLU05NdGRMY1lwTmxFU29BR1RndHlxd0k3Z1dUQTU0NWoydm1wV2tnSTJhbzFBVU9Wd2FuOERYSmh4d2FnaFBrd0plQUJIQ19jU1IyUEpNb3BuVW1xZ3BsejkwaUJxbTlFNA?oc=5",
+      "title": "BioMar Chile plans to appeal against price-fixing conviction and $17m fine - Fishfarming expert",
+      "source_name": "Fish Farming Expert",
+      "language": "en",
+      "country": "GB",
+      "outlet_kind": "press",
+      "published_at": "2026-12-22T10:07:11+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTWFpNHRkQko2Rm5DMHQyR2QtNU1hSHpJM2JIOWJxaXJiTHU4YjI4OGF3aDVWTENMVkhPRmNBTkZiM2l0anhXd0J6WFVnNjR0bWtXRXlCZExxYm8xUGpMQ3ctTUpQWFl5VVdia1c5aS1OaVFRaGdmQlVUNmRkQWpwbTljeWJFV1Z0YUotdjFUQmU5M1k2N0I3MkpLU05NdGRMY1lwTmxFU29BR1RndHlxd0k3Z1dUQTU0NWoydm1wV2tnSTJhbzFBVU9Wd2FuOERYSmh4d2FnaFBrd0plQUJIQ19jU1IyUEpNb3BuVW1xZ3BsejkwaUJxbTlFNA?oc=5\" target=\"_blank\">BioMar Chile plans to appeal against price-fixing conviction and $17m fine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fishfarming expert</font>"
+    },
+    {
+      "id": 893952,
+      "story_id": 3042,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ieW54NnRIc1hKcGM1RnpiZWM2QkJ1THl2LXpyb1FOckxtSDgwbVlZazU5YUhSZFI1WktEcnFjWWd1U1NSNXZWX2JDcEJmLXpadHZBdXJ2SkJ5Ql9JRWQ5Sks5SWwyWnl1SHlzRW1HWFF6ZFYxYjFLN0poMA?oc=5",
+      "title": "(+) Vil trolig anke millionbot - Kyst.no",
+      "source_name": "Kyst.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-22T11:37:47+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5ieW54NnRIc1hKcGM1RnpiZWM2QkJ1THl2LXpyb1FOckxtSDgwbVlZazU5YUhSZFI1WktEcnFjWWd1U1NSNXZWX2JDcEJmLXpadHZBdXJ2SkJ5Ql9JRWQ5Sks5SWwyWnl1SHlzRW1HWFF6ZFYxYjFLN0poMA?oc=5\" target=\"_blank\">(+) Vil trolig anke millionbot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kyst.no</font>"
+    },
+    {
+      "id": 894729,
+      "story_id": 548,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFZpWm9PNThoOGhaclRhMjhYX2ZnYk5ubGxBN25UamVleHpjSWZMLU9yX1lpTE1ob3ZDOGNDekZuOWc5bnVudVJmcE93QlVxZEtrYlFmMTNObHF5SXlxUFowcnk0ZDVVLTl5a1ozMW1BcEQ4bVVma0g5R3F6bC14QzhXX2Uxb0xwX2xXUV9XeFh3d1pkOEExWHNQLXJKRkNPbkFGWVRnQVJKTV9naUxOVnVwMnNDb1E1NVFmZnBZcEtpUHVjRHc?oc=5",
+      "title": "Skretting Chile entregó reconocimiento a cinco empresas por destacados resultados productivos - Mundoacuicola",
+      "source_name": "Mundoacuicola",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2023-04-21T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFZpWm9PNThoOGhaclRhMjhYX2ZnYk5ubGxBN25UamVleHpjSWZMLU9yX1lpTE1ob3ZDOGNDekZuOWc5bnVudVJmcE93QlVxZEtrYlFmMTNObHF5SXlxUFowcnk0ZDVVLTl5a1ozMW1BcEQ4bVVma0g5R3F6bC14QzhXX2Uxb0xwX2xXUV9XeFh3d1pkOEExWHNQLXJKRkNPbkFGWVRnQVJKTV9naUxOVnVwMnNDb1E1NVFmZnBZcEtpUHVjRHc?oc=5\" target=\"_blank\">Skretting Chile entregó reconocimiento a cinco empresas por destacados resultados productivos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
     }
   ],
   "share_of_voice": {
@@ -142194,7 +142294,7 @@
         "week": "2023-W16",
         "BioMar": 3,
         "Cargill": 0,
-        "Skretting": 6
+        "Skretting": 7
       },
       {
         "week": "2023-W17",
@@ -143326,7 +143426,7 @@
       },
       {
         "week": "2026-W52",
-        "BioMar": 13,
+        "BioMar": 15,
         "Cargill": 0,
         "Skretting": 3
       }
@@ -143334,7 +143434,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2329
+        "count": 2331
       },
       {
         "company": "Cargill",
@@ -143342,7 +143442,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1391
+        "count": 1392
       }
     ]
   }
