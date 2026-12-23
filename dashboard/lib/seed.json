@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T01:56:41+00:00",
+  "generated_at": "2026-12-23T12:34:52+00:00",
   "stats": {
-    "mention_count": 4059,
+    "mention_count": 4061,
     "story_count": 2878,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
@@ -465,12 +465,12 @@
       "headline": "Capitalización bursátil de Schouw & Co: HAN:5RF - TradingView",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFB1NGVZOVRCRzhxeHQ5VWFtZEF4WUpGSFZ5OTFDVjhfVEdCaUFvOFpsV3FsdFNXZ1VYeUljUkYtck1xc29kMzcwVGJFVEpzNk1LaWFsUGF0V3Y3dXVhMU53QW96UWRBYTVXeW9CWk8wSEp3WVE?oc=5\" target=\"_blank\">Capitalización bursátil de Schouw & Co: HAN:5RF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
       "first_seen": "2026-12-22T16:13:42+00:00",
-      "last_seen": "2026-12-22T16:13:42+00:00",
+      "last_seen": "2026-12-22T16:49:47+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -6221,15 +6221,15 @@
     },
     {
       "id": 2118,
-      "headline": "BioMar Group A/S (BIOMAR.CO) latest press releases and corporate news - Yahoo Finance UK",
-      "story_summary": "This is a Yahoo Finance UK page aggregating BioMar Group A/S press releases and corporate news updates. The page serves as a news hub for the company's public announcements and financial disclosures without offering editorial analysis or commentary.",
-      "first_seen": "2026-08-03T19:55:56+00:00",
+      "headline": "BioMar Group A/S (BIOMAR.CO) latest stock news and headlines - Yahoo Finance UK",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KOWZibzlid2NrdmN4Z3BZekNTS3U1VUF5cmticGZiMUhxVXlZNzR0T3hVaXY3QW15bG9ockdrQmNYM3NuYndnYk9ON1BRVmZXX0FTcGFUZGd5NHlIZnNr?oc=5\" target=\"_blank\">BioMar Group A/S (BIOMAR.CO) latest stock news and headlines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
+      "first_seen": "2026-07-30T05:58:17+00:00",
       "last_seen": "2026-08-06T13:48:39+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -139985,6 +139985,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFB1NGVZOVRCRzhxeHQ5VWFtZEF4WUpGSFZ5OTFDVjhfVEdCaUFvOFpsV3FsdFNXZ1VYeUljUkYtck1xc29kMzcwVGJFVEpzNk1LaWFsUGF0V3Y3dXVhMU53QW96UWRBYTVXeW9CWk8wSEp3WVE?oc=5\" target=\"_blank\">Capitalización bursátil de Schouw & Co: HAN:5RF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 897843,
+      "story_id": 2118,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KOWZibzlid2NrdmN4Z3BZekNTS3U1VUF5cmticGZiMUhxVXlZNzR0T3hVaXY3QW15bG9ockdrQmNYM3NuYndnYk9ON1BRVmZXX0FTcGFUZGd5NHlIZnNr?oc=5",
+      "title": "BioMar Group A/S (BIOMAR.CO) latest stock news and headlines - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-07-30T05:58:17+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KOWZibzlid2NrdmN4Z3BZekNTS3U1VUF5cmticGZiMUhxVXlZNzR0T3hVaXY3QW15bG9ockdrQmNYM3NuYndnYk9ON1BRVmZXX0FTcGFUZGd5NHlIZnNr?oc=5\" target=\"_blank\">BioMar Group A/S (BIOMAR.CO) latest stock news and headlines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>"
+    },
+    {
+      "id": 898255,
+      "story_id": 3049,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OQURBM19Fb2dmYTJXSUtZUTU2VTVEa0V0QV9wbzhWM0RGNU9fd3JFN3JXanhBSGkxbTZMSzdxRE1ueHFoQnlQaExCYjh6R25YM0dzUHByTzlKSVdqSENIa1pDVm9NTURuY25LUEgtZk5lZmZGYU5DVA?oc=5",
+      "title": "Capitalización bursátil de Schouw & Co A/S: OMXCOP:SCHO - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-22T16:49:47+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5OQURBM19Fb2dmYTJXSUtZUTU2VTVEa0V0QV9wbzhWM0RGNU9fd3JFN3JXanhBSGkxbTZMSzdxRE1ueHFoQnlQaExCYjh6R25YM0dzUHByTzlKSVdqSENIa1pDVm9NTURuY25LUEgtZk5lZmZGYU5DVA?oc=5\" target=\"_blank\">Capitalización bursátil de Schouw & Co A/S: OMXCOP:SCHO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
     }
   ],
   "share_of_voice": {
@@ -143614,7 +143662,7 @@
       },
       {
         "week": "2026-W31",
-        "BioMar": 13,
+        "BioMar": 14,
         "Cargill": 3,
         "Skretting": 11
       },
@@ -143740,7 +143788,7 @@
       },
       {
         "week": "2026-W52",
-        "BioMar": 21,
+        "BioMar": 22,
         "Cargill": 0,
         "Skretting": 3
       }
@@ -143748,7 +143796,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2338
+        "count": 2340
       },
       {
         "company": "Cargill",
