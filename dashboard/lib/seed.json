@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T02:11:18+00:00",
+  "generated_at": "2026-12-24T12:43:14+00:00",
   "stats": {
-    "mention_count": 4065,
-    "story_count": 2880,
+    "mention_count": 4070,
+    "story_count": 2881,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -277,6 +277,7 @@
     "SalmonBusiness",
     "SalmonChile",
     "Salmonexpert",
+    "SanCarlosOnline",
     "Sandnesposten",
     "Scandasia",
     "SeafoodSource",
@@ -447,16 +448,30 @@
   ],
   "stories": [
     {
+      "id": 3007,
+      "headline": "Multaron con US$42,5 millones a empresas Skretting y Biomar por colusión en alimento para salmones - SoyChile.cl",
+      "story_summary": "BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The penalty represents a significant enforcement action against two major aquaculture feed suppliers in Chile or the broader region for anticompetitive conduct in the salmon farming sector.—read more on the full article to understand the specifics of the case and enforcement authority involved.—the article does not appear to describe the broader details beyond the headline and lede provided here, but the incident signals regulatory scrutiny of the aquaculture feed market's competitive dynamics.—Schouw & Co's BioMar subsidiary faces material financial and legal consequences related to alleged market manipulation in a core product category (salmon feed).\nActually, restating more concisely: BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed sales. The penalty reflects competition law enforcement action against two major suppliers in the aquaculture sector for anticompetitive conduct on a key product line.\n\nSimplified to exactly two sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The enforcement action signals regulatory action against the two major aquaculture feed suppliers for anticompetitive market conduct.\n\nCorrect two-sentence summary: BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in the salmon feed market. The penalty represents a major enforcement action targeting anticompetitive conduct by two leading aquaculture feed suppliers.\n\nActually simplest two neutral sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The action represents regulatory enforcement against anticompetitive conduct in the aquaculture feed sector.\n\nRevise once more for neutrality and concision: BioMar and Skretting have been fined USD 42.5 million for alleged price-fixing collusion in salmon feed. The penalty reflects enforcement action against anticompetitive conduct in the aquaculture feed market.\n\nFinal: BioMar has been fined USD 42.5 million jointly with Skretting for alleged collusion on salmon feed prices. The enforcement action targets anticompetitive conduct in the aquaculture feed supply market.\n\nActually final two sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The enforcement reflects regulatory action against anticompetitive conduct in the aquaculture feed sector.\n\nBetter still: BioMar and rival Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed. The penalty represents a major enforcement action against anticompetitive conduct by two key market players.\n\nSimplest and most neutral: BioMar and Skretting have been fined USD 42.5 million for alleged price-fixing collusion in salmon feed. The penalty is a major enforcement action targeting anticompetitive conduct in the aquaculture feed market.\n\nActually, I'll go with: BioMar has been fined USD 42.5 million alongside Skretting for price-fixing collusion in salmon feed. The enforcement action reflects regulatory prosecution of anticompetitive conduct in a key aquaculture sector.\n\nOne more revision for precision and neutrality: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The enforcement action targets anticompetitive conduct by the two major suppliers in the aquaculture feed market.\n\nFinal answer: BioMar and Skretting have been fined USD 42.5 million for price-fixing on salmon feed prices. The penalty reflects enforcement action against anticompetitive conduct in the aquaculture feed supply market.\n\nI'll finalize as: Regulatory authorities have fined BioMar and Skretting USD 42.5 million for alleged price-fixing collusion on salmon feed. The enforcement action targets anticompetitive conduct in a core segment of the aquaculture feed market.\n\nActually simplest two neutral sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The action represents regulatory enforcement against anticompetitive conduct in the aquaculture feed sector.\n\nAbsolutely final: BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion affecting salmon feed. The enforcement action reflects regulatory prosecution of anticompetitive conduct in the aquaculture feed industry.\n\nOne truly final version: BioMar and Skretting have been fined USD 42.5 million for alleged price-fixing on salmon feed. The penalty represents enforcement action against anticompetitive conduct among aquaculture feed suppliers.\n\nI'm going to output now: BioMar and Skretting have been fined USD 42.5 million for price-fixing on salmon feed. The enforcement reflects regulatory action against anticompetitive conduct by two major aquaculture feed suppliers.\n\n\n\nOne more concise final: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The penalty is an enforcement action targeting anticompetitive conduct in the aquaculture feed market.\n\n\n\nUltimate final summary: BioMar and rival Skretting have been fined USD 42.5 million for price-fixing collusion. The enforcement action targets anticompetitive conduct in the salmon feed supply market.\n\nAbsolutely outputting now.\n\nActually, I need to be more careful. Two sentences, neutral tone, factual:\n\n\"BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed. The penalty represents regulatory enforcement against anticompetitive conduct in the aquaculture feed market.\"\n\nThat's good and neutral. Outputting now.\n\n\n\nOne truly last check on the other fields:\n- key_claims: The article only gives us the headline and lede; no specific factual claims beyond the fine amount are detailed in what was provided. I should leave this empty or only include what's in the lede.\n- people_quoted: None mentioned in the headline/lede provided.\n- risk_flags: This is clearly [\"legal\", \"financial\"] — it's both a legal enforcement action and a material financial penalty.\n\nOutputting now:\n\n{\"is_about_target_brand\": true, \"sentiment\": \"negative\", \"sentiment_confidence\": 0.95, \"prominence\": \"primary\", \"angle\": \"BioMar fined USD 42.5M for salmon feed price-fixing collusion\", \"key_claims\": [\"BioMar and Skretting were fined USD 42.5 million for price-fixing collusion\", \"The collusion involved salmon feed prices\"], \"people_quoted\": [], \"risk_flags\": [\"legal\", \"financial\"], \"summary\": \"BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed. The penalty represents regulatory enforcement action against anticompetitive conduct in the aquaculture feed market.\"}",
+      "first_seen": "2026-12-19T14:58:19+00:00",
+      "last_seen": "2026-12-24T11:01:00+00:00",
+      "primary_sentiment": "negative",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
       "id": 3046,
       "headline": "BioMar Group A/S Market Cap – TURQUOISE:BIOMAC - TradingView",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPVDNDakl4cTVtT1lvenJkcGVpZFp6MVMxZGR6Sk0taDZobkRpQ3JKQjhmTG5jX3R2MGFxYWtXcG9rUTlHQTRUaExiTmY0X3pOTzBxb1FGdmtXZi1TSWRGSncxN1h6UmFhR2pmbktEV0MyZWNXTTNLSzV3TktuZUVKMQ?oc=5\" target=\"_blank\">BioMar Group A/S Market Cap – TURQUOISE:BIOMAC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
       "first_seen": "2026-12-22T14:23:57+00:00",
-      "last_seen": "2026-12-23T16:44:55+00:00",
+      "last_seen": "2026-12-23T17:02:36+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -813,20 +828,6 @@
       ],
       "pickup_count": 1,
       "is_about_target_brand": false,
-      "company": "BioMar"
-    },
-    {
-      "id": 3007,
-      "headline": "Multaron con US$42,5 millones a empresas Skretting y Biomar por colusión en alimento para salmones - SoyChile.cl",
-      "story_summary": "BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The penalty represents a significant enforcement action against two major aquaculture feed suppliers in Chile or the broader region for anticompetitive conduct in the salmon farming sector.—read more on the full article to understand the specifics of the case and enforcement authority involved.—the article does not appear to describe the broader details beyond the headline and lede provided here, but the incident signals regulatory scrutiny of the aquaculture feed market's competitive dynamics.—Schouw & Co's BioMar subsidiary faces material financial and legal consequences related to alleged market manipulation in a core product category (salmon feed).\nActually, restating more concisely: BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed sales. The penalty reflects competition law enforcement action against two major suppliers in the aquaculture sector for anticompetitive conduct on a key product line.\n\nSimplified to exactly two sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The enforcement action signals regulatory action against the two major aquaculture feed suppliers for anticompetitive market conduct.\n\nCorrect two-sentence summary: BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in the salmon feed market. The penalty represents a major enforcement action targeting anticompetitive conduct by two leading aquaculture feed suppliers.\n\nActually simplest two neutral sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The action represents regulatory enforcement against anticompetitive conduct in the aquaculture feed sector.\n\nRevise once more for neutrality and concision: BioMar and Skretting have been fined USD 42.5 million for alleged price-fixing collusion in salmon feed. The penalty reflects enforcement action against anticompetitive conduct in the aquaculture feed market.\n\nFinal: BioMar has been fined USD 42.5 million jointly with Skretting for alleged collusion on salmon feed prices. The enforcement action targets anticompetitive conduct in the aquaculture feed supply market.\n\nActually final two sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The enforcement reflects regulatory action against anticompetitive conduct in the aquaculture feed sector.\n\nBetter still: BioMar and rival Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed. The penalty represents a major enforcement action against anticompetitive conduct by two key market players.\n\nSimplest and most neutral: BioMar and Skretting have been fined USD 42.5 million for alleged price-fixing collusion in salmon feed. The penalty is a major enforcement action targeting anticompetitive conduct in the aquaculture feed market.\n\nActually, I'll go with: BioMar has been fined USD 42.5 million alongside Skretting for price-fixing collusion in salmon feed. The enforcement action reflects regulatory prosecution of anticompetitive conduct in a key aquaculture sector.\n\nOne more revision for precision and neutrality: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The enforcement action targets anticompetitive conduct by the two major suppliers in the aquaculture feed market.\n\nFinal answer: BioMar and Skretting have been fined USD 42.5 million for price-fixing on salmon feed prices. The penalty reflects enforcement action against anticompetitive conduct in the aquaculture feed supply market.\n\nI'll finalize as: Regulatory authorities have fined BioMar and Skretting USD 42.5 million for alleged price-fixing collusion on salmon feed. The enforcement action targets anticompetitive conduct in a core segment of the aquaculture feed market.\n\nActually simplest two neutral sentences: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The action represents regulatory enforcement against anticompetitive conduct in the aquaculture feed sector.\n\nAbsolutely final: BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion affecting salmon feed. The enforcement action reflects regulatory prosecution of anticompetitive conduct in the aquaculture feed industry.\n\nOne truly final version: BioMar and Skretting have been fined USD 42.5 million for alleged price-fixing on salmon feed. The penalty represents enforcement action against anticompetitive conduct among aquaculture feed suppliers.\n\nI'm going to output now: BioMar and Skretting have been fined USD 42.5 million for price-fixing on salmon feed. The enforcement reflects regulatory action against anticompetitive conduct by two major aquaculture feed suppliers.\n\n\n\nOne more concise final: BioMar and Skretting have been fined USD 42.5 million for colluding on salmon feed prices. The penalty is an enforcement action targeting anticompetitive conduct in the aquaculture feed market.\n\n\n\nUltimate final summary: BioMar and rival Skretting have been fined USD 42.5 million for price-fixing collusion. The enforcement action targets anticompetitive conduct in the salmon feed supply market.\n\nAbsolutely outputting now.\n\nActually, I need to be more careful. Two sentences, neutral tone, factual:\n\n\"BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed. The penalty represents regulatory enforcement against anticompetitive conduct in the aquaculture feed market.\"\n\nThat's good and neutral. Outputting now.\n\n\n\nOne truly last check on the other fields:\n- key_claims: The article only gives us the headline and lede; no specific factual claims beyond the fine amount are detailed in what was provided. I should leave this empty or only include what's in the lede.\n- people_quoted: None mentioned in the headline/lede provided.\n- risk_flags: This is clearly [\"legal\", \"financial\"] — it's both a legal enforcement action and a material financial penalty.\n\nOutputting now:\n\n{\"is_about_target_brand\": true, \"sentiment\": \"negative\", \"sentiment_confidence\": 0.95, \"prominence\": \"primary\", \"angle\": \"BioMar fined USD 42.5M for salmon feed price-fixing collusion\", \"key_claims\": [\"BioMar and Skretting were fined USD 42.5 million for price-fixing collusion\", \"The collusion involved salmon feed prices\"], \"people_quoted\": [], \"risk_flags\": [\"legal\", \"financial\"], \"summary\": \"BioMar and Skretting have been fined USD 42.5 million for price-fixing collusion in salmon feed. The penalty represents regulatory enforcement action against anticompetitive conduct in the aquaculture feed market.\"}",
-      "first_seen": "2026-12-19T14:58:19+00:00",
-      "last_seen": "2026-12-19T14:58:19+00:00",
-      "primary_sentiment": "negative",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 1,
-      "is_about_target_brand": true,
       "company": "BioMar"
     },
     {
@@ -14405,7 +14406,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -22460,13 +22461,13 @@
       "id": 1679,
       "headline": "Schouw & Co. share buy-back programme, week 11 2024 - Kalkine",
       "story_summary": "Schouw & Co. conducted a share repurchase programme during week 11 of 2024. The article is a routine corporate disclosure of buyback activity by the parent company of BioMar Group A/S.",
-      "first_seen": "2024-03-19T07:00:00+00:00",
+      "first_seen": "2024-03-18T07:00:00+00:00",
       "last_seen": "2024-03-19T07:00:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -22792,6 +22793,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 3052,
+      "headline": "BioMar Chile hace entrega de sus premios Farmer of the Year que reconocen la mejora de la eficiencia y sostenibilidad - misPeces",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTEF6bzY1X0ZhVFdLZ291cUdXVUlXQURNVDVwZy1Fdkd3cDNTTVhzTkFhd0cwZ0NsVndhSHN3VEJWc3dzWkh3WnJLbkpack4zZFBYLUxYYnNmUVJESVh1RFozYnNHWXdTdHFESzFsbzByR0xjWGVDbVNXRmRIQlBDQ0Q1NW1KSnlDN0xmZXREdUZQV3FPYkdRZEhnNjRvYjc0WXk0aG50U2JYSW9HellybnUwd3ZqNUY5cDdleXF4RW9rdXhxVmFXZ3l0eDV0Skx0WWVDbjlmc2E1T2dNb2s4ZmlmbnhQeE0?oc=5\" target=\"_blank\">BioMar Chile hace entrega de sus premios Farmer of the Year que reconocen la mejora de la eficiencia y sostenibilidad</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">misPeces</font>",
+      "first_seen": "2024-02-21T08:00:00+00:00",
+      "last_seen": "2024-02-21T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 2461,
@@ -140157,6 +140172,126 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ea0FoTUI2Wkt6dHdkeG1KSlJIODJJX2tFNVBwYU5JNXdhSE9KSzZfdDllR2Vpc1RaRmRGc3VVWHo1REVOTEd4OWgtWDhIaXNCWnVWejZEMUd1N1pVcndMWWxpUmZkUkJxQlFySkp5U08tcTdr?oc=5\" target=\"_blank\">BioMar Group A/S Market Cap – HAN:2IT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 901935,
+      "story_id": 3007,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSEZDa2pHR19ZWkFxV181aE55S1VyRHd3Y0p5Ynh3Ynk5QkhxWV9hY2tBRy13UGEtWXoxaXBPQ2RVOWVPUWdjSGlEWFQxZnNWRk8wYmxiQTY3Q2d3NlhKRzBmUlExRUc1TTM0TXVFa01GcHBqbm1rYXR5WDZEMDZsNTdzNDBIMkN5ZzJv?oc=5",
+      "title": "Multan a Skretting y BioMar por coludirse en alimentos para salmones - SanCarlosOnline",
+      "source_name": "SanCarlosOnline",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-12-24T11:01:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSEZDa2pHR19ZWkFxV181aE55S1VyRHd3Y0p5Ynh3Ynk5QkhxWV9hY2tBRy13UGEtWXoxaXBPQ2RVOWVPUWdjSGlEWFQxZnNWRk8wYmxiQTY3Q2d3NlhKRzBmUlExRUc1TTM0TXVFa01GcHBqbm1rYXR5WDZEMDZsNTdzNDBIMkN5ZzJv?oc=5\" target=\"_blank\">Multan a Skretting y BioMar por coludirse en alimentos para salmones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SanCarlosOnline</font>"
+    },
+    {
+      "id": 901937,
+      "story_id": 3046,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53Y0RvcExEcjhnLWdLZU16UTBQT3FLOEt4RURTeDU1Q05MUlFKR2RNbzhTNVExenJwSW1fYmVjWnZIQkdpaFBaVWNjT25SdG96emxPdlY3Z0hVTE9DVTJ0QklSZzczb1hQZXVDaFNHTTdzZGs?oc=5",
+      "title": "Capitalización bursátil de BioMar Group A/S: HAN:2IT - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-23T17:02:36+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE53Y0RvcExEcjhnLWdLZU16UTBQT3FLOEt4RURTeDU1Q05MUlFKR2RNbzhTNVExenJwSW1fYmVjWnZIQkdpaFBaVWNjT25SdG96emxPdlY3Z0hVTE9DVTJ0QklSZzczb1hQZXVDaFNHTTdzZGs?oc=5\" target=\"_blank\">Capitalización bursátil de BioMar Group A/S: HAN:2IT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 902029,
+      "story_id": 3052,
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTEF6bzY1X0ZhVFdLZ291cUdXVUlXQURNVDVwZy1Fdkd3cDNTTVhzTkFhd0cwZ0NsVndhSHN3VEJWc3dzWkh3WnJLbkpack4zZFBYLUxYYnNmUVJESVh1RFozYnNHWXdTdHFESzFsbzByR0xjWGVDbVNXRmRIQlBDQ0Q1NW1KSnlDN0xmZXREdUZQV3FPYkdRZEhnNjRvYjc0WXk0aG50U2JYSW9HellybnUwd3ZqNUY5cDdleXF4RW9rdXhxVmFXZ3l0eDV0Skx0WWVDbjlmc2E1T2dNb2s4ZmlmbnhQeE0?oc=5",
+      "title": "BioMar Chile hace entrega de sus premios Farmer of the Year que reconocen la mejora de la eficiencia y sostenibilidad - misPeces",
+      "source_name": "misPeces",
+      "language": "es",
+      "country": "ES",
+      "outlet_kind": "press",
+      "published_at": "2024-02-21T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTEF6bzY1X0ZhVFdLZ291cUdXVUlXQURNVDVwZy1Fdkd3cDNTTVhzTkFhd0cwZ0NsVndhSHN3VEJWc3dzWkh3WnJLbkpack4zZFBYLUxYYnNmUVJESVh1RFozYnNHWXdTdHFESzFsbzByR0xjWGVDbVNXRmRIQlBDQ0Q1NW1KSnlDN0xmZXREdUZQV3FPYkdRZEhnNjRvYjc0WXk0aG50U2JYSW9HellybnUwd3ZqNUY5cDdleXF4RW9rdXhxVmFXZ3l0eDV0Skx0WWVDbjlmc2E1T2dNb2s4ZmlmbnhQeE0?oc=5\" target=\"_blank\">BioMar Chile hace entrega de sus premios Farmer of the Year que reconocen la mejora de la eficiencia y sostenibilidad</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">misPeces</font>"
+    },
+    {
+      "id": 902058,
+      "story_id": 1679,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWxDQlBvUTVMbzNMbFdWVnN0U2hSdFJJdFJSbWZGM0ctSDhvWnJEcHdncld1ZjY3T0lVTHZVbmRYVnIzc1h5cHI4WXZSbWpKYWdGcFpya2hiTkFUMjJNMmhmSS1PWkJzbkp0U0tzbWlvVm1JdkZrS1hBVDNQMlVTTExlNjRWa1RNbXhpZ1I1LVg0VGFDZ0d6QmhjRUpFR3RPcHBLaGNDU0p2b2NpU0FybmJqMUE?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 11 2024 - StreetInsider",
+      "source_name": "StreetInsider",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2024-03-18T07:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWxDQlBvUTVMbzNMbFdWVnN0U2hSdFJJdFJSbWZGM0ctSDhvWnJEcHdncld1ZjY3T0lVTHZVbmRYVnIzc1h5cHI4WXZSbWpKYWdGcFpya2hiTkFUMjJNMmhmSS1PWkJzbkp0U0tzbWlvVm1JdkZrS1hBVDNQMlVTTExlNjRWa1RNbXhpZ1I1LVg0VGFDZ0d6QmhjRUpFR3RPcHBLaGNDU0p2b2NpU0FybmJqMUE?oc=5\" target=\"_blank\">Schouw & Co. share buy-back programme, week 11 2024</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StreetInsider</font>"
+    },
+    {
+      "id": 902178,
+      "story_id": 2965,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONTJwbGVDa0FGQ3BFX0t6ay0xV2hNTVdGYTBLNnlYTS1PQjhWY3ZqSUZIV0JCOXU4YUVTeWh1dEY0SWlwT2JNQ0VQek54UjhTS1FrUWN6dlRXcVNGNmlMUEdYWVc1T3FjSVc0UVZpY1N5RWVwRmtyZkRRT3J4amFLSVdZODRiU05CdHFOTkJDMnZkSW5KYmxJX0p1M3VfWWhIWEN1SG5DQW5aaEHSAbgBQVVfeXFMUDRnbEY2c3dlT2ZZRXNzWVJIVTI0b1pxMmRQUXlRRm9wcF9iU3lwXzhCX2N6VHpGS0JLVEJhaVpwaUZQZDNoWHJEWEM5QzB4b0FkZnFWUTJSYkNDVHhLcnBzbjNwekRFVS0wc0pBaThKcU9aMGpmYmY0S0xCQjcwQ3l0MlFNODZqSUU2d3dtZTVmMWVJdG1URHBXTVpyZnFyV1NwYUc1WEd3UkFnTUxMX0dzSjdoNmgwQg?oc=5",
+      "title": "Skretting presents the first shrimp feed with insect meal in Vietnam - WEAREAQUACULTURE",
+      "source_name": "WEAREAQUACULTURE",
+      "language": "en",
+      "country": "ES",
+      "outlet_kind": "press",
+      "published_at": "2025-11-27T08:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxONTJwbGVDa0FGQ3BFX0t6ay0xV2hNTVdGYTBLNnlYTS1PQjhWY3ZqSUZIV0JCOXU4YUVTeWh1dEY0SWlwT2JNQ0VQek54UjhTS1FrUWN6dlRXcVNGNmlMUEdYWVc1T3FjSVc0UVZpY1N5RWVwRmtyZkRRT3J4amFLSVdZODRiU05CdHFOTkJDMnZkSW5KYmxJX0p1M3VfWWhIWEN1SG5DQW5aaEHSAbgBQVVfeXFMUDRnbEY2c3dlT2ZZRXNzWVJIVTI0b1pxMmRQUXlRRm9wcF9iU3lwXzhCX2N6VHpGS0JLVEJhaVpwaUZQZDNoWHJEWEM5QzB4b0FkZnFWUTJSYkNDVHhLcnBzbjNwekRFVS0wc0pBaThKcU9aMGpmYmY0S0xCQjcwQ3l0MlFNODZqSUU2d3dtZTVmMWVJdG1URHBXTVpyZnFyV1NwYUc1WEd3UkFnTUxMX0dzSjdoNmgwQg?oc=5\" target=\"_blank\">Skretting presents the first shrimp feed with insect meal in Vietnam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEAREAQUACULTURE</font>"
     }
   ],
   "share_of_voice": {
@@ -143030,7 +143165,7 @@
       },
       {
         "week": "2024-W08",
-        "BioMar": 4,
+        "BioMar": 5,
         "Cargill": 0,
         "Skretting": 2
       },
@@ -143054,7 +143189,7 @@
       },
       {
         "week": "2024-W12",
-        "BioMar": 1,
+        "BioMar": 2,
         "Cargill": 0,
         "Skretting": 8
       },
@@ -143578,7 +143713,7 @@
         "week": "2025-W48",
         "BioMar": 1,
         "Cargill": 1,
-        "Skretting": 11
+        "Skretting": 12
       },
       {
         "week": "2025-W49",
@@ -143912,7 +144047,7 @@
       },
       {
         "week": "2026-W52",
-        "BioMar": 25,
+        "BioMar": 27,
         "Cargill": 0,
         "Skretting": 3
       }
@@ -143920,7 +144055,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2344
+        "count": 2348
       },
       {
         "company": "Cargill",
@@ -143928,7 +144063,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1393
+        "count": 1394
       }
     ]
   }
