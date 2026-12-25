@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T16:43:17+00:00",
+  "generated_at": "2026-12-25T21:09:41+00:00",
   "stats": {
-    "mention_count": 4078,
-    "story_count": 2886,
+    "mention_count": 4079,
+    "story_count": 2887,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -36033,6 +36033,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 3058,
+      "headline": "To feed the world, we need to raise the game on feed production - Salmon Business",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qSFZSTzhsSW1jdDdKTHJfdUZnaHM0T0tYR1hHb2lqdExjYmV4MzFheUdfM3VoS3BWazlkTXdZS01ZT0xra3hhdmRyVnFQdEF3c19wVkw5VVBGSVVLNXBKZEY3NHQ?oc=5\" target=\"_blank\">To feed the world, we need to raise the game on feed production</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmon Business</font>",
+      "first_seen": "2017-10-26T07:00:00+00:00",
+      "last_seen": "2017-10-26T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Cargill"
     },
     {
       "id": 2377,
@@ -140555,6 +140569,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjhZQmRoa1RJWmw5YTlsbG4xVThGbzMtRUxYaWhaQVZXUVViZkJ6b3hpU2xMRlg4Z2VQWF9XaDRtQ2ZtaHZmRDlsT0daZmk4VXcyX3QyNlp1QnBvNFdtMUtoaXpyczIzT2U0aktDUFQtY3UtbzJZeVZlYlVHNDdlTWo0dGxSdFFXeG1weDBLZTgzcmxIeDBzcUE4N05rVWtUUHUyaDVjRQ?oc=5\" target=\"_blank\">Women in Chilean Aquaculture: Tejiendo una red de colaboración femenina</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 908764,
+      "story_id": 3058,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qSFZSTzhsSW1jdDdKTHJfdUZnaHM0T0tYR1hHb2lqdExjYmV4MzFheUdfM3VoS3BWazlkTXdZS01ZT0xra3hhdmRyVnFQdEF3c19wVkw5VVBGSVVLNXBKZEY3NHQ?oc=5",
+      "title": "To feed the world, we need to raise the game on feed production - Salmon Business",
+      "source_name": "Salmon Business",
+      "language": "en",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2017-10-26T07:00:00+00:00",
+      "matched_keyword": "Cargill Aqua",
+      "company": "Cargill",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qSFZSTzhsSW1jdDdKTHJfdUZnaHM0T0tYR1hHb2lqdExjYmV4MzFheUdfM3VoS3BWazlkTXdZS01ZT0xra3hhdmRyVnFQdEF3c19wVkw5VVBGSVVLNXBKZEY3NHQ?oc=5\" target=\"_blank\">To feed the world, we need to raise the game on feed production</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmon Business</font>"
     }
   ],
   "share_of_voice": {
@@ -141719,7 +141757,7 @@
       {
         "week": "2017-W43",
         "BioMar": 5,
-        "Cargill": 1,
+        "Cargill": 2,
         "Skretting": 0
       },
       {
@@ -144322,7 +144360,7 @@
       },
       {
         "company": "Cargill",
-        "count": 329
+        "count": 330
       },
       {
         "company": "Skretting",
