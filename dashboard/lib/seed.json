@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T02:06:37+00:00",
+  "generated_at": "2026-12-25T12:29:48+00:00",
   "stats": {
-    "mention_count": 4073,
-    "story_count": 2883,
+    "mention_count": 4077,
+    "story_count": 2885,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -405,6 +405,7 @@
     "kampanje.com",
     "kommunikasjon.ntb.no",
     "kulingen.no",
+    "kystogfjord.no",
     "manilatimes.net",
     "marketscreener.com",
     "mercado.com.ar",
@@ -485,9 +486,23 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 5,
+      "pickup_count": 6,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 3056,
+      "headline": "Cargill: Our relationship with producers is paramount - Fishfarming expert",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZjUmtnaXI0WGhsT0gzdGhyWEtPc2pQWHRYS095TzM5U2RxWWtjemZ1ZUp2dWVwcGYxdHZ2WjVBdjFVTzVYM19iUF9MQ2tLdkt5WGM1Y1FFQW5qbjJMYTYzOXFpX1RoMmlUcXVHeWNnamJCTURWNndNSnREaHlabURJLWJwT0ZhNjJVVzktV2FMSGNrTXZHcmZSZTR3cTRCUk9NbVFWOVhrVG83bFlLNmh6U1U4dw?oc=5\" target=\"_blank\">Cargill: Our relationship with producers is paramount</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fishfarming expert</font>",
+      "first_seen": "2026-12-23T11:51:14+00:00",
+      "last_seen": "2026-12-23T11:51:14+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Cargill"
     },
     {
       "id": 3047,
@@ -668,7 +683,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -8063,6 +8078,20 @@
       "first_seen": "2026-06-03T07:30:00+00:00",
       "last_seen": "2026-06-03T07:30:00+00:00",
       "primary_sentiment": "positive",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3055,
+      "headline": "Fiskebåt brant i Sund - kystogfjord.no",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Ym1FNUxreW82T0ZtQ3V1bm1oVkU4ZUttb2V2TXJGS05LNFV4YTAzemswOXM2TTE1d1BJRElhLWlNeU9xYmRPc3A3X3k1LUFpVDNkRVc4T2FnU0tESjBoZ2NCNHFFUXhIVUE0NWwtcV90eHE0bHdB?oc=5\" target=\"_blank\">Fiskebåt brant i Sund</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kystogfjord.no</font>",
+      "first_seen": "2026-06-03T07:00:00+00:00",
+      "last_seen": "2026-06-03T07:00:00+00:00",
+      "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
@@ -140392,6 +140421,102 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVTHA1TkdSbGxmSXhXaVR2c0E1WXpsMXg4OUJEWWRTendOaFZHQVd5SGZIU25MaUlDcDZ0UlQxNjY3dnJRaEpCQVp6RXA4NEl6Vk90Z29qN3lDV0l4ZXROWkdlRTI?oc=5\" target=\"_blank\">BIO Mar 2027 430.000 call (BIO270319C00430000) stock price, news, quote and history</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>"
+    },
+    {
+      "id": 905878,
+      "story_id": 3055,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Ym1FNUxreW82T0ZtQ3V1bm1oVkU4ZUttb2V2TXJGS05LNFV4YTAzemswOXM2TTE1d1BJRElhLWlNeU9xYmRPc3A3X3k1LUFpVDNkRVc4T2FnU0tESjBoZ2NCNHFFUXhIVUE0NWwtcV90eHE0bHdB?oc=5",
+      "title": "Fiskebåt brant i Sund - kystogfjord.no",
+      "source_name": "kystogfjord.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-06-03T07:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Ym1FNUxreW82T0ZtQ3V1bm1oVkU4ZUttb2V2TXJGS05LNFV4YTAzemswOXM2TTE1d1BJRElhLWlNeU9xYmRPc3A3X3k1LUFpVDNkRVc4T2FnU0tESjBoZ2NCNHFFUXhIVUE0NWwtcV90eHE0bHdB?oc=5\" target=\"_blank\">Fiskebåt brant i Sund</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kystogfjord.no</font>"
+    },
+    {
+      "id": 906051,
+      "story_id": 3046,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNnBCVlBtcFM1cVRnWmwybmo2TlBEY1RRTk5BVG5yc0ppUEpFVmJORU1KckhIY1ZUYXNOYmU5Z0ZHMXg5cWQtNWpBYzl5VkE0Z2Z6QndrQWVjQ3V4VEExMkVTTEFvcTJQdEdNVWRJYkVBblVBMHBTZ3pyOA?oc=5",
+      "title": "Capitalización bursátil de BioMar Group A/S: OMXCOP:BIOMAR - TradingView",
+      "source_name": "TradingView",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-23T05:32:28+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNnBCVlBtcFM1cVRnWmwybmo2TlBEY1RRTk5BVG5yc0ppUEpFVmJORU1KckhIY1ZUYXNOYmU5Z0ZHMXg5cWQtNWpBYzl5VkE0Z2Z6QndrQWVjQ3V4VEExMkVTTEFvcTJQdEdNVWRJYkVBblVBMHBTZ3pyOA?oc=5\" target=\"_blank\">Capitalización bursátil de BioMar Group A/S: OMXCOP:BIOMAR</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 906172,
+      "story_id": 3031,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFRHVWNXbUFlaUFiajFBVWtGMFEzRFpZZjB5aXNQMk40TC03YWNOZFhDQVkwSHM3VWF5UEVDb1VlRDBwZV9vb2tWN0JVTEVUdXVSS2hnVTZvVzlqcEpPaWhzUVB4bGdKVWxZc3Y2NG1oT0Y3NGVRelc0MHFPcFo3dkhVczMxWDY5MDQ1UjNHVTVLZzJPM1gwc2l2SmdIcTJ1bTVyWWo1d1NqRmVsS0RPQW55aXhsZUtWX1lRUVBuOS00R0Jx?oc=5",
+      "title": "Schouw & Co. sets financial calendar for 2027, with annual report due 5 March - marketscreener.com",
+      "source_name": "marketscreener.com",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2026-12-21T10:06:45+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFRHVWNXbUFlaUFiajFBVWtGMFEzRFpZZjB5aXNQMk40TC03YWNOZFhDQVkwSHM3VWF5UEVDb1VlRDBwZV9vb2tWN0JVTEVUdXVSS2hnVTZvVzlqcEpPaWhzUVB4bGdKVWxZc3Y2NG1oT0Y3NGVRelc0MHFPcFo3dkhVczMxWDY5MDQ1UjNHVTVLZzJPM1gwc2l2SmdIcTJ1bTVyWWo1d1NqRmVsS0RPQW55aXhsZUtWX1lRUVBuOS00R0Jx?oc=5\" target=\"_blank\">Schouw & Co. sets financial calendar for 2027, with annual report due 5 March</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">marketscreener.com</font>"
+    },
+    {
+      "id": 906681,
+      "story_id": 3056,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZjUmtnaXI0WGhsT0gzdGhyWEtPc2pQWHRYS095TzM5U2RxWWtjemZ1ZUp2dWVwcGYxdHZ2WjVBdjFVTzVYM19iUF9MQ2tLdkt5WGM1Y1FFQW5qbjJMYTYzOXFpX1RoMmlUcXVHeWNnamJCTURWNndNSnREaHlabURJLWJwT0ZhNjJVVzktV2FMSGNrTXZHcmZSZTR3cTRCUk9NbVFWOVhrVG83bFlLNmh6U1U4dw?oc=5",
+      "title": "Cargill: Our relationship with producers is paramount - Fishfarming expert",
+      "source_name": "Fish Farming Expert",
+      "language": "en",
+      "country": "GB",
+      "outlet_kind": "press",
+      "published_at": "2026-12-23T11:51:14+00:00",
+      "matched_keyword": "Cargill Aqua",
+      "company": "Cargill",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZjUmtnaXI0WGhsT0gzdGhyWEtPc2pQWHRYS095TzM5U2RxWWtjemZ1ZUp2dWVwcGYxdHZ2WjVBdjFVTzVYM19iUF9MQ2tLdkt5WGM1Y1FFQW5qbjJMYTYzOXFpX1RoMmlUcXVHeWNnamJCTURWNndNSnREaHlabURJLWJwT0ZhNjJVVzktV2FMSGNrTXZHcmZSZTR3cTRCUk9NbVFWOVhrVG83bFlLNmh6U1U4dw?oc=5\" target=\"_blank\">Cargill: Our relationship with producers is paramount</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fishfarming expert</font>"
     }
   ],
   "share_of_voice": {
@@ -143973,7 +144098,7 @@
       },
       {
         "week": "2026-W23",
-        "BioMar": 166,
+        "BioMar": 167,
         "Cargill": 0,
         "Skretting": 9
       },
@@ -144147,19 +144272,19 @@
       },
       {
         "week": "2026-W52",
-        "BioMar": 29,
-        "Cargill": 0,
+        "BioMar": 31,
+        "Cargill": 1,
         "Skretting": 3
       }
     ],
     "totals": [
       {
         "company": "BioMar",
-        "count": 2350
+        "count": 2353
       },
       {
         "company": "Cargill",
-        "count": 328
+        "count": 329
       },
       {
         "company": "Skretting",
