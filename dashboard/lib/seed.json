@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T21:05:52+00:00",
+  "generated_at": "2026-12-25T02:06:37+00:00",
   "stats": {
-    "mention_count": 4072,
-    "story_count": 2882,
+    "mention_count": 4073,
+    "story_count": 2883,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -447,6 +447,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3054,
+      "headline": "BIO Mar 2027 430.000 call (BIO270319C00430000) stock price, news, quote and history - Yahoo Finance UK",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVTHA1TkdSbGxmSXhXaVR2c0E1WXpsMXg4OUJEWWRTendOaFZHQVd5SGZIU25MaUlDcDZ0UlQxNjY3dnJRaEpCQVp6RXA4NEl6Vk90Z29qN3lDV0l4ZXROWkdlRTI?oc=5\" target=\"_blank\">BIO Mar 2027 430.000 call (BIO270319C00430000) stock price, news, quote and history</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
+      "first_seen": "2026-12-24T13:31:22+00:00",
+      "last_seen": "2026-12-24T13:31:22+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 3007,
       "headline": "Multaron con US$42,5 millones a empresas Skretting y Biomar por colusión en alimento para salmones - SoyChile.cl",
@@ -140354,6 +140368,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZjZWZlduTGlrSmJVYVIzZWJQaDBOc1JOMDViUktmZ3lUTDNHWkZad1A1TjQyWTVhQ002WWxkVVdEbk4zekhmdDA5Y0QtZ0N1UlRBVXAtaWRDUVlrazY5VkdFOXFvc1plRmtDcExDZnFfNWFQMnF5NVc5R0x4U0ZTTjIyT1pLT0drYWV4RFdzb3RmQ2NfMm5PSHpndFhGZE80Qk4ydGRDZi1aSWlsUzYtQWNSZXpRM3cyeVVucWlXNV9ySkhoNnRtWEVTUWdDWVV0SzlZSTJHSFRQR0Ru?oc=5\" target=\"_blank\">Más de 75 mujeres fortalecen su liderazgo a través de programa impulsado por SalmonChile y Mujeres Empresarias</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 904721,
+      "story_id": 3054,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVTHA1TkdSbGxmSXhXaVR2c0E1WXpsMXg4OUJEWWRTendOaFZHQVd5SGZIU25MaUlDcDZ0UlQxNjY3dnJRaEpCQVp6RXA4NEl6Vk90Z29qN3lDV0l4ZXROWkdlRTI?oc=5",
+      "title": "BIO Mar 2027 430.000 call (BIO270319C00430000) stock price, news, quote and history - Yahoo Finance UK",
+      "source_name": "Yahoo Finance UK",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-24T13:31:22+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVTHA1TkdSbGxmSXhXaVR2c0E1WXpsMXg4OUJEWWRTendOaFZHQVd5SGZIU25MaUlDcDZ0UlQxNjY3dnJRaEpCQVp6RXA4NEl6Vk90Z29qN3lDV0l4ZXROWkdlRTI?oc=5\" target=\"_blank\">BIO Mar 2027 430.000 call (BIO270319C00430000) stock price, news, quote and history</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>"
     }
   ],
   "share_of_voice": {
@@ -144109,7 +144147,7 @@
       },
       {
         "week": "2026-W52",
-        "BioMar": 28,
+        "BioMar": 29,
         "Cargill": 0,
         "Skretting": 3
       }
@@ -144117,7 +144155,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2349
+        "count": 2350
       },
       {
         "company": "Cargill",
