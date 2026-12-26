@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T11:51:04+00:00",
+  "generated_at": "2026-12-26T15:48:06+00:00",
   "stats": {
-    "mention_count": 4080,
-    "story_count": 2887,
+    "mention_count": 4082,
+    "story_count": 2889,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -39,6 +39,7 @@
     "Barron's",
     "Bech-Bruun",
     "Bergens Tidende",
+    "Bergensavisen",
     "BioBioChile",
     "BioProcess International",
     "Biomass Magazine",
@@ -448,6 +449,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3060,
+      "headline": "BA erfarer: På vei til Brann - Bergensavisen",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2U5aVMtOEQyVG5wM3FrYWVXRktGMzc1UGVONEhhT0RsZTNOeDNlMGJRRmxETjNXaHgzVkVyZ0pPVTgwU0N3WlpDU2NLU0l4cjNsZTdvWFVGZU1QVzQ5VTN3aG4tNFhwWU1NMTV2UFRHaXpueEQtTzhfVUl4NVpiTWJR?oc=5\" target=\"_blank\">BA erfarer: På vei til Brann</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bergensavisen</font>",
+      "first_seen": "2026-12-26T12:14:50+00:00",
+      "last_seen": "2026-12-26T12:14:50+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
     {
       "id": 3054,
       "headline": "BIO Mar 2027 430.000 call (BIO270319C00430000) stock price, news, quote and history - Yahoo Finance UK",
@@ -10605,6 +10620,20 @@
       "id": 3006,
       "headline": "Adolfo Alvial: “La innovación está en el ADN de la salmonicultura chilena” - Mundoacuicola",
       "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0owQlBOMzFrZDYySVEzZjB5RTNNRjBRcWRReW94NWxqdHBfRFdkV3NMQllkTER6cEFEOThaZEJTRnZUT25LaTZRTDc5OXV0WlhLUlNoUVhNV0lCWEZFc3k5OENIYW8tM2pqaE1TTmt4Tk9KOUsxSl9uMFhyOGJFU25VN2pkZDNad2d3RUx3WWoyR0NSS1ZRd083SDhkSTdaMll4RjN5QTg?oc=5\" target=\"_blank\">Adolfo Alvial: “La innovación está en el ADN de la salmonicultura chilena”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>",
+      "first_seen": "2026-04-22T07:00:00+00:00",
+      "last_seen": "2026-04-22T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
+    {
+      "id": 3059,
+      "headline": "Blue Metrics: tecnología que impulsa el monitoreo ambiental en la salmonicultura - Mundoacuicola",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWV5dTdZelg1LUxPMW00TWtmMkxQSjVaUU1HOGhUaFlTTklqeHlvT2ZjczQwTEJmVlVLTE5WS1lIY21wdFBheDdwNnlvMnhWVkhqVEJXRWRMMmJJQ0FNN3l0enNYUnNLemNSY29pVmhsZ3RxRllXZ3YxSURBT1kzcTdkX2xuUTlKOU52RHlTYkxsSFlaX2JjamxvaFJLOWpyYVlsTWhVb3kxMkwyUkFVNjd5SQ?oc=5\" target=\"_blank\">Blue Metrics: tecnología que impulsa el monitoreo ambiental en la salmonicultura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>",
       "first_seen": "2026-04-22T07:00:00+00:00",
       "last_seen": "2026-04-22T07:00:00+00:00",
       "primary_sentiment": "neutral",
@@ -140617,6 +140646,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3dDQ3E0bHlmVngtbzl2WmFqWkt5cXJVdEU2dkl2VEtqVUNtSUx6dGVGcUp1bThybUxfX3hnM19VMDVGX2h6b3Q1dFVQUXN2NDRYRWYzTmdYMnZCVl9sLTlIYzhVcVhtaFVQUlZ4OGVSOXBDcVlPVk1KRE4zVHZWQ2VUQVlEendZczVoSHMwOHpmR2xPQVFEdWw0LVpCSl9CZUE?oc=5\" target=\"_blank\">Schouw & Co. share buy-back programme, week 51 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">marketscreener.com</font>"
+    },
+    {
+      "id": 911095,
+      "story_id": 3060,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2U5aVMtOEQyVG5wM3FrYWVXRktGMzc1UGVONEhhT0RsZTNOeDNlMGJRRmxETjNXaHgzVkVyZ0pPVTgwU0N3WlpDU2NLU0l4cjNsZTdvWFVGZU1QVzQ5VTN3aG4tNFhwWU1NMTV2UFRHaXpueEQtTzhfVUl4NVpiTWJR?oc=5",
+      "title": "BA erfarer: På vei til Brann - Bergensavisen",
+      "source_name": "Bergensavisen",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-26T12:14:50+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2U5aVMtOEQyVG5wM3FrYWVXRktGMzc1UGVONEhhT0RsZTNOeDNlMGJRRmxETjNXaHgzVkVyZ0pPVTgwU0N3WlpDU2NLU0l4cjNsZTdvWFVGZU1QVzQ5VTN3aG4tNFhwWU1NMTV2UFRHaXpueEQtTzhfVUl4NVpiTWJR?oc=5\" target=\"_blank\">BA erfarer: På vei til Brann</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bergensavisen</font>"
+    },
+    {
+      "id": 911334,
+      "story_id": 3059,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWV5dTdZelg1LUxPMW00TWtmMkxQSjVaUU1HOGhUaFlTTklqeHlvT2ZjczQwTEJmVlVLTE5WS1lIY21wdFBheDdwNnlvMnhWVkhqVEJXRWRMMmJJQ0FNN3l0enNYUnNLemNSY29pVmhsZ3RxRllXZ3YxSURBT1kzcTdkX2xuUTlKOU52RHlTYkxsSFlaX2JjamxvaFJLOWpyYVlsTWhVb3kxMkwyUkFVNjd5SQ?oc=5",
+      "title": "Blue Metrics: tecnología que impulsa el monitoreo ambiental en la salmonicultura - Mundoacuicola",
+      "source_name": "Mundoacuicola",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-04-22T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWV5dTdZelg1LUxPMW00TWtmMkxQSjVaUU1HOGhUaFlTTklqeHlvT2ZjczQwTEJmVlVLTE5WS1lIY21wdFBheDdwNnlvMnhWVkhqVEJXRWRMMmJJQ0FNN3l0enNYUnNLemNSY29pVmhsZ3RxRllXZ3YxSURBT1kzcTdkX2xuUTlKOU52RHlTYkxsSFlaX2JjamxvaFJLOWpyYVlsTWhVb3kxMkwyUkFVNjd5SQ?oc=5\" target=\"_blank\">Blue Metrics: tecnología que impulsa el monitoreo ambiental en la salmonicultura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
     }
   ],
   "share_of_voice": {
@@ -144164,7 +144241,7 @@
         "week": "2026-W17",
         "BioMar": 5,
         "Cargill": 0,
-        "Skretting": 14
+        "Skretting": 15
       },
       {
         "week": "2026-W18",
@@ -144374,7 +144451,7 @@
         "week": "2026-W52",
         "BioMar": 32,
         "Cargill": 1,
-        "Skretting": 3
+        "Skretting": 4
       }
     ],
     "totals": [
@@ -144388,7 +144465,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1396
+        "count": 1398
       }
     ]
   }
