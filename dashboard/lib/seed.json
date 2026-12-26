@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T15:48:06+00:00",
+  "generated_at": "2026-12-26T19:58:19+00:00",
   "stats": {
-    "mention_count": 4082,
-    "story_count": 2889,
+    "mention_count": 4084,
+    "story_count": 2891,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -449,6 +449,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3062,
+      "headline": "Nøkkelspiller på vei bort - smp.no",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBEanJSVVRwZm0yZHpveEExT0tWQUE1ZUJ2dWVwMUdjUTFIUzR5bUVhRkNnS1lNQ0w4VnJ1bmFuN2U1NDFsUnhPaFhRWHY2SmxPSUxtS2JhNWpCZzJHbnRGQzZ3MHk1WXNsNzVxa1BDcWQzWW9HSzI4b1VMbXU?oc=5\" target=\"_blank\">Nøkkelspiller på vei bort</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">smp.no</font>",
+      "first_seen": "2026-12-26T16:11:05+00:00",
+      "last_seen": "2026-12-26T16:11:05+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
     {
       "id": 3060,
       "headline": "BA erfarer: På vei til Brann - Bergensavisen",
@@ -11259,6 +11273,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "Cargill"
+    },
+    {
+      "id": 3061,
+      "headline": "Mowi places feed at the heart of its cost-reduction strategy - misPeces",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZJT2NJdFVVaXdTUTZWZjJINmk3Y0oyWl9uSWFEeUpvcWtWd1M4bWs5MEg5V2tQZ2d6bXZyczdPVXQwRDRBRHBMaG5aSndiSHdfSzAzbE0zUEZVdlVVejhBQWZFdkVja1RmS2FiaDFVMUxSYzBzemhqTERyTVlNTHJLVUhRTlJKZGtSM0JSaU9mZE5qR0gtMlFR?oc=5\" target=\"_blank\">Mowi places feed at the heart of its cost-reduction strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">misPeces</font>",
+      "first_seen": "2026-03-27T07:00:00+00:00",
+      "last_seen": "2026-03-27T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
     },
     {
       "id": 330,
@@ -140694,6 +140722,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWV5dTdZelg1LUxPMW00TWtmMkxQSjVaUU1HOGhUaFlTTklqeHlvT2ZjczQwTEJmVlVLTE5WS1lIY21wdFBheDdwNnlvMnhWVkhqVEJXRWRMMmJJQ0FNN3l0enNYUnNLemNSY29pVmhsZ3RxRllXZ3YxSURBT1kzcTdkX2xuUTlKOU52RHlTYkxsSFlaX2JjamxvaFJLOWpyYVlsTWhVb3kxMkwyUkFVNjd5SQ?oc=5\" target=\"_blank\">Blue Metrics: tecnología que impulsa el monitoreo ambiental en la salmonicultura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 912081,
+      "story_id": 3061,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZJT2NJdFVVaXdTUTZWZjJINmk3Y0oyWl9uSWFEeUpvcWtWd1M4bWs5MEg5V2tQZ2d6bXZyczdPVXQwRDRBRHBMaG5aSndiSHdfSzAzbE0zUEZVdlVVejhBQWZFdkVja1RmS2FiaDFVMUxSYzBzemhqTERyTVlNTHJLVUhRTlJKZGtSM0JSaU9mZE5qR0gtMlFR?oc=5",
+      "title": "Mowi places feed at the heart of its cost-reduction strategy - misPeces",
+      "source_name": "misPeces",
+      "language": "es",
+      "country": "ES",
+      "outlet_kind": "press",
+      "published_at": "2026-03-27T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZJT2NJdFVVaXdTUTZWZjJINmk3Y0oyWl9uSWFEeUpvcWtWd1M4bWs5MEg5V2tQZ2d6bXZyczdPVXQwRDRBRHBMaG5aSndiSHdfSzAzbE0zUEZVdlVVejhBQWZFdkVja1RmS2FiaDFVMUxSYzBzemhqTERyTVlNTHJLVUhRTlJKZGtSM0JSaU9mZE5qR0gtMlFR?oc=5\" target=\"_blank\">Mowi places feed at the heart of its cost-reduction strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">misPeces</font>"
+    },
+    {
+      "id": 912132,
+      "story_id": 3062,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEanJSVVRwZm0yZHpveEExT0tWQUE1ZUJ2dWVwMUdjUTFIUzR5bUVhRkNnS1lNQ0w4VnJ1bmFuN2U1NDFsUnhPaFhRWHY2SmxPSUxtS2JhNWpCZzJHbnRGQzZ3MHk1WXNsNzVxa1BDcWQzWW9HSzI4b1VMbXU?oc=5",
+      "title": "Nøkkelspiller på vei bort - smp.no",
+      "source_name": "smp.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-26T16:11:05+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBEanJSVVRwZm0yZHpveEExT0tWQUE1ZUJ2dWVwMUdjUTFIUzR5bUVhRkNnS1lNQ0w4VnJ1bmFuN2U1NDFsUnhPaFhRWHY2SmxPSUxtS2JhNWpCZzJHbnRGQzZ3MHk1WXNsNzVxa1BDcWQzWW9HSzI4b1VMbXU?oc=5\" target=\"_blank\">Nøkkelspiller på vei bort</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">smp.no</font>"
     }
   ],
   "share_of_voice": {
@@ -144217,7 +144293,7 @@
         "week": "2026-W13",
         "BioMar": 6,
         "Cargill": 1,
-        "Skretting": 3
+        "Skretting": 4
       },
       {
         "week": "2026-W14",
@@ -144451,7 +144527,7 @@
         "week": "2026-W52",
         "BioMar": 32,
         "Cargill": 1,
-        "Skretting": 4
+        "Skretting": 5
       }
     ],
     "totals": [
@@ -144465,7 +144541,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1398
+        "count": 1400
       }
     ]
   }
