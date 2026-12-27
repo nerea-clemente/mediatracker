@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T19:58:19+00:00",
+  "generated_at": "2026-12-27T01:09:22+00:00",
   "stats": {
-    "mention_count": 4084,
+    "mention_count": 4085,
     "story_count": 2891,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
@@ -459,7 +459,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -140770,6 +140770,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBEanJSVVRwZm0yZHpveEExT0tWQUE1ZUJ2dWVwMUdjUTFIUzR5bUVhRkNnS1lNQ0w4VnJ1bmFuN2U1NDFsUnhPaFhRWHY2SmxPSUxtS2JhNWpCZzJHbnRGQzZ3MHk1WXNsNzVxa1BDcWQzWW9HSzI4b1VMbXU?oc=5\" target=\"_blank\">Nøkkelspiller på vei bort</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">smp.no</font>"
+    },
+    {
+      "id": 913166,
+      "story_id": 3062,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aMjVHOUY1Q29mNlhrU0xiUjBTN1Q4cDVNRjFnZ004eU45WlVCNzdoaHlmYUxvMXlsYVI1em5zVTZDX09QSElzSkRNdUF5TEx1WjNKS0YxVDZpU3RLLWJZOHl4UnhxZ1kweTl1VmsySURac1BHTWtRMXFEU1BNNXM?oc=5",
+      "title": "Nøkkelspiller på vei bort - smp.no",
+      "source_name": "smp.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-26T16:11:05+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5aMjVHOUY1Q29mNlhrU0xiUjBTN1Q4cDVNRjFnZ004eU45WlVCNzdoaHlmYUxvMXlsYVI1em5zVTZDX09QSElzSkRNdUF5TEx1WjNKS0YxVDZpU3RLLWJZOHl4UnhxZ1kweTl1VmsySURac1BHTWtRMXFEU1BNNXM?oc=5\" target=\"_blank\">Nøkkelspiller på vei bort</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">smp.no</font>"
     }
   ],
   "share_of_voice": {
@@ -144527,7 +144551,7 @@
         "week": "2026-W52",
         "BioMar": 32,
         "Cargill": 1,
-        "Skretting": 5
+        "Skretting": 6
       }
     ],
     "totals": [
@@ -144541,7 +144565,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1400
+        "count": 1401
       }
     ]
   }
