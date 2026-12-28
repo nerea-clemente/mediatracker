@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T20:27:28+00:00",
+  "generated_at": "2026-12-28T01:55:30+00:00",
   "stats": {
-    "mention_count": 4086,
-    "story_count": 2892,
+    "mention_count": 4087,
+    "story_count": 2893,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -30330,6 +30330,20 @@
       "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 3064,
+      "headline": "Aktieselskabet Schouw & Co. (0O0N.IL) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0ODFlbFJfQ21scDBSdW50c0NOdFdtNmRGMUdKdkpUWW5GZEFFMlYtUDdWRGM1NHByd3RPZTRSSmt6aFFlVmlXa1Z3T1gzbXJIazM2Yk1HSV9GNkRxWXJ5dg?oc=5\" target=\"_blank\">Aktieselskabet Schouw & Co. (0O0N.IL) Options Chain - Yahoo Finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
+      "first_seen": "2021-02-18T06:04:52+00:00",
+      "last_seen": "2021-02-18T06:04:52+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
     },
     {
       "id": 489,
@@ -140832,6 +140846,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTFlWTA5R2JxMGtRTFZOTm5SUjE5UTBWUlJ1cU1ENE9IVURxSjNwcXpFVG1QQkxsXzhsRjd4OWt0dHQxUzVHYTdSS1FlUXoxa25wdzI2ZUx5WmJ2aGdjYXdqa214ejROUmNLREJGUUkwUjlYLTBOZjY4d0FINEN2LVFZQVpUbk55Z1ZhcWlqRDhMZVJzRzlMb2Jvd0NYdWt2Z2pBX0ZEd2xmcWxfVnpJTkNMMEZocWp3VjR4MjRR?oc=5\" target=\"_blank\">Skretting Italy first to finish line on carbon neutral certified feed portfolio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IntraFish</font>"
+    },
+    {
+      "id": 916916,
+      "story_id": 3064,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0ODFlbFJfQ21scDBSdW50c0NOdFdtNmRGMUdKdkpUWW5GZEFFMlYtUDdWRGM1NHByd3RPZTRSSmt6aFFlVmlXa1Z3T1gzbXJIazM2Yk1HSV9GNkRxWXJ5dg?oc=5",
+      "title": "Aktieselskabet Schouw & Co. (0O0N.IL) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2021-02-18T06:04:52+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0ODFlbFJfQ21scDBSdW50c0NOdFdtNmRGMUdKdkpUWW5GZEFFMlYtUDdWRGM1NHByd3RPZTRSSmt6aFFlVmlXa1Z3T1gzbXJIazM2Yk1HSV9GNkRxWXJ5dg?oc=5\" target=\"_blank\">Aktieselskabet Schouw & Co. (0O0N.IL) Options Chain - Yahoo Finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>"
     }
   ],
   "share_of_voice": {
@@ -142841,7 +142879,7 @@
       },
       {
         "week": "2021-W07",
-        "BioMar": 1,
+        "BioMar": 2,
         "Cargill": 1,
         "Skretting": 4
       },
@@ -144595,7 +144633,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2354
+        "count": 2355
       },
       {
         "company": "Cargill",
