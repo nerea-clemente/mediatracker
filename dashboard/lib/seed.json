@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T13:50:09+00:00",
+  "generated_at": "2026-12-29T17:26:50+00:00",
   "stats": {
-    "mention_count": 4100,
-    "story_count": 2903,
+    "mention_count": 4102,
+    "story_count": 2904,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -140,6 +140,7 @@
     "Fisk.no",
     "Fiskeribladet",
     "Food Dive",
+    "Food News Latam",
     "FoodChain Magazine",
     "FoodNewsLatam",
     "Forbes Ecuador",
@@ -449,6 +450,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3075,
+      "headline": "BioMar eleva 50% su EBIT impulsada por alimento para salmón - Food News Latam",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0hvLW85UjZmeDV6dlctcUVaTkFrMGdkNTBZVk1iVHlBMl9CdnEzYjJxMkJtX3JDeHBSbWttM0p0eUJJYzZqLVljVTNmcnBrelVRYlFIUGtnUkthcGZKWFRwT3VUakZXczQtc1MtWW1rM2VQSXh4U005TnBHUmRTd01ZcmxhWnVaYTE5R1dR?oc=5\" target=\"_blank\">BioMar eleva 50% su EBIT impulsada por alimento para salmón</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Food News Latam</font>",
+      "first_seen": "2026-12-29T14:48:20+00:00",
+      "last_seen": "2026-12-29T14:48:20+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
     {
       "id": 3072,
       "headline": "Skretting Chile lanza Necto Gill, su nueva dieta funcional para la salud branquial del salmón - Mundoacuicola",
@@ -27302,7 +27317,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "Skretting"
     },
@@ -141322,6 +141337,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNVBibVQtTjM1N3FENUtkZEd3MnhhR1R3Yk1ROXp1TkxwXzVVVFhYX3A5dTVTaWk4eXpXVkVwTld0bFJJcm5VcGJlMVZqVC1UOW9PUW5rVVNnZ0VHX3BnVWxyRFB2MDNLTzd4cHpmTWpMaDBtbnhCbWhETTdUbG1jZmx4TUJrbDUycmlaQjZja0dlNnFZV0tnRWhyZzdWNThBTUhiQTFYWEJXZGpxY0lKSGw0bWJ1Y2Fpd1h6Zl9PRGp2ZXlOQWx2MnlrVGhJVDNjak1oVVAzeXI?oc=5\" target=\"_blank\">Skretting aumentará uso de ingredientes provenientes de fuentes alternativas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salmonexpert</font>"
+    },
+    {
+      "id": 923001,
+      "story_id": 3075,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0hvLW85UjZmeDV6dlctcUVaTkFrMGdkNTBZVk1iVHlBMl9CdnEzYjJxMkJtX3JDeHBSbWttM0p0eUJJYzZqLVljVTNmcnBrelVRYlFIUGtnUkthcGZKWFRwT3VUakZXczQtc1MtWW1rM2VQSXh4U005TnBHUmRTd01ZcmxhWnVaYTE5R1dR?oc=5",
+      "title": "BioMar eleva 50% su EBIT impulsada por alimento para salmón - Food News Latam",
+      "source_name": "Food News Latam",
+      "language": "es",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-29T14:48:20+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0hvLW85UjZmeDV6dlctcUVaTkFrMGdkNTBZVk1iVHlBMl9CdnEzYjJxMkJtX3JDeHBSbWttM0p0eUJJYzZqLVljVTNmcnBrelVRYlFIUGtnUkthcGZKWFRwT3VUakZXczQtc1MtWW1rM2VQSXh4U005TnBHUmRTd01ZcmxhWnVaYTE5R1dR?oc=5\" target=\"_blank\">BioMar eleva 50% su EBIT impulsada por alimento para salmón</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Food News Latam</font>"
+    },
+    {
+      "id": 923595,
+      "story_id": 524,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM0s2Y0diYnpFcGlZbU9mcGdPTTVkQlgyR0NkOVFnWlZIS2hFdTIzZzc1Zy1KSGJSZ21zVUdyWVF2QTdWVjhOT3RDMmhheTdHRTduSVpOZ1RjVVc3UjJLdFpibE9Gd1pmeTgtLVZmU1haZWJMZmpGNHpza2xjQlhtcmhRcmJIX05KaGpnZ0lzUEZFdm82bm96OFFzQ2lvb3k0Rlp2MEdhaHNkWGJrc1RzdTR2bkYxVEU5M3ZDalROTy1sRDEyOUkzdWp1ZkNWeFE?oc=5",
+      "title": "Skretting chile presenta nueva dieta de alto Rendimiento para Salmón Coho - Diario de Osorno",
+      "source_name": "Diario de Osorno",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2022-08-01T07:00:00+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNM0s2Y0diYnpFcGlZbU9mcGdPTTVkQlgyR0NkOVFnWlZIS2hFdTIzZzc1Zy1KSGJSZ21zVUdyWVF2QTdWVjhOT3RDMmhheTdHRTduSVpOZ1RjVVc3UjJLdFpibE9Gd1pmeTgtLVZmU1haZWJMZmpGNHpza2xjQlhtcmhRcmJIX05KaGpnZ0lzUEZFdm82bm96OFFzQ2lvb3k0Rlp2MEdhaHNkWGJrc1RzdTR2bkYxVEU5M3ZDalROTy1sRDEyOUkzdWp1ZkNWeFE?oc=5\" target=\"_blank\">Skretting chile presenta nueva dieta de alto Rendimiento para Salmón Coho</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Osorno</font>"
     }
   ],
   "share_of_voice": {
@@ -143747,7 +143810,7 @@
         "week": "2022-W31",
         "BioMar": 0,
         "Cargill": 0,
-        "Skretting": 8
+        "Skretting": 9
       },
       {
         "week": "2022-W32",
@@ -145089,7 +145152,7 @@
       },
       {
         "week": "2026-W53",
-        "BioMar": 2,
+        "BioMar": 3,
         "Cargill": 0,
         "Skretting": 4
       }
@@ -145097,7 +145160,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2357
+        "count": 2358
       },
       {
         "company": "Cargill",
@@ -145105,7 +145168,7 @@
       },
       {
         "company": "Skretting",
-        "count": 1412
+        "count": 1413
       }
     ]
   }
