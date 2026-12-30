@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T13:01:31+00:00",
+  "generated_at": "2026-12-30T20:44:00+00:00",
   "stats": {
-    "mention_count": 4114,
-    "story_count": 2911,
+    "mention_count": 4117,
+    "story_count": 2912,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -461,7 +461,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -1615,13 +1615,13 @@
       "id": 2933,
       "headline": "Schouw & Co. share buy-back programme, week 49 2026 - Yahoo! Finance Canada",
       "story_summary": "Schouw & Co. announced details of its share buy-back programme for week 49 of 2026. The article reports on the routine capital allocation activity by the parent company of BioMar Group, with no material developments or commentary included beyond the buyback announcement itself.",
-      "first_seen": "2026-12-07T13:00:00+00:00",
+      "first_seen": "2026-12-07T08:00:00+00:00",
       "last_seen": "2026-12-07T13:02:24+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "financial"
       ],
-      "pickup_count": 3,
+      "pickup_count": 4,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -37884,6 +37884,20 @@
       "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
+    },
+    {
+      "id": 3083,
+      "headline": "New genomics project aims to reduce co-infection in Atlantic salmon - The Fish Site",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU9sSGp6XzMxNHplYkNfZXJ3d1AwdlVJLVIwWm14WTdya0poUW9xNEUtX3VtVDNwUUctQ1FrSTBObmhxNnN5MVE1eVBKRUFUZ0RDV2NXNTVwM3JWR2VicndLY1lDS3p3QjVWQU1lZ1ZURnNWZVRDWEx4M2x4OVByXzlqZDVWaGN6anNxTzcxVEkzbWF6cFBUdlVtZTRETjBp?oc=5\" target=\"_blank\">New genomics project aims to reduce co-infection in Atlantic salmon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Fish Site</font>",
+      "first_seen": "2016-10-11T07:00:00+00:00",
+      "last_seen": "2016-10-11T07:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Cargill"
     },
     {
       "id": 973,
@@ -141772,6 +141786,78 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMUtFMk1pVVNocjBrVDA2QUdsMlhWODdtWGhNQ1RHTWVJbnQtMEROM09XMWlrNXRCVUpuejRqc2YtUmhSR3d3X2NFMlRLUklRRGozODBkOXlTRmk1aUt0RENsZTNGeHpvWlFiZVgza3BiTlFXSjNHOW9rdmR3dE92Ny1CTmlrUXNYemRUVGY5S0hLUVE4M0gxVzRkT0k5LUF1Y2JxUm9zMlVDZkJVOWpUTnJvWnJ5eDhfVlFFV1RnZDlpQXZQNUtOU2tFc2U3UEZO?oc=5\" target=\"_blank\">Schouw & Co. to initiate share buy-back programme of up to DKK 250 million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StreetInsider</font>"
+    },
+    {
+      "id": 926651,
+      "story_id": 3081,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHhoaktleGZMMmplWmFMdjFyTGhteUtvV3loV3l0NTZKMmxIQnYzVXFvQ0xZSFFoaUFNNVQ2LUFJdVNqbWRjM2piOWtqZzE2YkhDUjJacE9yUnJDenQ0a0lPekVEamdWd1Y2dTNpRVNFalQ1RVVvVW5FYVQ3ZUFWS19OV3JzMFM5cXBPTUVjOE1mb0VfUVBOdXA4MDktdkR1Nm4teVFPM25nZWFCNVRxUEVtWEt0Y2M?oc=5",
+      "title": "Schouw & Co. To Initiate Share Buy-Back Programme - TradingView",
+      "source_name": "TradingView",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-30T11:02:10+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHhoaktleGZMMmplWmFMdjFyTGhteUtvV3loV3l0NTZKMmxIQnYzVXFvQ0xZSFFoaUFNNVQ2LUFJdVNqbWRjM2piOWtqZzE2YkhDUjJacE9yUnJDenQ0a0lPekVEamdWd1Y2dTNpRVNFalQ1RVVvVW5FYVQ3ZUFWS19OV3JzMFM5cXBPTUVjOE1mb0VfUVBOdXA4MDktdkR1Nm4teVFPM25nZWFCNVRxUEVtWEt0Y2M?oc=5\" target=\"_blank\">Schouw & Co. To Initiate Share Buy-Back Programme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 926665,
+      "story_id": 2933,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTFdPWkwzejc4NzB6OFdzclUtbDd3TTFpUG5lQTJnYlFLZjBiRFRhZUtTMVJRSEliSFZSZ2Y4dEVZN1dqaGpvZGhsVjd4bXJqRG1qOVdmOUJlWXk4b2w0RkROdVBNeG92M3JYZ09GNGZMRjJ3MDRpS1ItVjVjbmZOSTl2aVh3QV9tQlRpdml2RG9pb1ZYUFZhYzVORWhqTDRHY0RnaW9vSVNjTzJjX09qVzR0VnlyOUxra05rZmlaQXBrWHJtVk1XcnBncw?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 49 2026 - NTB Kommunikasjon",
+      "source_name": "NTB Kommunikasjon",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "release",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNTFdPWkwzejc4NzB6OFdzclUtbDd3TTFpUG5lQTJnYlFLZjBiRFRhZUtTMVJRSEliSFZSZ2Y4dEVZN1dqaGpvZGhsVjd4bXJqRG1qOVdmOUJlWXk4b2w0RkROdVBNeG92M3JYZ09GNGZMRjJ3MDRpS1ItVjVjbmZOSTl2aVh3QV9tQlRpdml2RG9pb1ZYUFZhYzVORWhqTDRHY0RnaW9vSVNjTzJjX09qVzR0VnlyOUxra05rZmlaQXBrWHJtVk1XcnBncw?oc=5\" target=\"_blank\">Schouw & Co. share buy-back programme, week 49 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NTB Kommunikasjon</font>"
+    },
+    {
+      "id": 927179,
+      "story_id": 3083,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU9sSGp6XzMxNHplYkNfZXJ3d1AwdlVJLVIwWm14WTdya0poUW9xNEUtX3VtVDNwUUctQ1FrSTBObmhxNnN5MVE1eVBKRUFUZ0RDV2NXNTVwM3JWR2VicndLY1lDS3p3QjVWQU1lZ1ZURnNWZVRDWEx4M2x4OVByXzlqZDVWaGN6anNxTzcxVEkzbWF6cFBUdlVtZTRETjBp?oc=5",
+      "title": "New genomics project aims to reduce co-infection in Atlantic salmon - The Fish Site",
+      "source_name": "The Fish Site",
+      "language": "en",
+      "country": "GB",
+      "outlet_kind": "press",
+      "published_at": "2016-10-11T07:00:00+00:00",
+      "matched_keyword": "Cargill Aqua",
+      "company": "Cargill",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU9sSGp6XzMxNHplYkNfZXJ3d1AwdlVJLVIwWm14WTdya0poUW9xNEUtX3VtVDNwUUctQ1FrSTBObmhxNnN5MVE1eVBKRUFUZ0RDV2NXNTVwM3JWR2VicndLY1lDS3p3QjVWQU1lZ1ZURnNWZVRDWEx4M2x4OVByXzlqZDVWaGN6anNxTzcxVEkzbWF6cFBUdlVtZTRETjBp?oc=5\" target=\"_blank\">New genomics project aims to reduce co-infection in Atlantic salmon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Fish Site</font>"
     }
   ],
   "share_of_voice": {
@@ -142690,7 +142776,7 @@
       {
         "week": "2016-W41",
         "BioMar": 2,
-        "Cargill": 1,
+        "Cargill": 2,
         "Skretting": 0
       },
       {
@@ -145521,7 +145607,7 @@
       },
       {
         "week": "2026-W50",
-        "BioMar": 12,
+        "BioMar": 13,
         "Cargill": 0,
         "Skretting": 2
       },
@@ -145539,7 +145625,7 @@
       },
       {
         "week": "2026-W53",
-        "BioMar": 13,
+        "BioMar": 14,
         "Cargill": 0,
         "Skretting": 4
       }
@@ -145547,11 +145633,11 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2369
+        "count": 2371
       },
       {
         "company": "Cargill",
-        "count": 331
+        "count": 332
       },
       {
         "company": "Skretting",
