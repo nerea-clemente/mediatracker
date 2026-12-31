@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T02:06:55+00:00",
+  "generated_at": "2026-12-31T13:22:37+00:00",
   "stats": {
-    "mention_count": 4121,
-    "story_count": 2913,
+    "mention_count": 4128,
+    "story_count": 2915,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -440,6 +440,7 @@
     "transfermarkt.us",
     "tronderbladet.no",
     "uk.finance.yahoo.com",
+    "veredictum.cl",
     "vol.no",
     "washburn-mcreavy.com",
     "weareaquaculture.com",
@@ -452,16 +453,44 @@
   ],
   "stories": [
     {
-      "id": 3081,
-      "headline": "Schouw & Co. share buy-back programme, week 52 2026 - The Manila Times",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVA4OHBFcnZmN2RxbEFQTXdNcWE1NVlENm9zWGVVQlV4UHB0TGNoYlMyeElRNFczTHhkSWxmbFJaVEQ0YjJ4dGI0cnVPa2FmWlBwNXFQSkwxVmVsZlBOUUp6X05Ca2hfeTZMMlM5Y1plcFh3ek9BS280UWVfd0NNM1ZkVmZDMTJpajBhZkJiN1hBUWFob2JEeGQwWFVkVnJta1JTVmhyejlyMHdKN291UVFZMXZnVWNka2R0d2l30gHDAUFVX3lxTE5ZZFRPN05fb1RSUUFTbk9IVTBWM2ZaaUg3dTl4b0pjWThndktLV3o4cXp3bmxnVXFCRjNyV1F1bEVXWV9yVFZnRDRoLVlmWHBzTW1wV0EtaUhZQlZmS3l0STZmemhvTXBkdW9KWTFhMU1sT180LTJnbndLc0ZuNUlQbzFxT3d4S3J3X0N1X3YxdUVwRUVzUlJMd29HaFJzampZUTZnWnE3UUxzMm5oc2sxSl9WWTNDVUpyWFNHdmhkRmJ3Yw?oc=5\" target=\"_blank\">Schouw & Co. share buy-back programme, week 52 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Manila Times</font>",
-      "first_seen": "2026-12-30T10:52:09+00:00",
-      "last_seen": "2026-12-30T11:38:38+00:00",
+      "id": 3078,
+      "headline": "Inventory turnover of BioMar Group A/S – DUS:2IT - TradingView",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQazRCTFJtVkxwNDFjRHczbUhjTk9Wc1V6bms2Q3lPOXQ2Z1hYRTNfWHhXOE8zbUVtcHYtQndZN3lmNDVoZnctQXdkSlBJWVFxOE04bWI3RE9FeG9hNUJ3NTNSWFFRLXg1RVFkLWJTV3B0UjllVUdtOWE5VF9uVHBGSHpGTklYQ01NYjdhS2h2RmJIUko4NmdiNQ?oc=5\" target=\"_blank\">Inventory turnover of BioMar Group A/S – DUS:2IT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "first_seen": "2026-12-29T16:49:39+00:00",
+      "last_seen": "2026-12-31T05:44:00+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
       "pickup_count": 4,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3081,
+      "headline": "Schouw & Co. share buy-back programme, week 52 2026 - www.marketscreener.com",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxQWlM5MXFMdXI5cTV2SzNkZjZwcmV1dVJUY3VhMkhkbE1xMnotWDZOUUJPdS1SVHlYWHpaSEhXLTNDV0dXMFpScGhudmVCWjFfbi1qUUNnYlBzeklPUjFiQl9fSzRCQ0w1cGJiT3BnM003MlpZclNjcWJCcEtzMk1NdE9tWTB1VE1oVWNzZE9MRFZETV9JUW5lNGRBSXpSRXE0QnhaUEU3eHJ3Y3A1YXJXQ0puVUEtMzNpYXFtNDZVbWlUV0NQdUFCbkwxVHlrdVhWakhNbjV2Yjh2WnI3RFRQdUJ1R2FXdGl3Z0F5VnFMNXEzVXdUNk96bGRaMjUwTnpPb0JEUVY1akw2cmdEZnZTakpiR1RiT0RpR2hVcEFiUzdaQQ?oc=5\" target=\"_blank\">Schouw & Co. share buy-back programme, week 52 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.marketscreener.com</font>",
+      "first_seen": "2026-12-30T10:44:03+00:00",
+      "last_seen": "2026-12-31T05:01:38+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 7,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3086,
+      "headline": "Schouw & Co. planea una recompra de acciones de hasta 250 millones DKK - MarketScreener España",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDJ4TThzc1JBamNPem1MSkxoWmNMdHZxQ1BVOUVNanJwQllweUFqOUVHVFZyTFo5bDJ5V0FDdk1uRF8tcHhHSl9pdGZsRjhKeWZjZXBJcm1VQ1NjMzdVYl9IUDlIUXBZWnEydHhVd0lhMXhvekpFSklFbHNCbHFpS3d5LVQ3TkpTTmV6TnRPMUstVC1jcEJYdF9ET1RpNlhuR2dydER0SElsTUxfS0hmQlUwOWM4T3FoU0RjaFlScm4?oc=5\" target=\"_blank\">Schouw & Co. planea una recompra de acciones de hasta 250 millones DKK</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketScreener España</font>",
+      "first_seen": "2026-12-30T11:37:09+00:00",
+      "last_seen": "2026-12-31T05:01:38+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -504,20 +533,6 @@
         "none"
       ],
       "pickup_count": 1,
-      "is_about_target_brand": true,
-      "company": "BioMar"
-    },
-    {
-      "id": 3078,
-      "headline": "Inventory turnover of BioMar Group A/S – DUS:2IT - TradingView",
-      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQazRCTFJtVkxwNDFjRHczbUhjTk9Wc1V6bms2Q3lPOXQ2Z1hYRTNfWHhXOE8zbUVtcHYtQndZN3lmNDVoZnctQXdkSlBJWVFxOE04bWI3RE9FeG9hNUJ3NTNSWFFRLXg1RVFkLWJTV3B0UjllVUdtOWE5VF9uVHBGSHpGTklYQ01NYjdhS2h2RmJIUko4NmdiNQ?oc=5\" target=\"_blank\">Inventory turnover of BioMar Group A/S – DUS:2IT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
-      "first_seen": "2026-12-29T16:49:39+00:00",
-      "last_seen": "2026-12-29T22:56:40+00:00",
-      "primary_sentiment": "neutral",
-      "risk_flags": [
-        "none"
-      ],
-      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -588,6 +603,20 @@
         "none"
       ],
       "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3085,
+      "headline": "Sentencia 220/2026: FNE contra Biomar Chile y otras - veredictum.cl",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9PdEJJVVFpYTd6R2xYMVZrRnRjN1lOdFFITGhKTDdqR2RnOGFkSE84cE5OZlRXbXNPcDdzc0dUWTVlMm1XdmsyVFluVThoY2VYRFJ4VlFaQW43Z0VkU015WkRfTmY1eGYzMTdCX3c0di05WERQcXJPVkJaZC1oQQ?oc=5\" target=\"_blank\">Sentencia 220/2026: FNE contra Biomar Chile y otras</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">veredictum.cl</font>",
+      "first_seen": "2026-12-28T08:00:00+00:00",
+      "last_seen": "2026-12-28T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -141968,6 +141997,174 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUJ5M002RUVUZVJobGMtTV85X0FqOS1LVDRuekhoZ3FYbEh4VF9zZGhxS3FrQm5kXy03dHdhaWhBYnk1dHRuX0tzdHVKUmxGbHpWdU9LS2ItVll0emowZ1pZbS14ZTZMbXhUSldpeWdrVkgzZGwxYVVGT1VBVUNZRnVwQUI1ckNON1ZwTGlFNTl4dU5LSXg4dTBLM2Y1NmxwM3gxVndiOGtVUDB2NWJUOUhnWVJ4RzBoQ3ZhS0d2WlZYaWtmdWFv?oc=5\" target=\"_blank\">Cflow incorpora a Andrés Castillo como Business Development para RAS y sistemas de acuicultura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 929367,
+      "story_id": 3078,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVl2Y25rV3IzeGtyVW1fR2xrSy1UZ1ZseVRMZFk2Y0ZsbTRKZkc1OGs5cks0N0N0MUZBaG9NNFBsajByZHd3TlA3OWQzaU5lZVlnOF9OMm8tQjdPVFlETlVORm03ZkNRdGVLZno4czA4aXRTYlJXcnFlbUZZWG55Tzl3a2hzMzY1OWpRdlZ2eWFyaHNDckQ5a3NXQ0FHRlE?oc=5",
+      "title": "Preferred dividends of BioMar Group A/S – OMXCOP:BIOMAR - TradingView",
+      "source_name": "TradingView",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-31T05:44:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVl2Y25rV3IzeGtyVW1fR2xrSy1UZ1ZseVRMZFk2Y0ZsbTRKZkc1OGs5cks0N0N0MUZBaG9NNFBsajByZHd3TlA3OWQzaU5lZVlnOF9OMm8tQjdPVFlETlVORm03ZkNRdGVLZno4czA4aXRTYlJXcnFlbUZZWG55Tzl3a2hzMzY1OWpRdlZ2eWFyaHNDckQ5a3NXQ0FHRlE?oc=5\" target=\"_blank\">Preferred dividends of BioMar Group A/S – OMXCOP:BIOMAR</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>"
+    },
+    {
+      "id": 929668,
+      "story_id": 3085,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PdEJJVVFpYTd6R2xYMVZrRnRjN1lOdFFITGhKTDdqR2RnOGFkSE84cE5OZlRXbXNPcDdzc0dUWTVlMm1XdmsyVFluVThoY2VYRFJ4VlFaQW43Z0VkU015WkRfTmY1eGYzMTdCX3c0di05WERQcXJPVkJaZC1oQQ?oc=5",
+      "title": "Sentencia 220/2026: FNE contra Biomar Chile y otras - veredictum.cl",
+      "source_name": "veredictum.cl",
+      "language": "es",
+      "country": "CL",
+      "outlet_kind": "press",
+      "published_at": "2026-12-28T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9PdEJJVVFpYTd6R2xYMVZrRnRjN1lOdFFITGhKTDdqR2RnOGFkSE84cE5OZlRXbXNPcDdzc0dUWTVlMm1XdmsyVFluVThoY2VYRFJ4VlFaQW43Z0VkU015WkRfTmY1eGYzMTdCX3c0di05WERQcXJPVkJaZC1oQQ?oc=5\" target=\"_blank\">Sentencia 220/2026: FNE contra Biomar Chile y otras</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">veredictum.cl</font>"
+    },
+    {
+      "id": 929770,
+      "story_id": 3081,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0Y2bGk3TFZGU0V0cHBNQ2RtM2ZBc3BaU09YVzR0QTlfRGlqdjNGWmQxUXBuQmprZGpxdUd1TXdkcWtYTThDYWJreHo5WmdyTHVrVEhsbnBrMklyZTRNVlNCODljcUJWUkNudVFpWlhMcXA3UDAxRnQwbGR4XzhUVzBIbU0?oc=5",
+      "title": "Schouw & Co. plans to buy back shares worth up to DKK 250 million from January 4 to June 30, 2027. - Pluang",
+      "source_name": "Pluang",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-31T03:13:39+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0Y2bGk3TFZGU0V0cHBNQ2RtM2ZBc3BaU09YVzR0QTlfRGlqdjNGWmQxUXBuQmprZGpxdUd1TXdkcWtYTThDYWJreHo5WmdyTHVrVEhsbnBrMklyZTRNVlNCODljcUJWUkNudVFpWlhMcXA3UDAxRnQwbGR4XzhUVzBIbU0?oc=5\" target=\"_blank\">Schouw & Co. plans to buy back shares worth up to DKK 250 million from January 4 to June 30, 2027.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pluang</font>"
+    },
+    {
+      "id": 929787,
+      "story_id": 3081,
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQWlM5MXFMdXI5cTV2SzNkZjZwcmV1dVJUY3VhMkhkbE1xMnotWDZOUUJPdS1SVHlYWHpaSEhXLTNDV0dXMFpScGhudmVCWjFfbi1qUUNnYlBzeklPUjFiQl9fSzRCQ0w1cGJiT3BnM003MlpZclNjcWJCcEtzMk1NdE9tWTB1VE1oVWNzZE9MRFZETV9JUW5lNGRBSXpSRXE0QnhaUEU3eHJ3Y3A1YXJXQ0puVUEtMzNpYXFtNDZVbWlUV0NQdUFCbkwxVHlrdVhWakhNbjV2Yjh2WnI3RFRQdUJ1R2FXdGl3Z0F5VnFMNXEzVXdUNk96bGRaMjUwTnpPb0JEUVY1akw2cmdEZnZTakpiR1RiT0RpR2hVcEFiUzdaQQ?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 52 2026 - www.marketscreener.com",
+      "source_name": "www.marketscreener.com",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2026-12-30T10:44:03+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxQWlM5MXFMdXI5cTV2SzNkZjZwcmV1dVJUY3VhMkhkbE1xMnotWDZOUUJPdS1SVHlYWHpaSEhXLTNDV0dXMFpScGhudmVCWjFfbi1qUUNnYlBzeklPUjFiQl9fSzRCQ0w1cGJiT3BnM003MlpZclNjcWJCcEtzMk1NdE9tWTB1VE1oVWNzZE9MRFZETV9JUW5lNGRBSXpSRXE0QnhaUEU3eHJ3Y3A1YXJXQ0puVUEtMzNpYXFtNDZVbWlUV0NQdUFCbkwxVHlrdVhWakhNbjV2Yjh2WnI3RFRQdUJ1R2FXdGl3Z0F5VnFMNXEzVXdUNk96bGRaMjUwTnpPb0JEUVY1akw2cmdEZnZTakpiR1RiT0RpR2hVcEFiUzdaQQ?oc=5\" target=\"_blank\">Schouw & Co. share buy-back programme, week 52 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.marketscreener.com</font>"
+    },
+    {
+      "id": 929788,
+      "story_id": 3081,
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOLVd0bDhWUjVRQTZBMThVdm1lZW9mNkY4QTdfWjh3eE1NM0tZdU1PZ0FVYk4wUnhQVFJxX0VHRkhtbHdXUjg3OWlJMkVoQnNXUzY5V21zLVZhY3ItemxEbE9PcTZCeXBTRjhlSnloYVpQdG9pRXlGRDZiWVozNTVQZ0YzN1pwTVhYMndwYy1TV01xVk9lazZZTGVxaUFvZHNZaTZleVlCR3dBTjJVbWRLNEluaW14MFVhU1M0dHNYTUtUczZiUlFXUjc1c1BlZWZ2OXcxMWZ3N2dIbUtBWEVYcTBtNE4wb2E2TDhCMk1MMFZfZXhqVzVKR1UxT1dDaDhoc2tsY1M1TGlNZkxPa0l4aTNTbTNVS2RTQVdwd0hjNHZld1ZrR1RCWlFlbmhlbTZUR3hnSzdn?oc=5",
+      "title": "Schouw & Co. to launch share buy-back programme of up to DKK 250m - www.marketscreener.com",
+      "source_name": "www.marketscreener.com",
+      "language": "en",
+      "country": "US",
+      "outlet_kind": "press",
+      "published_at": "2026-12-31T05:01:38+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxOLVd0bDhWUjVRQTZBMThVdm1lZW9mNkY4QTdfWjh3eE1NM0tZdU1PZ0FVYk4wUnhQVFJxX0VHRkhtbHdXUjg3OWlJMkVoQnNXUzY5V21zLVZhY3ItemxEbE9PcTZCeXBTRjhlSnloYVpQdG9pRXlGRDZiWVozNTVQZ0YzN1pwTVhYMndwYy1TV01xVk9lazZZTGVxaUFvZHNZaTZleVlCR3dBTjJVbWRLNEluaW14MFVhU1M0dHNYTUtUczZiUlFXUjc1c1BlZWZ2OXcxMWZ3N2dIbUtBWEVYcTBtNE4wb2E2TDhCMk1MMFZfZXhqVzVKR1UxT1dDaDhoc2tsY1M1TGlNZkxPa0l4aTNTbTNVS2RTQVdwd0hjNHZld1ZrR1RCWlFlbmhlbTZUR3hnSzdn?oc=5\" target=\"_blank\">Schouw & Co. to launch share buy-back programme of up to DKK 250m</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.marketscreener.com</font>"
+    },
+    {
+      "id": 929826,
+      "story_id": 3086,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDJ4TThzc1JBamNPem1MSkxoWmNMdHZxQ1BVOUVNanJwQllweUFqOUVHVFZyTFo5bDJ5V0FDdk1uRF8tcHhHSl9pdGZsRjhKeWZjZXBJcm1VQ1NjMzdVYl9IUDlIUXBZWnEydHhVd0lhMXhvekpFSklFbHNCbHFpS3d5LVQ3TkpTTmV6TnRPMUstVC1jcEJYdF9ET1RpNlhuR2dydER0SElsTUxfS0hmQlUwOWM4T3FoU0RjaFlScm4?oc=5",
+      "title": "Schouw & Co. planea una recompra de acciones de hasta 250 millones DKK - MarketScreener España",
+      "source_name": "MarketScreener España",
+      "language": "es",
+      "country": "US",
+      "outlet_kind": "release",
+      "published_at": "2026-12-30T11:37:09+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNDJ4TThzc1JBamNPem1MSkxoWmNMdHZxQ1BVOUVNanJwQllweUFqOUVHVFZyTFo5bDJ5V0FDdk1uRF8tcHhHSl9pdGZsRjhKeWZjZXBJcm1VQ1NjMzdVYl9IUDlIUXBZWnEydHhVd0lhMXhvekpFSklFbHNCbHFpS3d5LVQ3TkpTTmV6TnRPMUstVC1jcEJYdF9ET1RpNlhuR2dydER0SElsTUxfS0hmQlUwOWM4T3FoU0RjaFlScm4?oc=5\" target=\"_blank\">Schouw & Co. planea una recompra de acciones de hasta 250 millones DKK</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketScreener España</font>"
+    },
+    {
+      "id": 929831,
+      "story_id": 3086,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRF9iUGdvektSUFdnUnI5VHcyMklhMVhDLTZ1ejZhTUl2U05xVlM4MThKSFhLS0pBdWppMzRjUXVNaWtqOUk3aUkyTUQ2VGZLSHRsUzRkRXVXaGZnYzNjMjI5SEhiZ0Zha3hCZVFUbDlsOFhBeTEzLU5yejRKNXRHWno5bXN2VmJWZEUwNEVOSzdPMHBjUVBocVh1eU55NkFxR0dfRVNzWWlnSGxlUUt0RnVwNV85NFFjdF82ZTFyWVJFZ1Q2TGo3dWtjdm9rMUU?oc=5",
+      "title": "Schouw & Co. lanzará un programa de recompra de acciones de hasta 250 millones DKK - MarketScreener España",
+      "source_name": "MarketScreener España",
+      "language": "es",
+      "country": "US",
+      "outlet_kind": "release",
+      "published_at": "2026-12-31T05:01:38+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQRF9iUGdvektSUFdnUnI5VHcyMklhMVhDLTZ1ejZhTUl2U05xVlM4MThKSFhLS0pBdWppMzRjUXVNaWtqOUk3aUkyTUQ2VGZLSHRsUzRkRXVXaGZnYzNjMjI5SEhiZ0Zha3hCZVFUbDlsOFhBeTEzLU5yejRKNXRHWno5bXN2VmJWZEUwNEVOSzdPMHBjUVBocVh1eU55NkFxR0dfRVNzWWlnSGxlUUt0RnVwNV85NFFjdF82ZTFyWVJFZ1Q2TGo3dWtjdm9rMUU?oc=5\" target=\"_blank\">Schouw & Co. lanzará un programa de recompra de acciones de hasta 250 millones DKK</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketScreener España</font>"
     }
   ],
   "share_of_voice": {
@@ -145735,7 +145932,7 @@
       },
       {
         "week": "2026-W53",
-        "BioMar": 16,
+        "BioMar": 23,
         "Cargill": 0,
         "Skretting": 4
       }
@@ -145743,7 +145940,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2374
+        "count": 2381
       },
       {
         "company": "Cargill",
