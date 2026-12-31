@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T17:24:25+00:00",
+  "generated_at": "2026-12-31T21:45:00+00:00",
   "stats": {
-    "mention_count": 4130,
+    "mention_count": 4131,
     "story_count": 2915,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
@@ -405,6 +405,7 @@
     "intrafish.no",
     "jbl.no",
     "kalkine.ca",
+    "kalkine.co.uk",
     "kampanje.com",
     "kommunikasjon.ntb.no",
     "kulingen.no",
@@ -22808,7 +22809,7 @@
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 2,
+      "pickup_count": 3,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -142213,6 +142214,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPLW16SXZRX2dzSkkzNnlnLXRzWklKbFgzN3B1RktCYm1iSkZELUlGcmN5aF9zUjgzTzl2VnJNbWc4Vm5ueHNMelc5UkpWZnVzaUJtbzNLTGJRQ0EwUGxhUVl6clpJUXlhQ1d5V2V0S3pBOHpzYzBPbkNvakpWaE9ZUktKSjNLTGItam5qVlFxY3ZTS1FVc2JweU5KbTBIQQ?oc=5\" target=\"_blank\">Skretting Chile elimina el consumo de carbón en sus operaciones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 931872,
+      "story_id": 1679,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFlzdmNHdE5KbTVHbWcwNWRzSEE4UFNLVFFaQ3k0NnR3LXVOTXowVDcyb0VxdDY5ZGo2N3M5UmI3Z3VUVUFjTjZjRXl3a2JyVXprY0IwVklkWkpGX3NTN3NTLXRRdmw4OXZhaXlEcnBWXzJsczBsclVuTUkxQmtpVXJUTEZocEdq?oc=5",
+      "title": "Schouw & Co. share buy-back programme, week 11 2024 - kalkine.co.uk",
+      "source_name": "kalkine.co.uk",
+      "language": "en",
+      "country": "GB",
+      "outlet_kind": "press",
+      "published_at": "2024-03-18T07:00:00+00:00",
+      "matched_keyword": "Schouw",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFlzdmNHdE5KbTVHbWcwNWRzSEE4UFNLVFFaQ3k0NnR3LXVOTXowVDcyb0VxdDY5ZGo2N3M5UmI3Z3VUVUFjTjZjRXl3a2JyVXprY0IwVklkWkpGX3NTN3NTLXRRdmw4OXZhaXlEcnBWXzJsczBsclVuTUkxQmtpVXJUTEZocEdq?oc=5\" target=\"_blank\">Schouw & Co. share buy-back programme, week 11 2024</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kalkine.co.uk</font>"
     }
   ],
   "share_of_voice": {
@@ -145116,7 +145141,7 @@
       },
       {
         "week": "2024-W12",
-        "BioMar": 2,
+        "BioMar": 3,
         "Cargill": 0,
         "Skretting": 8
       },
@@ -145988,7 +146013,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2382
+        "count": 2383
       },
       {
         "company": "Cargill",
