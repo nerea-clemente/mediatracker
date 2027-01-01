@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T02:22:25+00:00",
+  "generated_at": "2027-01-01T13:53:05+00:00",
   "stats": {
-    "mention_count": 4133,
-    "story_count": 2917,
+    "mention_count": 4135,
+    "story_count": 2919,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -453,6 +453,20 @@
     "ytringen"
   ],
   "stories": [
+    {
+      "id": 3090,
+      "headline": "Fra Washington, D.C. for å feire nyttår: – Det var perfekt - Stavanger Aftenblad",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRE43Ykd3VEZvZXVhQ3lMbnNUWHZOODJUOTFudlhkWDJvQ0dydHdaLXZGUUZ6eWFCY2NGOWpTazBBaUR2c1ZqR3NHTmZtT2RUUUk1WXdLVENWNnRQV2c5UVlQYmZhMmNJUnhvNjhVYm0zM2p4d2FzaXZ2RndKQ3VXTmswOU5XaEJzb2dXaU5yV1kwTF8tT19LMTRfVmxxY3BTekE0a0RIcTBfbUphOTBIRXJQSFByc2V1TldsdEtSMndhWGM2Umw1TA?oc=5\" target=\"_blank\">Fra Washington, D.C. for å feire nyttår: – Det var perfekt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stavanger Aftenblad</font>",
+      "first_seen": "2027-01-01T12:27:52+00:00",
+      "last_seen": "2027-01-01T12:27:52+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Skretting"
+    },
     {
       "id": 3078,
       "headline": "Inventory turnover of BioMar Group A/S – DUS:2IT - TradingView",
@@ -1514,6 +1528,20 @@
       "pickup_count": 2,
       "is_about_target_brand": true,
       "company": "Skretting"
+    },
+    {
+      "id": 3089,
+      "headline": "Har lyst ut topplederstilling på Halsa - kulingen.no",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPelljWmpkMGlCWHBHall2VFpnZHRhQWhOeGVHZkZnNGlLSENDS0NVY180NVo5OFhNSWVxRUZHZ1BZVWJJeTI2c190VERiWjEySmUtOVlxZlNmb3htR3hOdUtBNk1WUnY5Y1hnTVFXWW1NVjZjQkpEYzFyMDBVWDFQUzZPWlF2eUE?oc=5\" target=\"_blank\">Har lyst ut topplederstilling på Halsa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kulingen.no</font>",
+      "first_seen": "2026-12-12T08:00:00+00:00",
+      "last_seen": "2026-12-12T08:00:00+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
+      "is_about_target_brand": true,
+      "company": "Cargill"
     },
     {
       "id": 2873,
@@ -142314,6 +142342,54 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFotT3p3d3Y4SkFTbXZFZXc5V3dablZyOUVwamU3M2dFbFFEMXFFQ0gxRDlYOFo2V3JVcHM2RlkzZUVwb2gwV3Y0Rk5qUGtBY1ljVmJkYlFMdEpjSHg4X0ZHb0VEMUxKWll4TDQ5eE03YXJPbXkzd01nZHNTT2ZGUEs5WGp5T3VQdEZzbFEwdlpjcTNDdGZJcmg2ejRPZmdoZUFCbmhQNGhIWTdocnNOUjJ6cTc5dmo2TzA2Zw?oc=5\" target=\"_blank\">Alotta refuerza su expansión en Chile y nombra a Mauricio Cerda como managing director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 934145,
+      "story_id": 3090,
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRE43Ykd3VEZvZXVhQ3lMbnNUWHZOODJUOTFudlhkWDJvQ0dydHdaLXZGUUZ6eWFCY2NGOWpTazBBaUR2c1ZqR3NHTmZtT2RUUUk1WXdLVENWNnRQV2c5UVlQYmZhMmNJUnhvNjhVYm0zM2p4d2FzaXZ2RndKQ3VXTmswOU5XaEJzb2dXaU5yV1kwTF8tT19LMTRfVmxxY3BTekE0a0RIcTBfbUphOTBIRXJQSFByc2V1TldsdEtSMndhWGM2Umw1TA?oc=5",
+      "title": "Fra Washington, D.C. for å feire nyttår: – Det var perfekt - Stavanger Aftenblad",
+      "source_name": "Stavanger Aftenblad",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2027-01-01T12:27:52+00:00",
+      "matched_keyword": "Skretting",
+      "company": "Skretting",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRE43Ykd3VEZvZXVhQ3lMbnNUWHZOODJUOTFudlhkWDJvQ0dydHdaLXZGUUZ6eWFCY2NGOWpTazBBaUR2c1ZqR3NHTmZtT2RUUUk1WXdLVENWNnRQV2c5UVlQYmZhMmNJUnhvNjhVYm0zM2p4d2FzaXZ2RndKQ3VXTmswOU5XaEJzb2dXaU5yV1kwTF8tT19LMTRfVmxxY3BTekE0a0RIcTBfbUphOTBIRXJQSFByc2V1TldsdEtSMndhWGM2Umw1TA?oc=5\" target=\"_blank\">Fra Washington, D.C. for å feire nyttår: – Det var perfekt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stavanger Aftenblad</font>"
+    },
+    {
+      "id": 934509,
+      "story_id": 3089,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelljWmpkMGlCWHBHall2VFpnZHRhQWhOeGVHZkZnNGlLSENDS0NVY180NVo5OFhNSWVxRUZHZ1BZVWJJeTI2c190VERiWjEySmUtOVlxZlNmb3htR3hOdUtBNk1WUnY5Y1hnTVFXWW1NVjZjQkpEYzFyMDBVWDFQUzZPWlF2eUE?oc=5",
+      "title": "Har lyst ut topplederstilling på Halsa - kulingen.no",
+      "source_name": "kulingen.no",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "matched_keyword": "Cargill Aqua",
+      "company": "Cargill",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPelljWmpkMGlCWHBHall2VFpnZHRhQWhOeGVHZkZnNGlLSENDS0NVY180NVo5OFhNSWVxRUZHZ1BZVWJJeTI2c190VERiWjEySmUtOVlxZlNmb3htR3hOdUtBNk1WUnY5Y1hnTVFXWW1NVjZjQkpEYzFyMDBVWDFQUzZPWlF2eUE?oc=5\" target=\"_blank\">Har lyst ut topplederstilling på Halsa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kulingen.no</font>"
     }
   ],
   "share_of_voice": {
@@ -146064,7 +146140,7 @@
       {
         "week": "2026-W50",
         "BioMar": 13,
-        "Cargill": 0,
+        "Cargill": 1,
         "Skretting": 2
       },
       {
@@ -146083,7 +146159,7 @@
         "week": "2026-W53",
         "BioMar": 24,
         "Cargill": 0,
-        "Skretting": 4
+        "Skretting": 5
       }
     ],
     "totals": [
@@ -146093,11 +146169,11 @@
       },
       {
         "company": "Cargill",
-        "count": 332
+        "count": 333
       },
       {
         "company": "Skretting",
-        "count": 1418
+        "count": 1419
       }
     ]
   }
