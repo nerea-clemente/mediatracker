@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T17:38:06+00:00",
+  "generated_at": "2027-01-01T22:00:47+00:00",
   "stats": {
-    "mention_count": 4136,
-    "story_count": 2920,
+    "mention_count": 4137,
+    "story_count": 2921,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
     "off_topic_stories": 98
@@ -506,6 +506,20 @@
         "none"
       ],
       "pickup_count": 2,
+      "is_about_target_brand": true,
+      "company": "BioMar"
+    },
+    {
+      "id": 3092,
+      "headline": "BioMar Group A/S (BIOMAR.CO) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pMUNYdEYyM2QyNHFHRHBTaVRHM05vajE1WGdtc0JPcF9USno1OHBma09KWllBc3NnRFY0eHQycWVZRzk2bWtTMUxJb0hpbERhNWhWaVdhRWxvUTNNT2tkSzNnVkhiUU5x?oc=5\" target=\"_blank\">BioMar Group A/S (BIOMAR.CO) Seasonal Returns Chart - Yahoo Finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
+      "first_seen": "2026-12-30T15:59:43+00:00",
+      "last_seen": "2026-12-30T15:59:43+00:00",
+      "primary_sentiment": "neutral",
+      "risk_flags": [
+        "none"
+      ],
+      "pickup_count": 1,
       "is_about_target_brand": true,
       "company": "BioMar"
     },
@@ -142428,6 +142442,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNdTladjZhb250ZW9POXdCY1B5R1BwQk5RSzQ5TzZyUWN1R29VenNaOEtxYkJ3VTFRTEJhaFBScElxY1BZQmw0SnZtNkJ5ZTQxNk1mZ2x6dU5rS0RqUVBHV1hJRmhJX0R2cEFTZ2lOTndKWUppRW9fUEpCZUdQVnM5LTJJMXpsNFZyZ3VPbGt1WENUc1dYT2d1Vmc3dnBtR05jMmdsRGpiYVhqaVFl?oc=5\" target=\"_blank\">Sudvet se incorpora a Global Salmon Initiative como nuevo Miembro Asociado</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mundoacuicola</font>"
+    },
+    {
+      "id": 935604,
+      "story_id": 3092,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pMUNYdEYyM2QyNHFHRHBTaVRHM05vajE1WGdtc0JPcF9USno1OHBma09KWllBc3NnRFY0eHQycWVZRzk2bWtTMUxJb0hpbERhNWhWaVdhRWxvUTNNT2tkSzNnVkhiUU5x?oc=5",
+      "title": "BioMar Group A/S (BIOMAR.CO) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "source_name": "Yahoo! Finance Canada",
+      "language": "en",
+      "country": "INT",
+      "outlet_kind": "press",
+      "published_at": "2026-12-30T15:59:43+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pMUNYdEYyM2QyNHFHRHBTaVRHM05vajE1WGdtc0JPcF9USno1OHBma09KWllBc3NnRFY0eHQycWVZRzk2bWtTMUxJb0hpbERhNWhWaVdhRWxvUTNNT2tkSzNnVkhiUU5x?oc=5\" target=\"_blank\">BioMar Group A/S (BIOMAR.CO) Seasonal Returns Chart - Yahoo Finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>"
     }
   ],
   "share_of_voice": {
@@ -146195,7 +146233,7 @@
       },
       {
         "week": "2026-W53",
-        "BioMar": 24,
+        "BioMar": 25,
         "Cargill": 0,
         "Skretting": 5
       }
@@ -146203,7 +146241,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2383
+        "count": 2384
       },
       {
         "company": "Cargill",
