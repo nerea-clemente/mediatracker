@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T02:23:42+00:00",
+  "generated_at": "2027-01-02T12:32:14+00:00",
   "stats": {
-    "mention_count": 4139,
+    "mention_count": 4140,
     "story_count": 2921,
     "analyzed_count": 2322,
     "off_topic_mentions": 170,
-    "off_topic_stories": 98
+    "off_topic_stories": 97
   },
   "outlets": [
     ".: El Sol de Margarita :.",
@@ -1049,15 +1049,15 @@
     {
       "id": 3020,
       "headline": "Giganter dømt i kartellsak – Bergens-selskap tystet - Finansavisen",
-      "story_summary": "A cartel case has resulted in convictions for large companies, with a Bergen-based firm declining to comment. The article mentions BioMar only incidentally in relation to broader industry or competitive dynamics.",
-      "first_seen": "2026-12-20T12:42:07+00:00",
+      "story_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNYlJwbXMwLVYtUHBiVW1SU2xiRS1GM2FXR1laU1JUWWhxbEZ6ejd1cnhXYVlDUjhqYWdfM2g5ZHRORklDc00wRTluNW92d04ySTUwbjhHQXl0bFVySENTQUw4a0c3M0ZXczRpZDdmZTVXUHRfdlJKX3NfOGVKVWdyYm0yOHhmMVYxbnoyOVN2dXJUdU1SaVI0UHhnSTlIdw?oc=5\" target=\"_blank\">Giganter dømt i kartellsak – Bergens-selskap tystet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finansavisen</font>",
+      "first_seen": "2026-12-20T08:00:00+00:00",
       "last_seen": "2026-12-20T12:42:07+00:00",
       "primary_sentiment": "neutral",
       "risk_flags": [
         "none"
       ],
-      "pickup_count": 1,
-      "is_about_target_brand": false,
+      "pickup_count": 2,
+      "is_about_target_brand": true,
       "company": "BioMar"
     },
     {
@@ -142514,6 +142514,30 @@
         "none"
       ],
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgJBVV95cUxPT1BPS3F5dFFONENiNmRkaEZlODJ2QnJ2WTBHOFU5Y2laSFlGelVnakhnX2hOelNjbUdLSG9QWHNzUFhHYkVBWFYyN2FCWXJTR0VJakpOd1Y2WjFYWnJXYVJYUmNDVWtlTkRfRWVGSGFHY0FmV2U5Nlc4elRQSmJkZTRfa0F3Q3JHV2U4Y1NjWWQ5SGlVdkcwREpud252UlZRcER1ejNDeE5ET3BjZy1NdTc4UDFhOVNYemJwOWk5LUUxSnhyR2NsQlM0eU1ubldYV0F1QWhIRWZyRjMxdUJEVWIzWTJCeHVZTEJ4MWx0NnNkU2k3eHBZeGFGUFRxSjQ3VGlSdG5vUTZYRFBCOXlXbURlRVg0V1hPZEVuODFidW4zTGFIYnVmd0dyY05vWHVaejRaMWtDbEkyd2IxckprMW9R?oc=5\" target=\"_blank\">Schouw & Co. to initiate share buy-back programme of up to DKK 250 million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.marketscreener.com</font>"
+    },
+    {
+      "id": 937784,
+      "story_id": 3020,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlJwbXMwLVYtUHBiVW1SU2xiRS1GM2FXR1laU1JUWWhxbEZ6ejd1cnhXYVlDUjhqYWdfM2g5ZHRORklDc00wRTluNW92d04ySTUwbjhHQXl0bFVySENTQUw4a0c3M0ZXczRpZDdmZTVXUHRfdlJKX3NfOGVKVWdyYm0yOHhmMVYxbnoyOVN2dXJUdU1SaVI0UHhnSTlIdw?oc=5",
+      "title": "Giganter dømt i kartellsak – Bergens-selskap tystet - Finansavisen",
+      "source_name": "Finansavisen",
+      "language": "no",
+      "country": "NO",
+      "outlet_kind": "press",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "matched_keyword": "BioMar",
+      "company": "BioMar",
+      "is_about_target_brand": true,
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.0,
+      "prominence": "passing",
+      "angle": "",
+      "key_claims": [],
+      "people_quoted": [],
+      "risk_flags": [
+        "none"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNYlJwbXMwLVYtUHBiVW1SU2xiRS1GM2FXR1laU1JUWWhxbEZ6ejd1cnhXYVlDUjhqYWdfM2g5ZHRORklDc00wRTluNW92d04ySTUwbjhHQXl0bFVySENTQUw4a0c3M0ZXczRpZDdmZTVXUHRfdlJKX3NfOGVKVWdyYm0yOHhmMVYxbnoyOVN2dXJUdU1SaVI0UHhnSTlIdw?oc=5\" target=\"_blank\">Giganter dømt i kartellsak – Bergens-selskap tystet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finansavisen</font>"
     }
   ],
   "share_of_voice": {
@@ -146269,7 +146293,7 @@
       },
       {
         "week": "2026-W51",
-        "BioMar": 39,
+        "BioMar": 40,
         "Cargill": 0,
         "Skretting": 17
       },
@@ -146289,7 +146313,7 @@
     "totals": [
       {
         "company": "BioMar",
-        "count": 2386
+        "count": 2387
       },
       {
         "company": "Cargill",
